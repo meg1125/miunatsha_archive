@@ -1,0 +1,11 @@
+{
+  "name": "miu-archive",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 3210 --directory dist",
+    "start": "python3 -m http.server 3210 --directory dist",
+    "check": "node --check dist/data/content.js && node --check dist/app.js"
+  }
+}
