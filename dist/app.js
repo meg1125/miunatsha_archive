@@ -132,7 +132,7 @@
     const category = categories.find(item=>item.id===route);
     const descriptions = {
       works:["影视作品、角色信息、官方预告与观看入口。","Screen works, roles, official trailers and viewing links."],
-      brands:["品牌合作、公开活动、广告与官方物料。","Brand collaborations, public events, campaigns and official media."],
+      brands:["按品牌整理广告、宣传图片、视频与相关物料。","Campaigns, photos, videos and related media organized by brand."],
       shows:["节目、综艺、直播和公开访谈的观看记录。","Shows, variety programs, livestreams and public interviews."],
       merch:["仅收录官方周边与官方购买来源，不在本站交易。","Official merchandise and purchase sources only; no sales are processed here."],
       albums:["按主题或行程组织的图片与视频合集。","Photo and video collections organized by topic or event."]
