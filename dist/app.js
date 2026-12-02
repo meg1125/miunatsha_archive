@@ -140,13 +140,20 @@
         const role = pick(partner.roleZh,partner.roleEn) || pick("合作品牌","Brand partner");
         const note = pick(partner.positioningZh,partner.positioningEn) || pick("图片、视频与品牌资料将整理在这里。","Photos, videos and brand materials will be organized here.");
         return `<a class="brand-directory-card" href="#brands/${esc(brandSlug(partner))}">
-          <div class="brand-directory-top"><span>${esc(role)}</span><small>${items.length} ${pick("份物料","items")}</small></div>
-          <h2>${esc(brandName(partner))}</h2>
-          <p>${esc(note)}</p>
-          <div class="brand-directory-foot"><span>${pick("查看品牌资料","View brand archive")}</span>${partner.since ? `<time>${esc(partner.since.replaceAll("-","."))}</time>` : ""}</div>
+          <div class="brand-directory-cover ${partner.coverImage ? "has-image" : ""}">${partner.coverImage ? `<i class="brand-cover-backdrop" aria-hidden="true" style="background-image:url(&quot;${esc(partner.coverImage)}&quot;)"></i><img src="${esc(partner.coverImage)}" alt="${esc(brandName(partner))}" loading="lazy" style="object-position:${esc(partner.coverPosition || "center")}">` : `<span>${pick("品牌封面","BRAND COVER")}</span>`}</div>
+          <div class="brand-directory-body">
+            <div class="brand-directory-top"><span>${esc(role)}</span><small>${items.length} ${pick("份物料","items")}</small></div>
+            <h2>${esc(brandName(partner))}</h2>
+            <p>${esc(note)}</p>
+            <div class="brand-directory-foot"><span>${pick("查看品牌资料","View brand archive")}</span>${partner.since ? `<time>${esc(partner.since.replaceAll("-","."))}</time>` : ""}</div>
+          </div>
         </a>`;
       }).join("")}</div>
     </div>`;
+    document.querySelectorAll(".brand-directory-cover img").forEach(image=>{
+      const setOrientation = () => image.classList.toggle("is-landscape",image.naturalWidth > image.naturalHeight);
+      image.complete ? setOrientation() : image.addEventListener("load",setOrientation,{once:true});
+    });
   }
 
   function brandRecord(item) {
@@ -162,6 +169,7 @@
     const items = itemsForBrand(partner).sort((a,b)=>b.date.localeCompare(a.date));
     const role = pick(partner.roleZh,partner.roleEn) || pick("合作品牌","Brand partner");
     const positioning = pick(partner.positioningZh,partner.positioningEn);
+    const announcement = pick(partner.announcementZh,partner.announcementEn);
     const typeFilters = [["",pick("全部","All")],["image",pick("图片","Photos")],["video",pick("视频","Videos")],["link",pick("链接与资料","Links & notes")]];
     app.innerHTML = `<div class="page-shell brand-detail-page">
       <a class="brand-back" href="#brands">${pick("返回品牌合作","Back to brands")}</a>
@@ -173,6 +181,7 @@
           ${partner.officialUrl ? `<a href="${esc(partner.officialUrl)}" target="_blank" rel="noopener noreferrer"><span>${pick("品牌官方账号","Official account")}</span><strong>${pick("前往查看","Open account")}</strong></a>` : `<div><span>${pick("品牌官方账号","Official account")}</span><strong>${pick("待补充","To be added")}</strong></div>`}
         </aside>
       </section>
+      ${announcement ? `<section class="brand-announcement"><div><span>${pick("品牌官宣","OFFICIAL ANNOUNCEMENT")}</span><p>${esc(announcement)}</p></div>${partner.announcementImage ? `<a href="${esc(partner.announcementImage)}" target="_blank" rel="noopener noreferrer">${pick("查看官宣截图","View announcement capture")}</a>` : ""}</section>` : ""}
       <div class="brand-material-head"><div><span>${pick("品牌物料","MATERIALS")}</span><h2>${pick("图片、视频与相关资料","Photos, videos and related media")}</h2></div></div>
       <div class="brand-material-tabs" role="tablist">${typeFilters.map(([value,label],index)=>`<button type="button" data-brand-type="${value}" class="${index===0?"active":""}">${label}<span>${value ? items.filter(item=>value==="link" ? ["link","text"].includes(item.type) : item.type===value).length : items.length}</span></button>`).join("")}</div>
       <div class="brand-detail-materials" id="brandDetailMaterials"></div>

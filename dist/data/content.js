@@ -235,11 +235,28 @@ function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", conditi
 window.MIU_ARCHIVE_DATA = {
   updatedAt: "2026-12-02",
   brandPartners: [
-    { zh: "CEZANNE", en: "CEZANNE" },
+    {
+      id: "cezanne",
+      zh: "CEZANNE",
+      en: "CEZANNE",
+      coverImage: "./assets/media/brands/cezanne-cover.png",
+      coverPosition: "center",
+      roleZh: "品牌合作",
+      roleEn: "Brand Collaboration",
+      slogan: "FEEL LIKE หมิว",
+      positioningZh: "CEZANNE Poreless Fix Powder · 轻盈柔焦，适配每天不同的妆容与状态",
+      positioningEn: "CEZANNE Poreless Fix Powder · a lightweight, soft-focus finish for every look and every day",
+      announcementZh: "CEZANNE 以 SWEET DAY、WORKING DAY、FREE DAY 三种日常妆容呈现产品特点，强调细腻柔焦、轻盈舒适与控油表现，并以“FEEL LIKE Miu”表达每天不同的自我风格。",
+      announcementEn: "CEZANNE presents SWEET DAY, WORKING DAY and FREE DAY looks, highlighting a smooth soft-focus finish, lightweight comfort and oil control under the message “FEEL LIKE Miu.”",
+      announcementImage: "./assets/media/brands/cezanne-announcement.png",
+      officialUrl: "https://x.com/CezanneThailand"
+    },
     {
       id: "purra",
       zh: "PURRA",
       en: "PURRA",
+      coverImage: "./assets/media/brands/purra-cover.png",
+      coverPosition: "center 22%",
       roleZh: "品牌大使",
       roleEn: "Brand Ambassador",
       since: "2026-10-15",
@@ -274,9 +291,9 @@ window.MIU_ARCHIVE_DATA = {
         }
       ]
     },
-    { zh: "salisa", en: "salisa" },
-    { zh: "vaseline", en: "vaseline" },
-    { zh: "HandandShoulders", en: "HandandShoulders" }
+    { zh: "salisa", en: "salisa", coverImage: "" },
+    { zh: "vaseline", en: "vaseline", coverImage: "" },
+    { zh: "HandandShoulders", en: "HandandShoulders", coverImage: "" }
   ],
   artist: {
     name: "Miu Natsha",
