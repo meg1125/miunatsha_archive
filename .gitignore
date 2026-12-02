@@ -1,6 +1,6 @@
 .env
-data/
-storage/
+/data/
+/storage/
 *.log
 .DS_Store
 
