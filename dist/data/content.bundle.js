@@ -1,0 +1,1142 @@
+/* 自动生成，请勿直接编辑。运行 npm run build:data 重新生成。 */
+
+/* source: dist/data/registry.js */
+/* 全站内容注册表。各页面与品牌文件只负责写入自己的数据。 */
+window.MIU_ARCHIVE_CONTENT = { meta: {}, pages: {}, brands: {} };
+
+/* source: dist/data/site.js */
+/* 全站级元信息；不要在这里放具体页面内容。 */
+window.MIU_ARCHIVE_CONTENT.meta = { updatedAt: "2026-12-02" };
+
+/* source: dist/data/pages/artist.js */
+/* 艺人档案页 */
+window.MIU_ARCHIVE_CONTENT.pages.artist = {
+  "name": "Miu Natsha",
+  "coverImage": "./assets/media/home_page.JPG",
+  "thaiName": "หมิว ณัชชา",
+  "fullName": "Natsha Taechamongkalapiwat",
+  "birthday": "2001-11-25",
+  "height": "170 cm",
+  "blood": "A",
+  "mbti": "ENFJ",
+  "introZh": "欢迎来到咪呜的世界",
+  "introEn": "Welcome to Miu's world",
+  "socials": [
+    {
+      "label": "Weibo",
+      "handle": "@MiuNatsha",
+      "url": "https://weibo.com/n/MiuNatsha"
+    },
+    {
+      "label": "Instagram",
+      "handle": "@mmiunatshaa",
+      "url": "https://instagram.com/mmiunatshaa"
+    },
+    {
+      "label": "X",
+      "handle": "@miunatshaa",
+      "url": "https://twitter.com/miunatshaa"
+    },
+    {
+      "label": "TikTok",
+      "handle": "@miunatsha",
+      "url": "https://tiktok.com/@miunatsha"
+    },
+    {
+      "label": "YouTube",
+      "handle": "@MIUNATSHAA",
+      "url": "https://youtube.com/@MIUNATSHAA"
+    }
+  ]
+};
+
+/* source: dist/data/pages/works.js */
+/* 影视作品页 */
+window.MIU_ARCHIVE_CONTENT.pages.works = [
+  {
+    "id": "dawn-of-soengsang",
+    "titleZh": "สมิงที่เสิงสาง（Dawn of Soengsang）",
+    "titleEn": "สมิงที่เสิงสาง (Dawn of Soengsang)",
+    "premiere": "2026-12-31",
+    "year": "2026",
+    "statusZh": "待上映",
+    "statusEn": "Coming soon",
+    "roleZh": "Chomchay（โฉมฉาย ราชสีห์สำอาง）",
+    "roleEn": "Chomchay (โฉมฉาย ราชสีห์สำอาง)",
+    "platformZh": "13 Studio · 泰国院线",
+    "platformEn": "13 Studio · Thai cinemas",
+    "summaryZh": "Miu 的首部正式电影作品，由 Taweewat Wantha 执导。她饰演聪慧坚定的政治记者 Chomchay——一位将军的外孙女，也是 Santi 的旧爱；她被绑入危机四伏的 Soengsang 森林，并在那里面对森林幽灵、武装匪徒与以人为祭的凶恶虎灵。",
+    "summaryEn": "Miu's first full-length film role, directed by Taweewat Wantha. She plays Chomchay, an intelligent and steadfast political reporter, a general's granddaughter and Santi's former love, who is taken into the cursed Soengsang forest and forced to face its ghosts, bandits and deadly tiger spirit.",
+    "poster": "https://cdn.majorcineplex.com/uploads/content/images/20261117143538_910627116_2241759490050523_3718274129326256746_n.png.jpeg",
+    "trailerUrl": "https://www.youtube.com/watch?v=anjaY0A92ks",
+    "trailerLabelZh": "观看官方先导预告",
+    "trailerLabelEn": "Official first-look teaser",
+    "watchUrl": "https://www.majorcineplex.com/movie/dawn-of-soengsang/",
+    "watchLabelZh": "查看电影官方页面",
+    "watchLabelEn": "Official movie page",
+    "tags": [
+      "Film",
+      "Action",
+      "Horror",
+      "13 Studio"
+    ]
+  },
+  {
+    "id": "pls-love",
+    "titleZh": "PLS Love รักได้ไหม",
+    "titleEn": "PLS Love รักได้ไหม",
+    "premiere": "2026-09-11",
+    "year": "2026",
+    "statusZh": "已完结",
+    "statusEn": "Completed",
+    "roleZh": "Pan（ป่าน / Parnupsorn）",
+    "roleEn": "Pan (Parnupsorn)",
+    "platform": "Channel 3 · CH3 Plus",
+    "summaryZh": "一次海边相遇让企业继承人 Pheem 与为家庭承担生活压力的 Pan 彼此靠近；重逢后，真实身份、误解与偏见成为两人感情的考验。",
+    "summaryEn": "A seaside encounter draws business heiress Pheem toward Pan, who carries the weight of supporting her family. When they meet again, identity, misunderstanding and prejudice test their connection.",
+    "poster": "./assets/media/events/2026-10-30_plslovefinalEP.jpeg",
+    "trailerUrl": "https://www.youtube.com/watch?v=C_Nz2y_sDaE",
+    "watchUrl": "https://ch3plus.com/drama/1830",
+    "tags": [
+      "LenaMiu",
+      "GL",
+      "Channel 3"
+    ]
+  },
+  {
+    "id": "my-safe-zone",
+    "titleZh": "รักสุดท้าย My Safe Zone",
+    "titleEn": "รักสุดท้าย My Safe Zone",
+    "premiere": "2025-10-24",
+    "year": "2025",
+    "statusZh": "已完结",
+    "statusEn": "Completed",
+    "roleZh": "Jane",
+    "roleEn": "Jane",
+    "platform": "Channel 3 · CH3 Plus",
+    "summaryZh": "童年挚友 Alin 与 Jane 因 Alin 出国而分开。八年后，结束婚约的 Alin 回到家乡与 Jane 重逢，两人在重新靠近的过程中面对长久隐藏的感情。",
+    "summaryEn": "Childhood best friends Alin and Jane drift apart when Alin moves abroad. Eight years later, Alin returns after a broken engagement, and their reunion brings long-hidden feelings to the surface.",
+    "poster": "https://i.ytimg.com/vi/l_BwV0pudj4/maxresdefault.jpg",
+    "trailerUrl": "https://www.youtube.com/watch?v=Ztcof6QvkhM",
+    "watchUrl": "https://ch3plus.com/drama/1759",
+    "tags": [
+      "LenaMiu",
+      "GL",
+      "Channel 3"
+    ]
+  }
+];
+
+/* source: dist/data/pages/schedule.js */
+/*
+ * MIU ARCHIVE 内容数据
+ * 添加物料时复制 materials 中的一条记录并修改；本文件不依赖数据库或接口。
+ * 本地视频/图片请放到 dist/assets/media/，src 写成 ./assets/media/文件名。
+ */
+
+const MIU_SCHEDULE_SOURCE = "https://lenamiu.com/en/schedule";
+const MIU_SCHEDULE_CONDITION_ZH = {
+  open: "公开活动",
+  "open-no-follow": "公开活动；不可跟随艺人",
+  closed: "限制入场活动"
+};
+const MIU_SCHEDULE_CONDITION_EN = {
+  open: "Open event",
+  "open-no-follow": "Open event; following the artist is not permitted",
+  closed: "Restricted-entry event"
+};
+
+const MIU_PLS_LOVE_TREND = {
+  tag: "#PlsLoveรักได้ไหม",
+  url: "https://x.com/hashtag/PlsLove%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%84%E0%B8%AB%E0%B8%A1"
+};
+const MIU_EVENT_TRENDS = {
+  "pls-love-filming-2026-06-01": [
+    MIU_PLS_LOVE_TREND,
+    { tag: "#ShootingPlsLove", url: "https://x.com/hashtag/ShootingPlsLove?src=hashtag_click" }
+  ],
+  "pls-love-filming-2026-07-01": [MIU_PLS_LOVE_TREND],
+  "bobbi-brown-2026-07-09": [
+    { tag: "#BobbiBrownxMiuNatsha", url: "https://x.com/hashtag/BobbiBrownxMiuNatsha" }
+  ],
+  "wear-your-safe-zone-2026-07-15": [
+    { tag: "#LMLenaMiuXLittleMiracle", url: "https://x.com/hashtag/LMLenaMiuXLittleMiracle" }
+  ],
+  "aurabangkok-2026-07-18": [
+    { tag: "#ลีน่าหมิวหน้าผิวออร่า", url: "https://x.com/hashtag/%E0%B8%A5%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%AB%E0%B8%99%E0%B9%89%E0%B8%B2%E0%B8%9C%E0%B8%B4%E0%B8%A7%E0%B8%AD%E0%B8%AD%E0%B8%A3%E0%B9%88%E0%B8%B2" },
+    { tag: "#AuraBangkokClinicxLenaMiu", url: "https://x.com/hashtag/AuraBangkokClinicxLenaMiu" }
+  ],
+  "girls-cup-2026-08-01": [
+    { tag: "#CH3GirlsCup2026", url: "https://x.com/hashtag/CH3GirlsCup2026" }
+  ],
+  "pls-love-filming-2026-08-02": [MIU_PLS_LOVE_TREND],
+  "vaseline-pro-derma-2026-08-07": [
+    { tag: "#VaselineGlycoxomeXMiu", url: "https://x.com/hashtag/VaselineGlycoxomeXMiu" }
+  ],
+  "weibo-gala-2026-08-08": [
+    { tag: "#WeiboGala2026xMiuNatsha", url: "https://x.com/hashtag/WeiboGala2026xMiuNatsha" }
+  ],
+  "legacy-2026-08-13": [
+    { tag: "#LegacyFashionXLenaMiu", url: "https://x.com/hashtag/LegacyFashionXLenaMiu" }
+  ],
+  "lena-miu-singapore-fanmeeting-2026-08-22": [
+    { tag: "#LenaMiu1stFMinSingapore", url: "https://x.com/hashtag/LenaMiu1stFMinSingapore" }
+  ],
+  "central-beauty-awards-2026-08-27": [
+    { tag: "#CentralBeautyAwards26xMiu", url: "https://x.com/hashtag/CentralBeautyAwards26xMiu" }
+  ],
+  "aura-no10-2026-08-28": [
+    { tag: "#AuraNo10xLenaMiu", url: "https://x.com/hashtag/AuraNo10xLenaMiu" }
+  ],
+  "y-entertain-awards-2026-09-03": [
+    { tag: "#YEntertainAwardsxLenaMiu", url: "https://x.com/hashtag/YEntertainAwardsxLenaMiu" }
+  ],
+  "pls-love-blessing-2026-09-09": [
+    MIU_PLS_LOVE_TREND,
+    { tag: "#บวงสรวงPlsLoveรักได้ไหม", url: "https://x.com/hashtag/%E0%B8%9A%E0%B8%A7%E0%B8%87%E0%B8%AA%E0%B8%A3%E0%B8%A7%E0%B8%87PlsLove%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%84%E0%B8%AB%E0%B8%A1" }
+  ],
+  "pls-love-premiere-2026-09-11": [
+    MIU_PLS_LOVE_TREND,
+    { tag: "#PlsLoveรักได้ไหมEP1", url: "https://x.com/hashtag/PlsLove%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%84%E0%B8%AB%E0%B8%A1EP1" }
+  ],
+  "head-shoulders-plus-2026-09-14": [
+    { tag: "#HeadandShouldersPlusxLenaMiu", url: "https://x.com/hashtag/HeadandShouldersPlusxLenaMiu" }
+  ],
+  "snatch-launch-2026-09-24": [
+    { tag: "#MiuXSnatchTH", url: "https://x.com/hashtag/MiuXSnatchTH" }
+  ],
+  "pls-love-promotion-2026-09-25": [
+    MIU_PLS_LOVE_TREND,
+    { tag: "#PlsLoveรักได้ไหมEP3", url: "https://x.com/hashtag/PlsLove%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%84%E0%B8%AB%E0%B8%A1EP3" }
+  ],
+  "amr-de-saison-2026-09-30": [
+    { tag: "#AMRDeSaisonXMiu", url: "https://x.com/hashtag/AMRDeSaisonXMiu" }
+  ],
+  "flex-1045-2026-10-02": [
+    { tag: "#Flex1045xPLSLoveรักได้ไหม", url: "https://x.com/hashtag/Flex1045xPLSLove%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%84%E0%B8%AB%E0%B8%A1" }
+  ],
+  "chanel-paris-fashion-week-2026-10-05": [
+    { tag: "#CHANELSS27xLenaMiu", url: "https://x.com/hashtag/CHANELSS27xLenaMiu" }
+  ],
+  "pls-love-promotion-2026-10-14": [MIU_PLS_LOVE_TREND],
+  "onitsuka-tiger-popup-2026-10-15": [
+    { tag: "#LenaMiuXOnitsukaTiger", url: "https://x.com/hashtag/LenaMiuXOnitsukaTiger" }
+  ],
+  "fan-scene-tee-yod-2026-10-15": [
+    { tag: "#ธี่หยดสมิงเขาขวางxลีน่าหมิว", url: "https://x.com/hashtag/%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%94%E0%B8%AA%E0%B8%A1%E0%B8%B4%E0%B8%87%E0%B9%80%E0%B8%82%E0%B8%B2%E0%B8%82%E0%B8%A7%E0%B8%B2%E0%B8%87x%E0%B8%A5%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B4%E0%B8%A7" }
+  ],
+  "keb-dao-caltex-2026-10-19": [
+    { tag: "#CALTEXKEBDAOxMIU", url: "https://x.com/hashtag/CALTEXKEBDAOxMIU?src=hashtag_click" }
+  ],
+  "lena-miu-taipei-fanmeeting-2026-10-23": [
+    { tag: "#LenaMiu2ndFMinTaipei", url: "https://x.com/hashtag/LenaMiu2ndFMinTaipei?src=hashtag_click" }
+  ],
+  "eveandboy-underground-2026-10-26": [
+    { tag: "#EVEANDBOYxLenaMiu", url: "https://x.com/hashtag/EVEANDBOYxLenaMiu?src=hashtag_click" }
+  ],
+  "pls-love-promotion-2026-10-30": [
+    { tag: "#PlsLoveรักได้ไหมFinalEP", url: "https://x.com/hashtag/PlsLove%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%84%E0%B8%AB%E0%B8%A1FinalEP?src=hashtag_click"}
+  ],
+  "ch3-calendar-signing-2026-11-17": [
+    { tag: "#LenaMiuCalendar2027", url: "https://x.com/hashtag/LenaMiuCalendar2027?src=hashtag_click" }
+  ],
+  "longchamp-green-popup-2026-11-18": [
+    { tag: "#MiuxLongchampSiamParagon", url: "https://x.com/hashtag/MiuxLongchampSiamParagon?src=hashtag_click" }
+  ],
+  "xiaomi-haus-2026-11-18": [
+    { tag: "#Xiaomi18ProSeriesxLenaMiu", url: "https://x.com/hashtag/Xiaomi18ProSeriesxLenaMiu?src=hashtag_click" }
+  ],
+  "lena-miu-birthday-party-2026-11-22": [
+    { tag: "#LENAMIUBDParty", url: "https://x.com/hashtag/LENAMIUBDParty?src=hashtag_click" }
+  ],
+  "dreamy-loy-krathong-2026-11-23": [
+    { tag: "#DreamyFruitTeaXLenaMiu", url: "https://x.com/hashtag/DreamyFruitTeaXLenaMiu?src=hashtag_click" }
+  ],
+  "iconsiam-loy-krathong-2026-11-24": [
+    { tag: "#LoyKrathongICONSIAMxLenaMiu", url: "https://x.com/hashtag/LoyKrathongICONSIAMxLenaMiu?src=hashtag_click" }
+  ]
+};
+
+// 活动照片放到 dist/assets/media/events/，再在这里填写相对路径。
+// 例如："flex-1045-2026-02-10": "./assets/media/events/flex-1045.jpg"
+const MIU_EVENT_COVERS = {
+  "lena-miu-wuhan-fansign-2026-11-14": "./assets/media/events/2026-11-14_wuhan-fansign.png",
+  "ch3-calendar-signing-2026-11-17": "./assets/media/events/2026-11-17_calendar.jpg",
+  "xiaomi-haus-2026-11-18": "./assets/media/events/2026-11-18_xiaomi.png",
+  "longchamp-green-popup-2026-11-18": "./assets/media/events/2026-11-18_longchamp-02.png",
+  "lena-miu-birthday-party-2026-11-22": "./assets/media/events/2026-11-22_birthday-party-02.png",
+  "dreamy-loy-krathong-2026-11-23": "./assets/media/events/2026-11-23_dreamy.jpg",
+  "iconsiam-loy-krathong-2026-11-24": "./assets/media/events/2026-11-24_iconsiam.jpg",
+  "pls-love-promotion-2026-10-30": "./assets/media/events/2026-10-30_plslovefinalEP.jpeg",
+  "eveandboy-underground-2026-10-26": "./assets/media/events/2026-10-26_eveandboy.jpeg",
+  "lena-miu-taipei-fanmeeting-2026-10-23": "./assets/media/events/2026-10-23_taipei2ndfm.jpeg",
+  "keb-dao-caltex-2026-10-19": "./assets/media/events/2026-10-19_CALTEXKEBDAO.jpeg",
+  "y-entertain-awards-2026-09-03": "./assets/media/events/2026-09-03_YEntertainAwards.jpeg",
+  "salisa-miu-launch-2026-09-02": "./assets/media/events/2026-09-02_salisa.jpeg",
+  "pls-love-blessing-2026-09-09": "./assets/media/events/2026-09-09_plsloveqifu.jpeg",
+  "pls-love-premiere-2026-09-11": "./assets/media/events/2026-09-11_ep1.jpeg",
+  "fan-scene-tee-yod-2026-10-15": "./assets/media/events/2026-10-15_fanscene.jpeg",
+  "onitsuka-tiger-popup-2026-10-15": "./assets/media/events/2026-10-15_onitsukatiger.jpeg",
+  "pls-love-promotion-2026-10-14": "./assets/media/events/2026-10-14_dianming.JPG",
+  "chanel-paris-fashion-week-2026-10-05": "./assets/media/events/2026-10-05_chanel.jpeg",
+  "flex-1045-2026-10-02": "./assets/media/events/2026-10-02_flex.jpeg",
+  "amr-de-saison-2026-09-30": "./assets/media/events/2026-09-29_AMR.jpeg",
+  "snatch-launch-2026-09-24": "./assets/media/events/2026-09-24_snatch.jpeg",
+  "head-shoulders-plus-2026-09-14": "./assets/media/events/2026-09-14_headandshoulders.jpeg",
+  "central-beauty-awards-2026-08-27": "./assets/media/events/2026-08-27_centralbeauty.jpeg",
+  "aura-no10-2026-08-28": "./assets/media/events/2026-08-28_aurano10.jpeg",
+  "lena-miu-singapore-fanmeeting-2026-08-22": "./assets/media/events/2026-08-22_LenaMiu1stFMinSingapore.jpeg",
+  "legacy-2026-08-13": "./assets/media/events/2026-08-13_legacyfasion.jpeg",
+  "weibo-gala-2026-08-08": "./assets/media/events/2026-08-08_weibogala.jpeg",
+  "vaseline-pro-derma-2026-08-07": "./assets/media/events/2026-08-07_vaseline.jpeg",
+  "girls-cup-2026-08-01": "./assets/media/events/2026-08-01_girlscup.JPG",
+  "aurabangkok-2026-07-18": "./assets/media/events/2026-07-18_AuraBangkokClinic.jpeg",
+  "wear-your-safe-zone-2026-07-15": "./assets/media/events/2026-07-15_littlemiracle.jpeg",
+  "bobbi-brown-2026-07-09": "./assets/media/events/2026-07-09_bobbobrown.jpeg",
+};
+
+// 封面图片原始发布链接。收到来源后按活动 id 逐条填写。
+const MIU_EVENT_COVER_SOURCES = {
+  "bobbi-brown-2026-07-09": "https://x.com/lenamiu_ch3/status/2075189721006047590?s=12",
+  "wear-your-safe-zone-2026-07-15": "https://x.com/miunatsha_fans/status/2077367879226503636?s=12",
+  "aurabangkok-2026-07-18": "https://x.com/lenamiu_ch3/status/2078495466296394224?s=12",
+  "girls-cup-2026-08-01": "https://www.instagram.com/p/DbkrtT0iUEI/?evlk=MW5rZm1mOW5uajR5aQ==",
+  "vaseline-pro-derma-2026-08-07": "https://x.com/lenamiu_ch3/status/2085757539967479933?s=12",
+  "weibo-gala-2026-08-08": "https://x.com/lenamiu_ch3/status/2086025793206202795?s=12",
+  "legacy-2026-08-13": "https://x.com/miunatsha_fans/status/2087866905222840324?s=12",
+  "lena-miu-singapore-fanmeeting-2026-08-22": "https://x.com/vivivivianx_x/status/2091115583802941644?s=12",
+  "central-beauty-awards-2026-08-27": "https://x.com/lenamiu_ch3/status/2092997643647770738?s=12",
+  "aura-no10-2026-08-28": "https://x.com/miunatsha_fans/status/2093287820068815201?s=12",
+  "salisa-miu-launch-2026-09-02": "https://www.instagram.com/p/Dc5vNElE58w",
+  "y-entertain-awards-2026-09-03": "https://x.com/miunatsha_fans/status/2095467395574100154?s=12",
+  "pls-love-blessing-2026-09-09": "https://x.com/weed_ent/status/2097535107288715742?s=12",
+  "pls-love-premiere-2026-09-11": "https://x.com/weed_ent/status/2098357085134295062?s=12",
+  "head-shoulders-plus-2026-09-14": "https://x.com/miunatsha_fans/status/2099429293545898178?s=12",
+  "snatch-launch-2026-09-24": "https://x.com/lenamiu_ch3/status/2103081375763226786?s=12",
+  "flex-1045-2026-10-02": "https://x.com/miunatsha_fans/status/2106004500016451668?s=12",
+  "pls-love-promotion-2026-10-14": "https://x.com/miuhouse_th/status/2110536220715647163?s=12",
+  "fan-scene-tee-yod-2026-10-15": "https://x.com/_09jannn/status/2110758388594536876?s=12",
+  "onitsuka-tiger-popup-2026-10-15": "https://x.com/miunatsha_fans/status/2110665204124270855?s=12",
+  "keb-dao-caltex-2026-10-19": "https://x.com/lenamiu_ch3/status/2112212176299823289?s=12",
+  "lena-miu-taipei-fanmeeting-2026-10-23": "https://x.com/beefclenamiu/status/2113556577747923383?s=12",
+  "eveandboy-underground-2026-10-26": "https://x.com/healjaient/status/2114658549465039271?s=12",
+  "pls-love-promotion-2026-10-30": "https://x.com/gaschill/status/2116200692851589582?s=12",
+  "lena-miu-wuhan-fansign-2026-11-14": "https://x.com/bears1ans/status/2121692621009768502?s=12",
+  "ch3-calendar-signing-2026-11-17": "https://x.com/saowhyy_/status/2122952437573300593?s=12",
+  "longchamp-green-popup-2026-11-18": "https://weibo.com/8404280456/RrXrLr1nc",
+  "xiaomi-haus-2026-11-18": "https://weibo.com/8404280456/RrYYFnXHZ",
+  "lena-miu-birthday-party-2026-11-22": "https://x.com/gaschill/status/2124467219317018694?s=12",
+  "dreamy-loy-krathong-2026-11-23": "https://x.com/miunatsha_fans/status/2124828496212164792?s=12",
+  "iconsiam-loy-krathong-2026-11-24": "https://x.com/iconsiam/status/2125161982668284151?s=12"
+};
+
+function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", condition = "") {
+  const eventTime = time || "23:59:59";
+  const isCompleted = new Date(`${date}T${eventTime.length === 5 ? `${eventTime}:00` : eventTime}+07:00`) < new Date();
+  const timeZh = time ? `时间：${time}（当地时间）。` : "";
+  const timeEn = time ? `Time: ${time} (local time). ` : "";
+  const conditionZh = MIU_SCHEDULE_CONDITION_ZH[condition]
+    ? `${MIU_SCHEDULE_CONDITION_ZH[condition]}。`
+    : "";
+  const conditionEn = MIU_SCHEDULE_CONDITION_EN[condition]
+    ? `${MIU_SCHEDULE_CONDITION_EN[condition]}. `
+    : "";
+
+  return {
+    id,
+    titleZh,
+    titleEn,
+    date,
+    time,
+    city,
+    venue,
+    status: isCompleted ? "completed" : "upcoming",
+    isDemo: false,
+    officialOnly: false,
+    sourceUrl: MIU_SCHEDULE_SOURCE,
+    coverImage: MIU_EVENT_COVERS[id] || "",
+    coverSourceUrl: MIU_EVENT_COVER_SOURCES[id] || "",
+    trends: MIU_EVENT_TRENDS[id] || [],
+    noteZh: `${timeZh}${conditionZh}根据 LenaMiu 行程页整理，具体信息以主办方或艺人官方公告为准。`,
+    noteEn: `${timeEn}${conditionEn}Compiled from the LenaMiu schedule page; defer to official artist or organizer announcements.`
+  };
+}
+
+/* 行程页。活动物料以后也统一放在本文件的 materials 数组中。 */
+window.MIU_ARCHIVE_CONTENT.pages.schedule = {
+  events: [
+    miuSchedule("flex-1045-2026-02-10", "Flex 104.5 FM 节目", "Flex 104.5 FM", "2026-02-10", "Bangkok", "Lido Connect, Siam Square", "19:00", "open-no-follow"),
+    miuSchedule("midsummer-dream-fansign-2026-06-20", "LenaMiu Midsummer Dream 广东签售会", "LenaMiu Midsummer Dream FanSign in Guangdong", "2026-06-20", "Guangdong, China", "待确认", "18:00", "closed"),
+    miuSchedule("bobbi-brown-2026-07-09", "Bobbi Brown Vitamin Enriched Face Base 活动", "Bobbi Brown Vitamin Enriched Face Base", "2026-07-09", "Thailand", "Hall of Fame, M Floor, Siam Paragon", "18:30", "open"),
+    miuSchedule("wear-your-safe-zone-2026-07-15", "WEAR YOUR SAFE ZONE 活动", "WEAR YOUR SAFE ZONE", "2026-07-15", "待公布", "待公布", "16:00", "closed"),
+    miuSchedule("aurabangkok-2026-07-18", "AuraBangkok 见面会", "Lena-Miu Meet & Greet", "2026-07-18", "Bangkok", "One Bangkok, Parade Square, G Floor", "", "open-no-follow"),
+    miuSchedule("girls-cup-2026-08-01", "Girls Cup presented by มาม่า", "Girls Cup Presented by มาม่า", "2026-08-01", "Thailand", "BITEC Live", "", "closed"),
+    miuSchedule("vaseline-pro-derma-2026-08-07", "Vaseline Pro Derma Glycoxome Pop-Up Lab", "Vaseline Pro Derma Glycoxome Pop-Up Lab", "2026-08-07", "Thailand", "Sphere Gallery 1, M Floor, EMSPHERE", "19:00", "open-no-follow"),
+    miuSchedule("weibo-gala-2026-08-08", "Weibo Gala 2026", "Weibo Gala 2026", "2026-08-08", "Bangkok, Thailand", "Paragon Hall, 5th Floor, Siam Paragon", "", "closed"),
+    miuSchedule("legacy-2026-08-13", "LEGACY 活动", "LEGACY", "2026-08-13", "Thailand", "Charoen Nakhon Hall & Thara Hall, M Floor, ICONSIAM", "17:00", "open-no-follow"),
+    miuSchedule("lena-miu-singapore-fanmeeting-2026-08-22", "LenaMiu 新加坡首次粉丝见面会", "LenaMiu 1st Fan Meeting in Singapore", "2026-08-22", "Singapore", "Capitol Theatre", "16:00", "closed"),
+    miuSchedule("central-beauty-awards-2026-08-27", "CENTRAL BEAUTY AWARDS 2026", "CENTRAL BEAUTY AWARDS 2026", "2026-08-27", "Thailand", "G Floor, Central Chidlom", "17:30", "open-no-follow"),
+    miuSchedule("aura-no10-2026-08-28", "Aura No.10 活动", "Aura No.10 Event", "2026-08-28", "Thailand", "Central Post Office Bang Rak", "", "open-no-follow"),
+    miuSchedule("salisa-miu-launch-2026-09-02", "SALISA × Miu Natsha 系列发布", "SALISA × Miu Natsha Collection Launch", "2026-09-02", "待公布", "待公布", "", "closed"),
+    miuSchedule("y-entertain-awards-2026-09-03", "Y Entertain Awards 2026", "Y Entertain Awards 2026", "2026-09-03", "Thailand", "TRUE ICON HALL, 7F ICONSIAM", "16:00", "open-no-follow"),
+    miuSchedule("pls-love-blessing-2026-09-09", "《PLS Love รักได้ไหม》开机祈福仪式", "PLS Love รักได้ไหม Blessing Ceremony", "2026-09-09", "Thailand", "Channel 3 Nong Khaem", "10:39", "open-no-follow"),
+    miuSchedule("pls-love-premiere-2026-09-11", "《PLS Love รักได้ไหม》首映之夜", "PLS Love Premiere Night with LenaMiu", "2026-09-11", "Thailand", "Cinema 13, Major Cineplex Ratchayothin", "", "closed"),
+    miuSchedule("head-shoulders-plus-2026-09-14", "Head & Shoulders Plus 活动", "Head & Shoulders Plus Event", "2026-09-14", "Thailand", "Eden 1, 1F CentralWorld", "15:30", "open-no-follow"),
+    miuSchedule("snatch-launch-2026-09-24", "Snatch The New Standard 发布活动", "Snatch The New Standard Launch Event", "2026-09-24", "Thailand", "The Corner House", "18:00", "open-no-follow"),
+    miuSchedule("amr-de-saison-2026-09-30", "ÁMR DE SAÍSON 快闪活动", "ÁMR DE SAÍSON Pop-up at Lane Crawford", "2026-09-30", "Hong Kong", "Lane Crawford, Canton Road", "15:00", "open-no-follow"),
+    miuSchedule("flex-1045-2026-10-02", "Flex 104.5 FM 节目", "Flex 104.5 FM", "2026-10-02", "Thailand", "Lido Connect, Siam Square", "19:00", "open-no-follow"),
+    miuSchedule("chanel-paris-fashion-week-2026-10-05", "CHANEL 巴黎时装周活动", "CHANEL Paris Fashion Week", "2026-10-05", "Paris, France", "待公布", "19:00", "open-no-follow"),
+    miuSchedule("pls-love-promotion-2026-10-14", "《PLS Love รักได้ไหม》宣传活动", "PLS Love Promotion", "2026-10-14", "Thailand", "Maleenont Tower", "", "open-no-follow"),
+    miuSchedule("onitsuka-tiger-popup-2026-10-15", "Onitsuka Tiger YELLOW CONCEPT 快闪店开幕", "Onitsuka Tiger YELLOW CONCEPT Pop-up Store Opening", "2026-10-15", "Thailand", "G Floor, Central Embassy", "13:00", "open-no-follow"),
+    miuSchedule("fan-scene-tee-yod-2026-10-15", "Fan Scene Tee Yod 活动", "Fan Scene Tee Yod Event", "2026-10-15", "Thailand", "Siam Pavalai, Paragon Cineplex", "17:00", "closed"),
+    miuSchedule("keb-dao-caltex-2026-10-19", "KEB DAO by CALTEX 盛大开幕", "KEB DAO by CALTEX Grand Opening", "2026-10-19", "Thailand", "Glass Elevator Plaza, CentralWorld", "18:00", "open-no-follow"),
+    miuSchedule("lena-miu-taipei-fanmeeting-2026-10-23", "LenaMiu 台北粉丝见面会", "LenaMiu Love Meets You Fan Meeting in Taipei", "2026-10-23", "Taipei, Taiwan", "待公布", "16:30", "closed"),
+    miuSchedule("eveandboy-underground-2026-10-26", "EVEANDBOY THE NEW UNDERGROUND 活动", "EVEANDBOY THE NEW UNDERGROUND", "2026-10-26", "Thailand", "BTS Plaza, Siam Square One", "", "open-no-follow"),
+    miuSchedule("pls-love-promotion-2026-10-30", "《PLS Love รักได้ไหม》终映会", "PLS Love Promotion", "2026-10-30", "Thailand", "Maleenont Tower", "", "open-no-follow"),
+    miuSchedule("lena-miu-wuhan-fansign-2026-11-14", "LenaMiu 武汉签售会", "LenaMiu Fan Signing Event in Wuhan", "2026-11-14", "Wuhan, China", "待公布", "", "closed"),
+    miuSchedule("ch3-calendar-signing-2026-11-17", "Channel 3 2027 台历签售活动", "Channel 3 Calendar 2027 Signing Event", "2026-11-17", "Thailand", "Maleenont Tower Side Plaza", "16:00", "open-no-follow"),
+    miuSchedule("longchamp-green-popup-2026-11-18", "LONGCHAMP GREEN POP-UP 活动", "LONGCHAMP GREEN POP-UP", "2026-11-18", "Thailand", "Fashion Hall, Siam Paragon", "14:00", "open-no-follow"),
+    miuSchedule("xiaomi-haus-2026-11-18", "Xiaomi HAUS 活动", "Xiaomi HAUS", "2026-11-18", "Thailand", "EM Gallery, M Floor, EMSPHERE", "18:30", "open-no-follow"),
+    miuSchedule("lena-miu-birthday-party-2026-11-22", "Lena & Miu Girls Night Out 生日派对", "Lena & Miu Girls Night Out Birthday Party", "2026-11-22", "Thailand", "Union Hall, Union Mall", "", "closed"),
+    miuSchedule("dreamy-loy-krathong-2026-11-23", "DREAMY LOY KRATHONG WITH LENA MIU 水灯节活动", "DREAMY LOY KRATHONG WITH LENA MIU", "2026-11-23", "Thailand", "待公布", "", "closed"),
+    miuSchedule("iconsiam-loy-krathong-2026-11-24", "ICONSIAM THAICONIC LOY KRATHONG 2026", "ICONSIAM THAICONIC LOY KRATHONG 2026", "2026-11-24", "Thailand", "River Park, ICONSIAM", "18:00", "open-no-follow"),
+    miuSchedule("vananava-splash-of-love-2026-12-12", "Lena-Miu × VANANAVA Splash of Love Mission", "Lena-Miu × VANANAVA Splash of Love Mission", "2026-12-12", "Thailand", "待公布", "", "closed"),
+    miuSchedule("black-magic-coven-2026-12-15", "LenaMiu × Black Magic The Coven Has Chosen", "LenaMiu × Black Magic The Coven Has Chosen", "2026-12-15", "Thailand", "待公布", "", "closed"),
+    miuSchedule("lena-miu-hong-kong-fanmeeting-2026-12-19", "LENAMIU 香港首次粉丝见面会（12月19–20日）", "LENAMIU 1st Fan Meeting in Hong Kong (Dec 19–20)", "2026-12-19", "Hong Kong", "待公布", "", "closed"),
+    miuSchedule("lena-miu-tokyo-2026-12-26", "A FIRST SPECIAL MOMENT IN TOKYO WITH LENA & MIU", "A FIRST SPECIAL MOMENT IN TOKYO WITH LENA & MIU", "2026-12-26", "Tokyo, Japan", "待公布", "", "closed"),
+    miuSchedule("saming-thi-soeng-sang-gala-2026-12-28", "《สมิงที่เสิงสาง》电影首映礼", "สมิงที่เสิงสาง Movie Gala Premiere", "2026-12-28", "Thailand", "Major Avenue Ratchayothin Event Plaza", "17:00", "open-no-follow"),
+    miuSchedule("amazing-thailand-countdown-2027", "Amazing Thailand Countdown 2027", "Amazing Thailand Countdown 2027", "2026-12-31", "Thailand", "River Park, ICONSIAM", "18:30", "open-no-follow")
+  ],
+  materials: []
+};
+
+/* source: dist/data/pages/upcoming.js */
+/* 待公布页 */
+window.MIU_ARCHIVE_CONTENT.pages.upcoming = [
+  {
+    "type": "OFFICIAL EVENT",
+    "date": "2026.12",
+    "titleZh": "待确认的新行程",
+    "titleEn": "New Schedule Awaiting Confirmation",
+    "noteZh": "确认公开信息后再展示具体时间与地点。",
+    "noteEn": "Publish exact time and location after the details are confirmed."
+  },
+  {
+    "type": "NEW WORK",
+    "date": "TBA",
+    "titleZh": "待公布的新作品",
+    "titleEn": "Upcoming Work To Be Announced",
+    "noteZh": "可补充角色、平台与首播日期。",
+    "noteEn": "Add role, platform and premiere date when announced."
+  }
+];
+
+/* source: dist/data/pages/hashtags.js */
+/* 话题标签页 */
+window.MIU_ARCHIVE_CONTENT.pages.hashtags = [
+  "#MiuNatsha",
+  "#มิ้วณัชชา",
+  "#MIUARCHIVE",
+  "#MiuNatshaUpdates"
+];
+
+/* source: dist/data/pages/albums.js */
+/* 图片与视频合集页 */
+window.MIU_ARCHIVE_CONTENT.pages.albums = { materials: [
+  {
+    "id": "sample-gallery",
+    "titleZh": "活动高清图集 · 示例",
+    "titleEn": "Event Photo Set · Sample",
+    "date": "2026-09-18",
+    "type": "image",
+    "category": "albums",
+    "eventId": "",
+    "summaryZh": "同一行程下可以放入多条图片、视频、文字和链接物料。",
+    "summaryEn": "An event folder can contain multiple photo, video, text and link entries.",
+    "tags": [
+      "图集",
+      "高清",
+      "原始链接"
+    ],
+    "sourceUrl": "https://instagram.com/mmiunatshaa",
+    "src": ""
+  }
+] };
+
+/* source: dist/data/pages/shows.js */
+/* 节目与直播页 */
+window.MIU_ARCHIVE_CONTENT.pages.shows = { materials: [
+  {
+    "id": "sample-show",
+    "titleZh": "节目片段与播出信息 · 示例",
+    "titleEn": "Show Clip & Airing Info · Sample",
+    "date": "2026-07-12",
+    "type": "link",
+    "category": "shows",
+    "eventId": "",
+    "summaryZh": "适合收录综艺、访谈、直播回放与官方观看地址。",
+    "summaryEn": "For variety shows, interviews, livestream replays and official viewing links.",
+    "tags": [
+      "节目",
+      "回放",
+      "链接"
+    ],
+    "sourceUrl": "https://youtube.com/@MIUNATSHAA",
+    "src": ""
+  }
+] };
+
+/* source: dist/data/pages/merch.js */
+/* 官方周边页 */
+window.MIU_ARCHIVE_CONTENT.pages.merch = { materials: [
+  {
+    "id": "sample-merch",
+    "titleZh": "官方周边信息 · 示例",
+    "titleEn": "Official Merchandise · Sample",
+    "date": "2026-05-20",
+    "type": "link",
+    "category": "merch",
+    "eventId": "",
+    "summaryZh": "本站只记录官方周边信息和购买来源，不直接提供交易功能。",
+    "summaryEn": "This archive only lists official merchandise and purchase sources; it does not process sales.",
+    "tags": [
+      "周边",
+      "官方",
+      "购买链接"
+    ],
+    "sourceUrl": "https://instagram.com/mmiunatshaa",
+    "src": ""
+  }
+] };
+
+/* source: dist/data/pages/news.js */
+/* 新闻资料；目前不在主导航中，供搜索与后续页面使用。 */
+window.MIU_ARCHIVE_CONTENT.pages.news = { materials: [
+  {
+    "id": "sample-interview",
+    "titleZh": "媒体采访整理 · 示例",
+    "titleEn": "Media Interview · Sample",
+    "date": "2026-08-28",
+    "type": "text",
+    "category": "news",
+    "eventId": "",
+    "summaryZh": "可以整理采访摘要、发布日期和原文链接，避免复制整篇受版权保护的内容。",
+    "summaryEn": "Archive a short summary, publication date and original URL without reproducing copyrighted articles.",
+    "tags": [
+      "采访",
+      "媒体",
+      "文字"
+    ],
+    "sourceUrl": "https://weibo.com/n/MiuNatsha",
+    "src": ""
+  }
+] };
+
+/* source: dist/data/brands/cezanne.js */
+/* CEZANNE 品牌页：品牌资料与该品牌全部物料放在一起。 */
+window.MIU_ARCHIVE_CONTENT.brands.cezanne = {
+  partner: {
+  "id": "cezanne",
+  "zh": "CEZANNE",
+  "en": "CEZANNE",
+  "coverImage": "./assets/media/brands/cezanne/cezanne-cover.png",
+  "coverPosition": "center",
+  "roleZh": "泰国首位代言人",
+  "roleEn": "First Thai Presenter",
+  "since": "2026-11-09",
+  "slogan": "FEEL LIKE หมิว",
+  "positioningZh": "CEZANNE Poreless Fix Powder · 轻盈柔焦，适配每天不同的妆容与状态",
+  "positioningEn": "CEZANNE Poreless Fix Powder · a lightweight, soft-focus finish for every look and every day",
+  "announcementZh": "Miu Natsha 成为 CEZANNE 泰国首位代言人。品牌以 SWEET DAY、WORKING DAY、FREE DAY 三种日常状态呈现 Poreless Fix Powder 的柔焦、轻盈与控油表现，并以“FEEL LIKE Miu”表达每天不同的自我风格。",
+  "announcementEn": "Miu Natsha becomes CEZANNE's first Thai presenter. SWEET DAY, WORKING DAY and FREE DAY introduce the Poreless Fix Powder through three everyday moods, highlighting its soft-focus finish, lightweight comfort and oil control under the message “FEEL LIKE Miu.”",
+  "announcementImage": "./assets/media/brands/cezanne/cezanne-announcement.png",
+  "officialUrl": "https://www.instagram.com/cezanne.thailand/"
+},
+  materials: [
+  {
+    "id": "cezanne-product-teaser-2026-11-02",
+    "titleZh": "CEZANNE Poreless Fix Powder 产品预热",
+    "titleEn": "CEZANNE Poreless Fix Powder Product Teaser",
+    "date": "2026-11-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "以粉饼镜面与产品特写开启 CEZANNE Thailand 代言合作预热。",
+    "summaryEn": "A product close-up introducing CEZANNE Thailand's presenter campaign.",
+    "tags": [
+      "CEZANNEThailand",
+      "PorelessFixPowder",
+      "Teaser"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2117165755892719726",
+    "src": "./assets/media/brands/cezanne/cezanne-product-teaser.jpg"
+  },
+  {
+    "id": "cezanne-presenter-teaser-2026-11-05",
+    "titleZh": "CEZANNE Thailand 代言人悬念预告",
+    "titleEn": "CEZANNE Thailand Presenter Reveal Teaser",
+    "date": "2026-11-05",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "以人物剪影预告 CEZANNE Thailand 代言人身份。",
+    "summaryEn": "A silhouette teaser for CEZANNE Thailand's presenter reveal.",
+    "tags": [
+      "CEZANNEThailand",
+      "Presenter",
+      "Teaser"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2118260781141950681",
+    "src": "./assets/media/brands/cezanne/cezanne-presenter-teaser.jpg"
+  },
+  {
+    "id": "cezanne-sweet-day-2026-11-17",
+    "titleZh": "EVERYDAY CEZANNE · SWEET DAY",
+    "titleEn": "EVERYDAY CEZANNE · SWEET DAY",
+    "date": "2026-11-17",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "以清透甜美的妆容呈现 Poreless Fix Powder 的柔焦效果。",
+    "summaryEn": "A fresh, sweet look highlighting the soft-focus finish of Poreless Fix Powder.",
+    "sourceTitleZh": "EVERYDAY CEZANNE · 三种日常状态",
+    "sourceTitleEn": "EVERYDAY CEZANNE · THREE EVERYDAY MOODS",
+    "sourceSummaryZh": "官方以 SWEET DAY、WORKING DAY、FREE DAY 三种造型呈现 Poreless Fix Powder 的柔焦、轻盈与控油表现，让不同生活状态都能“FEEL LIKE Miu”。",
+    "sourceSummaryEn": "The official series moves through SWEET DAY, WORKING DAY and FREE DAY to show the powder's soft-focus, lightweight and oil-control finish across Miu's everyday looks.",
+    "tags": [
+      "CEZANNEThailand",
+      "EVERYDAYCEZANNE",
+      "SweetDay"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2122645941388005828",
+    "src": "./assets/media/brands/cezanne/cezanne-sweet-day.jpg"
+  },
+  {
+    "id": "cezanne-working-day-2026-11-17",
+    "titleZh": "EVERYDAY CEZANNE · WORKING DAY",
+    "titleEn": "EVERYDAY CEZANNE · WORKING DAY",
+    "date": "2026-11-17",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "适合工作日的干净柔焦妆效，突出轻盈与控油表现。",
+    "summaryEn": "A polished working-day look emphasizing lightweight comfort and oil control.",
+    "tags": [
+      "CEZANNEThailand",
+      "EVERYDAYCEZANNE",
+      "WorkingDay"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2122645941388005828",
+    "src": "./assets/media/brands/cezanne/cezanne-working-day.jpg"
+  },
+  {
+    "id": "cezanne-free-day-2026-11-17",
+    "titleZh": "EVERYDAY CEZANNE · FREE DAY",
+    "titleEn": "EVERYDAY CEZANNE · FREE DAY",
+    "date": "2026-11-17",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "以轻松活力的造型呈现适合日常活动的轻盈底妆。",
+    "summaryEn": "A relaxed, active look presenting a lightweight base for everyday activities.",
+    "tags": [
+      "CEZANNEThailand",
+      "EVERYDAYCEZANNE",
+      "FreeDay"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2122645941388005828",
+    "src": "./assets/media/brands/cezanne/cezanne-free-day.jpg"
+  },
+  {
+    "id": "cezanne-everyday-horizontal-2026-11-09",
+    "titleZh": "EVERYDAY CEZANNE 主视觉",
+    "titleEn": "EVERYDAY CEZANNE Hero Visual",
+    "date": "2026-11-09",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 与 CEZANNE Poreless Fix Powder 的横版品牌主视觉。",
+    "summaryEn": "A landscape hero visual featuring Miu Natsha and CEZANNE Poreless Fix Powder.",
+    "tags": [
+      "CEZANNEThailand",
+      "EVERYDAYCEZANNE",
+      "MiuNatsha"
+    ],
+    "sourceUrl": "https://www.instagram.com/cezanne.thailand/",
+    "src": "./assets/media/brands/cezanne/cezanne-everyday-horizontal.jpg"
+  },
+  {
+    "id": "cezanne-birthday-2026-11-25",
+    "titleZh": "CEZANNE × Miu 生日视觉",
+    "titleEn": "CEZANNE × Miu Birthday Visual",
+    "date": "2026-11-25",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "CEZANNE 以粉色生日主题视觉为品牌代言人 Miu 送上祝福，祝愿她继续闪耀并收获无尽幸福。",
+    "summaryEn": "CEZANNE celebrates presenter Miu with a pink birthday visual, wishing her continued radiance and endless happiness.",
+    "tags": [
+      "CEZANNEThailand",
+      "MiuNatsha",
+      "Birthday"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2125394034122162283",
+    "src": "./assets/media/brands/cezanne/cezanne-birthday.jpg"
+  },
+  {
+    "id": "cezanne-popup-portrait-2026",
+    "titleZh": "CEZANNE 快闪陈列 · 主视觉",
+    "titleEn": "CEZANNE Pop-up Display · Hero Visual",
+    "date": "2026-11-28",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "快闪现场的 Miu 代言主视觉与产品陈列。",
+    "summaryEn": "Miu's presenter visual and product display at the CEZANNE pop-up.",
+    "sourceTitleZh": "EVERYDAY CEZANNE · 线下快闪",
+    "sourceTitleEn": "EVERYDAY CEZANNE · POP-UP EXPERIENCE",
+    "sourceSummaryZh": "官方将 Poreless Fix Powder 与 Miu 的 EVERYDAY CEZANNE 造型带到线下，以粉蓝展台、产品陈列和人物立牌呈现完整快闪体验。",
+    "sourceSummaryEn": "The pop-up brings Poreless Fix Powder and Miu's EVERYDAY CEZANNE looks offline through a pink-and-blue booth, product displays and campaign standees.",
+    "tags": [
+      "CEZANNEThailand",
+      "PopUp",
+      "MiuNatsha"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2126611142072262671",
+    "src": "./assets/media/brands/cezanne/cezanne-popup-portrait.jpg"
+  },
+  {
+    "id": "cezanne-popup-booth-2026",
+    "titleZh": "CEZANNE 快闪陈列 · 展台",
+    "titleEn": "CEZANNE Pop-up Display · Booth",
+    "date": "2026-11-28",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "以粉色与浅蓝色呈现 Poreless Fix Powder 的快闪展台。",
+    "summaryEn": "A pink-and-blue pop-up booth for the Poreless Fix Powder campaign.",
+    "tags": [
+      "CEZANNEThailand",
+      "PopUp",
+      "PorelessFixPowder"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2126611142072262671",
+    "src": "./assets/media/brands/cezanne/cezanne-popup-booth.jpg"
+  },
+  {
+    "id": "cezanne-popup-standees-2026",
+    "titleZh": "CEZANNE 快闪陈列 · Miu 立牌",
+    "titleEn": "CEZANNE Pop-up Display · Miu Standees",
+    "date": "2026-11-28",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "快闪现场的 FREE DAY 造型人物立牌。",
+    "summaryEn": "FREE DAY campaign standees displayed at the pop-up.",
+    "tags": [
+      "CEZANNEThailand",
+      "PopUp",
+      "FreeDay"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2126611142072262671",
+    "src": "./assets/media/brands/cezanne/cezanne-popup-standees.jpg"
+  },
+  {
+    "id": "cezanne-popup-wide-2026",
+    "titleZh": "CEZANNE 快闪陈列 · 现场全景",
+    "titleEn": "CEZANNE Pop-up Display · Wide View",
+    "date": "2026-11-28",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "CEZANNE Poreless Fix Powder 快闪现场的整体陈列与人物立牌。",
+    "summaryEn": "A wide view of the CEZANNE Poreless Fix Powder pop-up and campaign standees.",
+    "tags": [
+      "CEZANNEThailand",
+      "PopUp",
+      "PorelessFixPowder"
+    ],
+    "sourceUrl": "https://x.com/CezanneThailand/status/2126611142072262671",
+    "src": "./assets/media/brands/cezanne/cezanne-popup-wide.jpg"
+  },
+  {
+    "id": "cezanne-video-2026",
+    "titleZh": "Miu Natsha · CEZANNE Thailand 首位泰国代言人",
+    "titleEn": "Miu Natsha · CEZANNE Thailand's First Thai Presenter",
+    "date": "2026-11-09",
+    "type": "video",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "官方视频正式欢迎 Miu Natsha 成为 CEZANNE Thailand 首位泰国代言人，并以 EVERYDAY CEZANNE 与 Poreless Fix Powder 开启合作。",
+    "summaryEn": "The official video welcomes Miu Natsha as CEZANNE Thailand's first Thai presenter, launching the partnership through EVERYDAY CEZANNE and Poreless Fix Powder.",
+    "tags": [
+      "CEZANNEThailand",
+      "EVERYDAYCEZANNE",
+      "Video"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DfjRBpdBdUj/",
+    "linkZh": "在 Instagram 观看视频",
+    "linkEn": "Watch on Instagram",
+    "src": "",
+    "poster": "./assets/media/brands/cezanne/cezanne-everyday-horizontal.jpg"
+  }
+]
+};
+
+/* source: dist/data/brands/purra.js */
+/* PURRA 品牌页：品牌资料与该品牌全部物料放在一起。 */
+window.MIU_ARCHIVE_CONTENT.brands.purra = {
+  partner: {
+  "id": "purra",
+  "zh": "PURRA",
+  "en": "PURRA",
+  "coverImage": "./assets/media/brands/purra/purra-cover.png",
+  "coverPosition": "center 22%",
+  "roleZh": "品牌大使",
+  "roleEn": "Brand Ambassador",
+  "since": "2026-10-15",
+  "slogan": "The Finest From Within",
+  "positioningZh": "Stylish Wellness · 从内而外的自然、自信与风格",
+  "positioningEn": "Stylish Wellness · authenticity, confidence and style from within",
+  "announcementZh": "PURRA 以“The Finest From Within”为主题发布 Miu Natsha 品牌视觉与官方影片，呈现自然、自信、活力与从内而外的优雅。",
+  "announcementEn": "PURRA presents Miu Natsha in its “The Finest From Within” campaign through official visuals and films celebrating authenticity, confidence, vitality and elegance from within.",
+  "announcementUrl": "https://x.com/PurraOfficial/status/2110563491803525584",
+  "officialUrl": "https://x.com/purraofficial",
+  "campaigns": [
+    {
+      "id": "purra-ambassador-2026",
+      "date": "2026-10-15",
+      "titleZh": "品牌大使官宣",
+      "titleEn": "Brand Ambassador Announcement",
+      "summaryZh": "PURRA 正式宣布 Miu Natsha 成为品牌大使，开启双方长期合作。",
+      "summaryEn": "PURRA officially welcomes Miu Natsha as Brand Ambassador, marking the start of their long-term partnership."
+    },
+    {
+      "id": "purra-first-serve-2026",
+      "date": "2026-10-29",
+      "titleZh": "PURRA THE FIRST SERVE",
+      "titleEn": "PURRA THE FIRST SERVE",
+      "summaryZh": "以网球、时尚与健康生活为核心的品牌活动，连接 Fashion、Lifestyle 与 Wellness。",
+      "summaryEn": "A tennis-led brand event connecting fashion, lifestyle and wellness."
+    },
+    {
+      "id": "purra-finest-within-2026",
+      "date": "2026-11-26",
+      "titleZh": "The Finest From Within",
+      "titleEn": "The Finest From Within",
+      "summaryZh": "以 Miu 的自然、自信与优雅诠释 PURRA 的长期品牌主张。",
+      "summaryEn": "PURRA's long-term brand story, embodied through Miu's authenticity, confidence and effortless elegance."
+    }
+  ]
+},
+  materials: [
+  {
+    "id": "purra-brand-ambassador-2026-10-15",
+    "titleZh": "Miu Natsha 成为 PURRA 品牌大使",
+    "titleEn": "Miu Natsha Named PURRA Brand Ambassador",
+    "date": "2026-10-15",
+    "type": "link",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-ambassador-2026",
+    "eventId": "",
+    "summaryZh": "An exceptional presence. A reflection of The Finest From Within. PURRA 正式宣布 Miu Natsha 成为品牌大使。",
+    "summaryEn": "An exceptional presence. A reflection of The Finest From Within. PURRA officially announces Miu Natsha as Brand Ambassador.",
+    "tags": [
+      "PurraxMiuNatsha",
+      "PurraMineralWater",
+      "BrandAmbassador"
+    ],
+    "sourceUrl": "https://x.com/PurraOfficial/status/2110563491803525584",
+    "linkZh": "查看品牌大使官宣",
+    "linkEn": "View the Brand Ambassador announcement",
+    "src": ""
+  },
+  {
+    "id": "purra-first-serve-2026-10-29",
+    "titleZh": "PURRA THE FIRST SERVE 品牌活动",
+    "titleEn": "PURRA THE FIRST SERVE Brand Event",
+    "date": "2026-10-29",
+    "type": "link",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-first-serve-2026",
+    "eventId": "",
+    "summaryZh": "网球体验、自然晚宴与夜间活动共同呈现 Stylish Wellness 概念。",
+    "summaryEn": "Tennis, an outdoor dinner and evening programming bring the Stylish Wellness concept to life.",
+    "tags": [
+      "PurraTheFirstServe",
+      "PurraRacquetClub",
+      "StylishWellness"
+    ],
+    "sourceUrl": "https://x.com/PurraOfficial/status/2116094456281915703",
+    "linkZh": "查看官方活动物料",
+    "linkEn": "View the official event post",
+    "src": ""
+  },
+  {
+    "id": "purra-finest-from-within-2026-11-26",
+    "titleZh": "The Finest From Within · 官方影片",
+    "titleEn": "The Finest From Within · Official Film",
+    "date": "2026-11-26",
+    "type": "video",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-finest-within-2026",
+    "eventId": "",
+    "summaryZh": "PURRA 官方影片由 Miu Natsha 演绎内在光芒、自然优雅与真实自我。",
+    "summaryEn": "PURRA's official film presents inner brilliance, effortless elegance and authenticity through Miu Natsha; this archive preserves the official visual and links to the original X post.",
+    "tags": [
+      "TheFinestFromWithin",
+      "PurraxMiuNatsha",
+      "OfficialFilm"
+    ],
+    "sourceUrl": "https://x.com/PurraOfficial/status/2125788544119845162",
+    "linkZh": "在 X 观看官方影片",
+    "linkEn": "Watch the official film on X",
+    "src": "",
+    "poster": "./assets/media/brands/purra/purra-finest-video-cover.png"
+  },
+  {
+    "id": "purra-bottle-teaser-2026-10-14",
+    "titleZh": "The Finest From Within · 瓶身预告视觉",
+    "titleEn": "The Finest From Within · Bottle Teaser Visual",
+    "date": "2026-10-14",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-ambassador-2026",
+    "eventId": "",
+    "summaryZh": "以 PURRA 矿泉水瓶轮廓揭晓 Miu Natsha 的蓝色造型，呼应品牌主张“The Finest From Within”。",
+    "summaryEn": "A bottle-shaped reveal introduces Miu Natsha's blue campaign look under PURRA's “The Finest From Within” message.",
+    "tags": [
+      "TheFinestFromWithin",
+      "PurraxMiuNatsha",
+      "CampaignVisual"
+    ],
+    "sourceUrl": "https://x.com/PurraOfficial/status/2110383216750412285",
+    "src": "./assets/media/brands/purra/purra-bottle-teaser.png"
+  },
+  {
+    "id": "purra-finest-portrait-2026-10-15",
+    "titleZh": "The Finest From Within · 品牌主视觉",
+    "titleEn": "The Finest From Within · Hero Visual",
+    "date": "2026-10-15",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-ambassador-2026",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 手持 PURRA 矿泉水，以清透蓝色造型呈现自然、自信与优雅。",
+    "summaryEn": "Miu Natsha holds PURRA mineral water in a clear blue visual expressing authenticity, confidence and elegance.",
+    "tags": [
+      "TheFinestFromWithin",
+      "PurraxMiuNatsha",
+      "HeroVisual"
+    ],
+    "sourceUrl": "https://x.com/PurraOfficial/status/2110563491803525584",
+    "src": "./assets/media/brands/purra/purra-cover.png"
+  },
+  {
+    "id": "purra-finest-collage-2026-10-19",
+    "titleZh": "The Finest From Within · 品牌拼贴视觉",
+    "titleEn": "The Finest From Within · Campaign Collage",
+    "date": "2026-10-19",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-ambassador-2026",
+    "eventId": "",
+    "summaryZh": "以多重造型、网球与 PURRA 矿泉水组成的品牌拼贴，连接时尚、运动与健康生活。",
+    "summaryEn": "A campaign collage combining multiple looks, tennis and PURRA mineral water across fashion, movement and wellness.",
+    "tags": [
+      "TheFinestFromWithin",
+      "StylishWellness",
+      "CampaignVisual"
+    ],
+    "sourceUrl": "https://x.com/PurraOfficial/status/2112104228768698738",
+    "src": "./assets/media/brands/purra/purra-finest-collage.png"
+  },
+  {
+    "id": "purra-tennis-visual-2026-10-30",
+    "titleZh": "PURRA Stylish Wellness · 网球场视觉",
+    "titleEn": "PURRA Stylish Wellness · Tennis Visual",
+    "date": "2026-10-30",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-first-serve-2026",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 的浅蓝网球造型官方物料，以户外运动场景延伸 PURRA 的 Stylish Wellness 概念。",
+    "summaryEn": "An official outdoor tennis visual featuring Miu Natsha in pale blue, extending PURRA's Stylish Wellness concept.",
+    "tags": [
+      "PurraxMiuNatsha",
+      "StylishWellness",
+      "Tennis"
+    ],
+    "sourceUrl": "https://x.com/PurraOfficial/status/2116094456281915703",
+    "src": "./assets/media/brands/purra/purra-tennis-visual.png"
+  },
+  {
+    "id": "purra-stylish-wellness-video-2026-12-01",
+    "titleZh": "PURRA Stylish Wellness · 官方影片",
+    "titleEn": "PURRA Stylish Wellness · Official Film",
+    "date": "2026-12-01",
+    "type": "video",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-finest-within-2026",
+    "eventId": "",
+    "summaryZh": "PURRA 官方发布的 Stylish Wellness 影片。",
+    "summaryEn": "PURRA's official Stylish Wellness film; this archive uses a frame from the official film as its poster and links to the original X post.",
+    "tags": [
+      "PurraxMiuNatsha",
+      "StylishWellness",
+      "OfficialFilm"
+    ],
+    "sourceUrl": "https://x.com/PurraOfficial/status/2127628848997281882",
+    "linkZh": "在 X 观看官方影片",
+    "linkEn": "Watch the official film on X",
+    "src": "",
+    "poster": "./assets/media/brands/purra/purra-stylish-wellness-video-cover.png"
+  }
+]
+};
+
+/* source: dist/data/brands/salisa.js */
+/* SALISA 品牌页 */
+window.MIU_ARCHIVE_CONTENT.brands.salisa = {
+  partner: {
+  "id": "salisa",
+  "zh": "SALISA",
+  "en": "SALISA",
+  "coverImage": "./assets/media/brands/salisa/salisa-cover.png",
+  "coverPosition": "center",
+  "roleZh": "联名系列创意合作",
+  "roleEn": "Collection Creative Partner",
+  "slogan": "SALISA × Miu Natsha",
+  "positioningZh": "从概念构思、服装设计到细节选择，Miu 全程参与联名系列的创作。",
+  "positioningEn": "Miu took part throughout the collaboration, from concept development and garment design to the selection of individual details.",
+  "announcementZh": "SALISA × Miu Natsha 推出 HIDDEN GEMS FW26 联名系列，以可颂和椒盐卷饼为灵感，带来长袖上衣、短款飞行夹克、可翻折裤脚牛仔裤及图案 T 恤。品牌同时公布了门店、国际配送与各平台的发售安排。",
+  "announcementEn": "SALISA × Miu Natsha introduces the HIDDEN GEMS FW26 collection, with croissant and pretzel motifs across a long-sleeve top, cropped bomber, foldable-hem jeans and graphic tees. The brand also announced its in-store, international shipping and platform launch plans.",
+  "announcementUrl": "https://www.instagram.com/p/Dc5vNElE58w/",
+  "officialUrl": "https://www.instagram.com/salisa_official/"
+},
+  materials: [
+    {
+      id: "salisa-hidden-gems-fw26-2026-09-05",
+      titleZh: "SALISA × Miu Natsha · HIDDEN GEMS FW26",
+      titleEn: "SALISA × Miu Natsha · HIDDEN GEMS FW26",
+      date: "2026-09-05",
+      type: "link",
+      category: "brands",
+      brandZh: "SALISA",
+      brandEn: "SALISA",
+      eventId: "",
+      summaryZh: "SALISA 以可颂与椒盐卷饼为灵感发布联名系列，包括长袖上衣、尼龙短款飞行夹克、可翻折裤脚牛仔裤及两款图案 T 恤。品牌公布 9 月 7 日起在 CentralWorld 二楼门店及面向国际配送的发售安排，9 月 9 日起登陆各平台。",
+      summaryEn: "SALISA reveals its croissant- and pretzel-inspired collaboration: a long-sleeve top, nylon cropped bomber, foldable-hem boyfriend jeans and two graphic tees. The post announces a September 7 launch at CentralWorld's second-floor store with international shipping, followed by availability across platforms on September 9.",
+      tags: ["SALISAxMiuNatsha", "HIDDENGEMS", "SALISAFW26"],
+      sourceUrl: "https://www.instagram.com/p/Dc5vNElE58w/",
+      linkZh: "查看 SALISA 官方帖子",
+      linkEn: "View SALISA's official post"
+    }
+  ]
+};
+
+/* source: dist/data/brands/other.js */
+/* 尚未建立独立详情页的品牌与临时品牌资料。 */
+window.MIU_ARCHIVE_CONTENT.brands.other = {
+  partners: [
+  {
+    "zh": "vaseline",
+    "en": "vaseline",
+    "coverImage": ""
+  },
+  {
+    "zh": "HandandShoulders",
+    "en": "HandandShoulders",
+    "coverImage": ""
+  }
+],
+  materials: [
+  {
+    "id": "sample-video",
+    "titleZh": "活动现场视频 · 示例",
+    "titleEn": "Event Video · Sample",
+    "date": "2026-09-18",
+    "type": "video",
+    "category": "brands",
+    "brandZh": "其他品牌",
+    "brandEn": "Other Brands",
+    "eventId": "",
+    "summaryZh": "视频可直接放在本站，同时保留原发布页面链接。替换 src 后即可播放。",
+    "summaryEn": "Videos can be hosted locally while retaining the original post URL. Replace src to enable playback.",
+    "tags": [
+      "品牌活动",
+      "现场",
+      "视频"
+    ],
+    "sourceUrl": "https://twitter.com/miunatshaa",
+    "src": "",
+    "poster": ""
+  }
+]
+};
+
+/* source: dist/data/content.js */
+/*
+ * 数据兼容入口。
+ * 具体内容请编辑 pages/ 或 brands/ 下的对应文件；本文件只负责组装渲染层需要的数据形状。
+ */
+(() => {
+  const source = window.MIU_ARCHIVE_CONTENT;
+  const brandSections = Object.values(source.brands);
+  const brandPartners = brandSections.flatMap(section => section.partners || (section.partner ? [section.partner] : []));
+  const brandMaterials = brandSections.flatMap(section => section.materials || []);
+  const pageMaterials = Object.values(source.pages).flatMap(page => (
+    page && !Array.isArray(page) && Array.isArray(page.materials) ? page.materials : []
+  ));
+
+  window.MIU_ARCHIVE_DATA = {
+    updatedAt: source.meta.updatedAt,
+    brandPartners,
+    artist: source.pages.artist,
+    screenWorks: source.pages.works,
+    events: source.pages.schedule?.events || [],
+    materials: [...brandMaterials, ...pageMaterials],
+    upcoming: source.pages.upcoming || [],
+    hashtags: source.pages.hashtags || []
+  };
+})();
