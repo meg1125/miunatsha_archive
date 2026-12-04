@@ -1,5 +1,11 @@
-import { readFile, writeFile } from "node:fs/promises";
+import { readFile, readdir, writeFile } from "node:fs/promises";
 import process from "node:process";
+
+/* 每个活动一个物料文件，新增活动只需在 schedule/ 下建文件，无需修改本列表。 */
+const scheduleSources = (await readdir("dist/data/schedule"))
+  .filter(name => name.endsWith(".js"))
+  .sort()
+  .map(name => `dist/data/schedule/${name}`);
 
 const sources = [
   "dist/data/registry.js",
@@ -7,9 +13,9 @@ const sources = [
   "dist/data/pages/artist.js",
   "dist/data/pages/works.js",
   "dist/data/pages/schedule.js",
+  ...scheduleSources,
   "dist/data/pages/upcoming.js",
   "dist/data/pages/hashtags.js",
-  "dist/data/pages/albums.js",
   "dist/data/pages/shows.js",
   "dist/data/pages/merch.js",
   "dist/data/pages/news.js",

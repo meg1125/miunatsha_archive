@@ -1,8 +1,8 @@
 /* 自动生成，请勿直接编辑。运行 npm run build:data 重新生成。 */
 
 /* source: dist/data/registry.js */
-/* 全站内容注册表。各页面与品牌文件只负责写入自己的数据。 */
-window.MIU_ARCHIVE_CONTENT = { meta: {}, pages: {}, brands: {} };
+/* 全站内容注册表。各页面、品牌与活动文件只负责写入自己的数据。 */
+window.MIU_ARCHIVE_CONTENT = { meta: {}, pages: {}, brands: {}, events: {} };
 
 /* source: dist/data/site.js */
 /* 全站级元信息；不要在这里放具体页面内容。 */
@@ -94,7 +94,7 @@ window.MIU_ARCHIVE_CONTENT.pages.works = [
     "platform": "Channel 3 · CH3 Plus",
     "summaryZh": "一次海边相遇让企业继承人 Pheem 与为家庭承担生活压力的 Pan 彼此靠近；重逢后，真实身份、误解与偏见成为两人感情的考验。",
     "summaryEn": "A seaside encounter draws business heiress Pheem toward Pan, who carries the weight of supporting her family. When they meet again, identity, misunderstanding and prejudice test their connection.",
-    "poster": "./assets/media/events/2026-10-30_plslovefinalEP.jpeg",
+    "poster": "./assets/media/events/2026-10-30_plslovefinalEP/2026-10-30_plslovefinalEP.jpeg",
     "trailerUrl": "https://www.youtube.com/watch?v=C_Nz2y_sDaE",
     "watchUrl": "https://ch3plus.com/drama/1830",
     "tags": [
@@ -130,8 +130,8 @@ window.MIU_ARCHIVE_CONTENT.pages.works = [
 /* source: dist/data/pages/schedule.js */
 /*
  * MIU ARCHIVE 内容数据
- * 添加物料时复制 materials 中的一条记录并修改；本文件不依赖数据库或接口。
- * 本地视频/图片请放到 dist/assets/media/，src 写成 ./assets/media/文件名。
+ * 本文件只维护行程列表、活动封面/来源/趋势标签。
+ * 每个活动的物料单独放在 schedule/<eventId>.js，构建时自动汇总。
  */
 
 const MIU_SCHEDULE_SOURCE = "https://lenamiu.com/en/schedule";
@@ -257,42 +257,42 @@ const MIU_EVENT_TRENDS = {
   ]
 };
 
-// 活动照片放到 dist/assets/media/events/，再在这里填写相对路径。
-// 例如："flex-1045-2026-02-10": "./assets/media/events/flex-1045.jpg"
+// 活动照片放到 dist/assets/media/events/日期_活动简称/ 子文件夹，再在这里填写相对路径。
+// 例如："flex-1045-2026-02-10": "./assets/media/events/2026-02-10_flex-1045/2026-02-10_flex-1045.jpg"
 const MIU_EVENT_COVERS = {
-  "lena-miu-wuhan-fansign-2026-11-14": "./assets/media/events/2026-11-14_wuhan-fansign.png",
-  "ch3-calendar-signing-2026-11-17": "./assets/media/events/2026-11-17_calendar.jpg",
-  "xiaomi-haus-2026-11-18": "./assets/media/events/2026-11-18_xiaomi.png",
-  "longchamp-green-popup-2026-11-18": "./assets/media/events/2026-11-18_longchamp-02.png",
-  "lena-miu-birthday-party-2026-11-22": "./assets/media/events/2026-11-22_birthday-party-02.png",
-  "dreamy-loy-krathong-2026-11-23": "./assets/media/events/2026-11-23_dreamy.jpg",
-  "iconsiam-loy-krathong-2026-11-24": "./assets/media/events/2026-11-24_iconsiam.jpg",
-  "pls-love-promotion-2026-10-30": "./assets/media/events/2026-10-30_plslovefinalEP.jpeg",
-  "eveandboy-underground-2026-10-26": "./assets/media/events/2026-10-26_eveandboy.jpeg",
-  "lena-miu-taipei-fanmeeting-2026-10-23": "./assets/media/events/2026-10-23_taipei2ndfm.jpeg",
-  "keb-dao-caltex-2026-10-19": "./assets/media/events/2026-10-19_CALTEXKEBDAO.jpeg",
-  "y-entertain-awards-2026-09-03": "./assets/media/events/2026-09-03_YEntertainAwards.jpeg",
-  "salisa-miu-launch-2026-09-02": "./assets/media/events/2026-09-02_salisa.jpeg",
-  "pls-love-blessing-2026-09-09": "./assets/media/events/2026-09-09_plsloveqifu.jpeg",
-  "pls-love-premiere-2026-09-11": "./assets/media/events/2026-09-11_ep1.jpeg",
-  "fan-scene-tee-yod-2026-10-15": "./assets/media/events/2026-10-15_fanscene.jpeg",
-  "onitsuka-tiger-popup-2026-10-15": "./assets/media/events/2026-10-15_onitsukatiger.jpeg",
-  "pls-love-promotion-2026-10-14": "./assets/media/events/2026-10-14_dianming.JPG",
-  "chanel-paris-fashion-week-2026-10-05": "./assets/media/events/2026-10-05_chanel.jpeg",
-  "flex-1045-2026-10-02": "./assets/media/events/2026-10-02_flex.jpeg",
-  "amr-de-saison-2026-09-30": "./assets/media/events/2026-09-29_AMR.jpeg",
-  "snatch-launch-2026-09-24": "./assets/media/events/2026-09-24_snatch.jpeg",
-  "head-shoulders-plus-2026-09-14": "./assets/media/events/2026-09-14_headandshoulders.jpeg",
-  "central-beauty-awards-2026-08-27": "./assets/media/events/2026-08-27_centralbeauty.jpeg",
-  "aura-no10-2026-08-28": "./assets/media/events/2026-08-28_aurano10.jpeg",
-  "lena-miu-singapore-fanmeeting-2026-08-22": "./assets/media/events/2026-08-22_LenaMiu1stFMinSingapore.jpeg",
-  "legacy-2026-08-13": "./assets/media/events/2026-08-13_legacyfasion.jpeg",
-  "weibo-gala-2026-08-08": "./assets/media/events/2026-08-08_weibogala.jpeg",
-  "vaseline-pro-derma-2026-08-07": "./assets/media/events/2026-08-07_vaseline.jpeg",
-  "girls-cup-2026-08-01": "./assets/media/events/2026-08-01_girlscup.JPG",
-  "aurabangkok-2026-07-18": "./assets/media/events/2026-07-18_AuraBangkokClinic.jpeg",
-  "wear-your-safe-zone-2026-07-15": "./assets/media/events/2026-07-15_littlemiracle.jpeg",
-  "bobbi-brown-2026-07-09": "./assets/media/events/2026-07-09_bobbobrown.jpeg",
+  "lena-miu-wuhan-fansign-2026-11-14": "./assets/media/events/2026-11-14_wuhan-fansign/2026-11-14_wuhan-fansign.png",
+  "ch3-calendar-signing-2026-11-17": "./assets/media/events/2026-11-17_calendar/2026-11-17_calendar.jpg",
+  "xiaomi-haus-2026-11-18": "./assets/media/events/2026-11-18_xiaomi/2026-11-18_xiaomi.png",
+  "longchamp-green-popup-2026-11-18": "./assets/media/events/2026-11-18_longchamp-02/2026-11-18_longchamp-02.png",
+  "lena-miu-birthday-party-2026-11-22": "./assets/media/events/2026-11-22_birthday-party-02/2026-11-22_birthday-party-02.png",
+  "dreamy-loy-krathong-2026-11-23": "./assets/media/events/2026-11-23_dreamy/2026-11-23_dreamy.jpg",
+  "iconsiam-loy-krathong-2026-11-24": "./assets/media/events/2026-11-24_iconsiam/2026-11-24_iconsiam.jpg",
+  "pls-love-promotion-2026-10-30": "./assets/media/events/2026-10-30_plslovefinalEP/2026-10-30_plslovefinalEP.jpeg",
+  "eveandboy-underground-2026-10-26": "./assets/media/events/2026-10-26_eveandboy/2026-10-26_eveandboy.jpeg",
+  "lena-miu-taipei-fanmeeting-2026-10-23": "./assets/media/events/2026-10-23_taipei2ndfm/2026-10-23_taipei2ndfm.jpeg",
+  "keb-dao-caltex-2026-10-19": "./assets/media/events/2026-10-19_CALTEXKEBDAO/2026-10-19_CALTEXKEBDAO.jpeg",
+  "y-entertain-awards-2026-09-03": "./assets/media/events/2026-09-03_YEntertainAwards/2026-09-03_YEntertainAwards.jpeg",
+  "salisa-miu-launch-2026-09-04": "./assets/media/events/2026-09-04_salisa/2026-09-04_salisa.jpeg",
+  "pls-love-blessing-2026-09-09": "./assets/media/events/2026-09-09_plsloveqifu/2026-09-09_plsloveqifu.jpeg",
+  "pls-love-premiere-2026-09-11": "./assets/media/events/2026-09-11_ep1/2026-09-11_ep1.jpeg",
+  "fan-scene-tee-yod-2026-10-15": "./assets/media/events/2026-10-15_fanscene/2026-10-15_fanscene.jpeg",
+  "onitsuka-tiger-popup-2026-10-15": "./assets/media/events/2026-10-15_onitsukatiger/2026-10-15_onitsukatiger.jpeg",
+  "pls-love-promotion-2026-10-14": "./assets/media/events/2026-10-14_dianming/2026-10-14_dianming.JPG",
+  "chanel-paris-fashion-week-2026-10-05": "./assets/media/events/2026-10-05_chanel/2026-10-05_chanel.jpeg",
+  "flex-1045-2026-10-02": "./assets/media/events/2026-10-02_flex/2026-10-02_flex.jpeg",
+  "amr-de-saison-2026-09-30": "./assets/media/events/2026-09-29_AMR/2026-09-29_AMR.jpeg",
+  "snatch-launch-2026-09-24": "./assets/media/events/2026-09-24_snatch/2026-09-24_snatch.jpeg",
+  "head-shoulders-plus-2026-09-14": "./assets/media/events/2026-09-14_headandshoulders/2026-09-14_headandshoulders.jpeg",
+  "central-beauty-awards-2026-08-27": "./assets/media/events/2026-08-27_centralbeauty/2026-08-27_centralbeauty.jpeg",
+  "aura-no10-2026-08-28": "./assets/media/events/2026-08-28_aurano10/2026-08-28_aurano10.jpeg",
+  "lena-miu-singapore-fanmeeting-2026-08-22": "./assets/media/events/2026-08-22_LenaMiu1stFMinSingapore/2026-08-22_LenaMiu1stFMinSingapore.jpeg",
+  "legacy-2026-08-13": "./assets/media/events/2026-08-13_legacyfasion/2026-08-13_legacyfasion.jpeg",
+  "weibo-gala-2026-08-08": "./assets/media/events/2026-08-08_weibogala/2026-08-08_weibogala.jpeg",
+  "vaseline-pro-derma-2026-08-07": "./assets/media/events/2026-08-07_vaseline/2026-08-07_vaseline.jpeg",
+  "girls-cup-2026-08-01": "./assets/media/events/2026-08-01_girlscup/2026-08-01_girlscup.JPG",
+  "aurabangkok-2026-07-18": "./assets/media/events/2026-07-18_AuraBangkokClinic/2026-07-18_AuraBangkokClinic.jpeg",
+  "wear-your-safe-zone-2026-07-15": "./assets/media/events/2026-07-15_littlemiracle/2026-07-15_littlemiracle.jpeg",
+  "bobbi-brown-2026-07-09": "./assets/media/events/2026-07-09_bobbobrown/2026-07-09_bobbobrown.jpeg",
 };
 
 // 封面图片原始发布链接。收到来源后按活动 id 逐条填写。
@@ -307,7 +307,7 @@ const MIU_EVENT_COVER_SOURCES = {
   "lena-miu-singapore-fanmeeting-2026-08-22": "https://x.com/vivivivianx_x/status/2091115583802941644?s=12",
   "central-beauty-awards-2026-08-27": "https://x.com/lenamiu_ch3/status/2092997643647770738?s=12",
   "aura-no10-2026-08-28": "https://x.com/miunatsha_fans/status/2093287820068815201?s=12",
-  "salisa-miu-launch-2026-09-02": "https://www.instagram.com/p/Dc5vNElE58w",
+  "salisa-miu-launch-2026-09-04": "https://www.instagram.com/p/Dc5vNElE58w",
   "y-entertain-awards-2026-09-03": "https://x.com/miunatsha_fans/status/2095467395574100154?s=12",
   "pls-love-blessing-2026-09-09": "https://x.com/weed_ent/status/2097535107288715742?s=12",
   "pls-love-premiere-2026-09-11": "https://x.com/weed_ent/status/2098357085134295062?s=12",
@@ -362,7 +362,7 @@ function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", conditi
   };
 }
 
-/* 行程页。活动物料以后也统一放在本文件的 materials 数组中。 */
+/* 行程页。各活动物料见 schedule/<eventId>.js，本文件不再混合存放物料。 */
 window.MIU_ARCHIVE_CONTENT.pages.schedule = {
   events: [
     miuSchedule("flex-1045-2026-02-10", "Flex 104.5 FM 节目", "Flex 104.5 FM", "2026-02-10", "Bangkok", "Lido Connect, Siam Square", "19:00", "open-no-follow"),
@@ -377,7 +377,7 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("lena-miu-singapore-fanmeeting-2026-08-22", "LenaMiu 新加坡首次粉丝见面会", "LenaMiu 1st Fan Meeting in Singapore", "2026-08-22", "Singapore", "Capitol Theatre", "16:00", "closed"),
     miuSchedule("central-beauty-awards-2026-08-27", "CENTRAL BEAUTY AWARDS 2026", "CENTRAL BEAUTY AWARDS 2026", "2026-08-27", "Thailand", "G Floor, Central Chidlom", "17:30", "open-no-follow"),
     miuSchedule("aura-no10-2026-08-28", "Aura No.10 活动", "Aura No.10 Event", "2026-08-28", "Thailand", "Central Post Office Bang Rak", "", "open-no-follow"),
-    miuSchedule("salisa-miu-launch-2026-09-02", "SALISA × Miu Natsha 系列发布", "SALISA × Miu Natsha Collection Launch", "2026-09-02", "待公布", "待公布", "", "closed"),
+    miuSchedule("salisa-miu-launch-2026-09-04", "SALISA × Miu Natsha 系列发布", "SALISA × Miu Natsha Collection Launch", "2026-09-04", "待公布", "待公布", "", "closed"),
     miuSchedule("y-entertain-awards-2026-09-03", "Y Entertain Awards 2026", "Y Entertain Awards 2026", "2026-09-03", "Thailand", "TRUE ICON HALL, 7F ICONSIAM", "16:00", "open-no-follow"),
     miuSchedule("pls-love-blessing-2026-09-09", "《PLS Love รักได้ไหม》开机祈福仪式", "PLS Love รักได้ไหม Blessing Ceremony", "2026-09-09", "Thailand", "Channel 3 Nong Khaem", "10:39", "open-no-follow"),
     miuSchedule("pls-love-premiere-2026-09-11", "《PLS Love รักได้ไหม》首映之夜", "PLS Love Premiere Night with LenaMiu", "2026-09-11", "Thailand", "Cinema 13, Major Cineplex Ratchayothin", "", "closed"),
@@ -390,7 +390,7 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("onitsuka-tiger-popup-2026-10-15", "Onitsuka Tiger YELLOW CONCEPT 快闪店开幕", "Onitsuka Tiger YELLOW CONCEPT Pop-up Store Opening", "2026-10-15", "Thailand", "G Floor, Central Embassy", "13:00", "open-no-follow"),
     miuSchedule("fan-scene-tee-yod-2026-10-15", "Fan Scene Tee Yod 活动", "Fan Scene Tee Yod Event", "2026-10-15", "Thailand", "Siam Pavalai, Paragon Cineplex", "17:00", "closed"),
     miuSchedule("keb-dao-caltex-2026-10-19", "KEB DAO by CALTEX 盛大开幕", "KEB DAO by CALTEX Grand Opening", "2026-10-19", "Thailand", "Glass Elevator Plaza, CentralWorld", "18:00", "open-no-follow"),
-    miuSchedule("lena-miu-taipei-fanmeeting-2026-10-23", "LenaMiu 台北粉丝见面会", "LenaMiu Love Meets You Fan Meeting in Taipei", "2026-10-23", "Taipei, Taiwan", "待公布", "16:30", "closed"),
+    miuSchedule("lena-miu-taipei-fanmeeting-2026-10-23", "LenaMiu 台北粉丝见面会", "LenaMiu Love Meets You Fan Meeting in Taipei", "2026-10-23", "Taipei", "待公布", "16:30", "closed"),
     miuSchedule("eveandboy-underground-2026-10-26", "EVEANDBOY THE NEW UNDERGROUND 活动", "EVEANDBOY THE NEW UNDERGROUND", "2026-10-26", "Thailand", "BTS Plaza, Siam Square One", "", "open-no-follow"),
     miuSchedule("pls-love-promotion-2026-10-30", "《PLS Love รักได้ไหม》终映会", "PLS Love Promotion", "2026-10-30", "Thailand", "Maleenont Tower", "", "open-no-follow"),
     miuSchedule("lena-miu-wuhan-fansign-2026-11-14", "LenaMiu 武汉签售会", "LenaMiu Fan Signing Event in Wuhan", "2026-11-14", "Wuhan, China", "待公布", "", "closed"),
@@ -406,8 +406,1664 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("lena-miu-tokyo-2026-12-26", "A FIRST SPECIAL MOMENT IN TOKYO WITH LENA & MIU", "A FIRST SPECIAL MOMENT IN TOKYO WITH LENA & MIU", "2026-12-26", "Tokyo, Japan", "待公布", "", "closed"),
     miuSchedule("saming-thi-soeng-sang-gala-2026-12-28", "《สมิงที่เสิงสาง》电影首映礼", "สมิงที่เสิงสาง Movie Gala Premiere", "2026-12-28", "Thailand", "Major Avenue Ratchayothin Event Plaza", "17:00", "open-no-follow"),
     miuSchedule("amazing-thailand-countdown-2027", "Amazing Thailand Countdown 2027", "Amazing Thailand Countdown 2027", "2026-12-31", "Thailand", "River Park, ICONSIAM", "18:30", "open-no-follow")
-  ],
-  materials: []
+  ]
+};
+
+/* source: dist/data/schedule/amr-de-saison-2026-09-30.js */
+/* 官方行程物料：ÁMR DE SAÍSON 香港快闪活动（2026-09-30）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["amr-de-saison-2026-09-30"] = {
+  "eventId": "amr-de-saison-2026-09-30",
+  "materials": [
+    {
+      "id": "goldenhour-denim-shirt-lowered-gaze-smile-closeup-2026-09-30",
+      "date": "2026-09-30",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "amr-de-saison-2026-09-30",
+      "tags": [
+        "AMRDeSaisonXMiu"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2104900364340478025",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "orientation": "landscape",
+      "src": "./assets/media/events/2026-09-29_AMR/goldenhour-denim-shirt-lowered-gaze-smile-closeup.jpg"
+    },
+    {
+      "id": "goldenhour-denim-shirt-back-view-open-palms-2026-09-30",
+      "date": "2026-09-30",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "amr-de-saison-2026-09-30",
+      "tags": [
+        "AMRDeSaisonXMiu"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2104900364340478025",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "orientation": "landscape",
+      "src": "./assets/media/events/2026-09-29_AMR/goldenhour-denim-shirt-back-view-open-palms.jpg"
+    },
+    {
+      "id": "goldenhour-denim-shirt-front-smile-open-palms-2026-09-30",
+      "date": "2026-09-30",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "amr-de-saison-2026-09-30",
+      "tags": [
+        "AMRDeSaisonXMiu"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2104900364340478025",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "orientation": "landscape",
+      "src": "./assets/media/events/2026-09-29_AMR/goldenhour-denim-shirt-front-smile-open-palms.jpg"
+    },
+    {
+      "id": "goldenhour-denim-shirt-overhead-heart-smile-2026-09-30",
+      "date": "2026-09-30",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "amr-de-saison-2026-09-30",
+      "tags": [
+        "AMRDeSaisonXMiu"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2104900364340478025",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "orientation": "landscape",
+      "src": "./assets/media/events/2026-09-29_AMR/goldenhour-denim-shirt-overhead-heart-smile.jpg"
+    },
+    {
+      "id": "vivivivian-denim-set-arms-crossed-soft-smile-2026-09-30",
+      "date": "2026-09-30",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "amr-de-saison-2026-09-30",
+      "tags": [
+        "AMRDeSaisonxMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/vivivivianx_x/status/2104912940969377928",
+      "linkZh": "图片来源：vivivivianx_x 的帖子",
+      "linkEn": "Image source: post by vivivivianx_x",
+      "src": "./assets/media/events/2026-09-29_AMR/vivivivian-denim-set-arms-crossed-soft-smile.jpg"
+    },
+    {
+      "id": "vivivivian-denim-set-head-tilt-laugh-hands-behind-2026-09-30",
+      "date": "2026-09-30",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "amr-de-saison-2026-09-30",
+      "tags": [
+        "AMRDeSaisonxMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/vivivivianx_x/status/2104912940969377928",
+      "linkZh": "图片来源：vivivivianx_x 的帖子",
+      "linkEn": "Image source: post by vivivivianx_x",
+      "src": "./assets/media/events/2026-09-29_AMR/vivivivian-denim-set-head-tilt-laugh-hands-behind.jpg"
+    },
+    {
+      "id": "vivivivian-denim-set-arms-crossed-toothy-smile-2026-09-30",
+      "date": "2026-09-30",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "amr-de-saison-2026-09-30",
+      "tags": [
+        "AMRDeSaisonxMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/vivivivianx_x/status/2104912940969377928",
+      "linkZh": "图片来源：vivivivianx_x 的帖子",
+      "linkEn": "Image source: post by vivivivianx_x",
+      "src": "./assets/media/events/2026-09-29_AMR/vivivivian-denim-set-arms-crossed-toothy-smile.jpg"
+    },
+    {
+      "id": "vivivivian-denim-set-hands-together-lowered-gaze-2026-09-30",
+      "date": "2026-09-30",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "amr-de-saison-2026-09-30",
+      "tags": [
+        "AMRDeSaisonxMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/vivivivianx_x/status/2104912940969377928",
+      "linkZh": "图片来源：vivivivianx_x 的帖子",
+      "linkEn": "Image source: post by vivivivianx_x",
+      "src": "./assets/media/events/2026-09-29_AMR/vivivivian-denim-set-hands-together-lowered-gaze.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/central-beauty-awards-2026-08-27.js */
+/* 官方行程物料：CENTRAL BEAUTY AWARDS 2026（2026-08-27）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["central-beauty-awards-2026-08-27"] = {
+  "eventId": "central-beauty-awards-2026-08-27",
+  "materials": [
+    {
+      "id": "lenamiu-ch3-peach-strapless-pleated-gown-studio-portrait-2026-08-27",
+      "date": "2026-08-27",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "central-beauty-awards-2026-08-27",
+      "tags": [
+        "CentralBeautyAwards26xMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2092997643647770738",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-08-27_centralbeauty/lenamiu-ch3-peach-strapless-pleated-gown-studio-portrait.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-peach-strapless-gown-holding-central-sign-red-backdrop-2026-08-27",
+      "date": "2026-08-27",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "central-beauty-awards-2026-08-27",
+      "tags": [
+        "CentralBeautyAwards26xMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2092997643647770738",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-08-27_centralbeauty/lenamiu-ch3-peach-strapless-gown-holding-central-sign-red-backdrop.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-peach-pleated-gown-hand-on-window-blind-2026-08-27",
+      "date": "2026-08-27",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "central-beauty-awards-2026-08-27",
+      "tags": [
+        "CentralBeautyAwards26xMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2092945811940487315",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-08-27_centralbeauty/lenamiu-ch3-peach-pleated-gown-hand-on-window-blind.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-peach-pleated-gown-front-closeup-soft-smile-2026-08-27",
+      "date": "2026-08-27",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "central-beauty-awards-2026-08-27",
+      "tags": [
+        "CentralBeautyAwards26xMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2092979790513090861",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-08-27_centralbeauty/lenamiu-ch3-peach-pleated-gown-front-closeup-soft-smile.jpg"
+    },
+    {
+      "id": "gaschill-peach-strapless-gown-pink-backdrop-head-tilt-smile-2026-08-27",
+      "date": "2026-08-27",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "central-beauty-awards-2026-08-27",
+      "tags": [
+        "CentralBeautyAwards26xMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/gaschill/status/2092932508585472049",
+      "linkZh": "图片来源：GasChill 的帖子",
+      "linkEn": "Image source: post by GasChill",
+      "src": "./assets/media/events/2026-08-27_centralbeauty/gaschill-peach-strapless-gown-pink-backdrop-head-tilt-smile.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/ch3-calendar-signing-2026-11-17.js */
+/* 官方行程物料：Channel 3 2027 台历签售活动（2026-11-17）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["ch3-calendar-signing-2026-11-17"] = {
+  "eventId": "ch3-calendar-signing-2026-11-17",
+  "materials": [
+    {
+      "id": "saowhyy-white-top-holding-pen-touching-hair-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "LenaMiu",
+        "miunatsha"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2122954792754712696",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-11-17_calendar/saowhyy-white-top-holding-pen-touching-hair.jpg"
+    },
+    {
+      "id": "saowhyy-white-top-looking-away-holding-pen-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "LenaMiu",
+        "miunatsha"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2122954792754712696",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-11-17_calendar/saowhyy-white-top-looking-away-holding-pen.jpg"
+    },
+    {
+      "id": "saowhyy-white-top-smile-touching-hair-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "LenaMiu",
+        "miunatsha"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2122954792754712696",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-11-17_calendar/saowhyy-white-top-smile-touching-hair.jpg"
+    },
+    {
+      "id": "saowhyy-white-top-hand-on-forehead-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "LenaMiu",
+        "miunatsha"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2122954792754712696",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-11-17_calendar/saowhyy-white-top-hand-on-forehead.jpg"
+    },
+    {
+      "id": "saowhyy-white-top-raised-hand-smile-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "LenaMiu",
+        "miunatsha"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2122954792754712696",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-11-17_calendar/saowhyy-white-top-raised-hand-smile.jpg"
+    },
+    {
+      "id": "saowhyy-white-top-front-smile-holding-pen-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "LenaMiu",
+        "miunatsha"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2122954792754712696",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-11-17_calendar/saowhyy-white-top-front-smile-holding-pen.jpg"
+    },
+    {
+      "id": "saowhyy-white-top-side-profile-clasped-hands-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "LenaMiu",
+        "miunatsha"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2122954792754712696",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-11-17_calendar/saowhyy-white-top-side-profile-clasped-hands.jpg"
+    },
+    {
+      "id": "xiaobu-gray-blazer-hands-at-temples-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-gray-blazer-hands-at-temples.jpg"
+    },
+    {
+      "id": "xiaobu-white-top-fluffing-hair-side-glance-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-white-top-fluffing-hair-side-glance.jpg"
+    },
+    {
+      "id": "xiaobu-white-top-looking-down-holding-pen-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-white-top-looking-down-holding-pen.jpg"
+    },
+    {
+      "id": "xiaobu-gray-blazer-hand-on-ear-looking-up-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-gray-blazer-hand-on-ear-looking-up.jpg"
+    },
+    {
+      "id": "xiaobu-gray-blazer-signing-looking-down-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-gray-blazer-signing-looking-down.jpg"
+    },
+    {
+      "id": "xiaobu-white-top-signing-lowered-gaze-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-white-top-signing-lowered-gaze.jpg"
+    },
+    {
+      "id": "xiaobu-white-top-holding-pen-speaking-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-white-top-holding-pen-speaking.jpg"
+    },
+    {
+      "id": "xiaobu-white-top-leaning-on-table-head-tilt-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-white-top-leaning-on-table-head-tilt.jpg"
+    },
+    {
+      "id": "xiaobu-gray-blazer-jeans-holding-microphone-2026-11-17",
+      "titleZh": "LENAMIU CH3 CALENDAR",
+      "titleEn": "LENAMIU CH3 CALENDAR",
+      "date": "2026-11-17",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "ch3-calendar-signing-2026-11-17",
+      "tags": [
+        "LenaMiuCalendar2027",
+        "GBBsBesideLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/xiaobu_wakaka/status/2122908124013351189",
+      "linkZh": "图片来源：Xiaobu_wakaka 的帖子",
+      "linkEn": "Image source: post by Xiaobu_wakaka",
+      "src": "./assets/media/events/2026-11-17_calendar/xiaobu-gray-blazer-jeans-holding-microphone.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/chanel-paris-fashion-week-2026-10-05.js */
+/* 官方行程物料：CHANEL 巴黎时装周活动（2026-10-05）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。
+ * 来源标注按物料分别控制：hideSource 为 true 的那一组不输出来源链接，
+ * 其余物料用 linkZh/linkEn 正常标注；sourceUrl 仅用于把同一个帖子的图片聚合到一张卡片。 */
+window.MIU_ARCHIVE_CONTENT.events["chanel-paris-fashion-week-2026-10-05"] = {
+  "eventId": "chanel-paris-fashion-week-2026-10-05",
+  "materials": [
+    {
+      "id": "chanel-black-v-neck-gown-closeup-head-tilt-2026-10-05",
+      "date": "2026-10-05",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "chanel-paris-fashion-week-2026-10-05",
+      "hideSource": true,
+      "tags": [
+        "CHANELSS27xLenaMiu",
+        "MiuNatsha",
+        "CHANELSpringSummer",
+        "CHANEL",
+        "PFW"
+      ],
+      "sourceUrl": "https://x.com/kimtaengooss/status/2107264622579573044",
+      "src": "./assets/media/events/2026-10-05_chanel/chanel-black-v-neck-gown-closeup-head-tilt.jpg"
+    },
+    {
+      "id": "chanel-black-v-neck-gown-closeup-front-2026-10-05",
+      "date": "2026-10-05",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "chanel-paris-fashion-week-2026-10-05",
+      "hideSource": true,
+      "tags": [
+        "CHANELSS27xLenaMiu",
+        "MiuNatsha",
+        "CHANELSpringSummer",
+        "CHANEL",
+        "PFW"
+      ],
+      "sourceUrl": "https://x.com/kimtaengooss/status/2107264622579573044",
+      "src": "./assets/media/events/2026-10-05_chanel/chanel-black-v-neck-gown-closeup-front.jpg"
+    },
+    {
+      "id": "chanel-black-gown-white-sash-full-length-2026-10-05",
+      "date": "2026-10-05",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "chanel-paris-fashion-week-2026-10-05",
+      "hideSource": true,
+      "tags": [
+        "CHANELSS27xLenaMiu",
+        "MiuNatsha",
+        "CHANELSpringSummer",
+        "CHANEL",
+        "PFW"
+      ],
+      "sourceUrl": "https://x.com/kimtaengooss/status/2107264622579573044",
+      "src": "./assets/media/events/2026-10-05_chanel/chanel-black-gown-white-sash-full-length.jpg"
+    },
+    {
+      "id": "chanel-beige-turtleneck-over-shoulder-smile-2026-10-05",
+      "date": "2026-10-05",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "chanel-paris-fashion-week-2026-10-05",
+      "tags": [
+        "CHANELSS27xLenaMiu",
+        "MiuNatsha",
+        "CHANELSpringSummer",
+        "CHANEL",
+        "PFW"
+      ],
+      "sourceUrl": "https://x.com/tabbiebie/status/2106758086337966483",
+      "linkZh": "图片来源：tabbiebie 的帖子",
+      "linkEn": "Image source: post by tabbiebie",
+      "src": "./assets/media/events/2026-10-05_chanel/chanel-beige-turtleneck-over-shoulder-smile.jpg"
+    },
+    {
+      "id": "chanel-beige-turtleneck-blowing-kiss-2026-10-05",
+      "date": "2026-10-05",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "chanel-paris-fashion-week-2026-10-05",
+      "tags": [
+        "CHANELSS27xLenaMiu",
+        "MiuNatsha",
+        "CHANELSpringSummer",
+        "CHANEL",
+        "PFW"
+      ],
+      "sourceUrl": "https://x.com/tabbiebie/status/2106758086337966483",
+      "linkZh": "图片来源：tabbiebie 的帖子",
+      "linkEn": "Image source: post by tabbiebie",
+      "src": "./assets/media/events/2026-10-05_chanel/chanel-beige-turtleneck-blowing-kiss.jpg"
+    },
+    {
+      "id": "chanel-beige-turtleneck-lowered-gaze-closeup-2026-10-05",
+      "date": "2026-10-05",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "chanel-paris-fashion-week-2026-10-05",
+      "tags": [
+        "CHANELSS27xLenaMiu",
+        "MiuNatsha",
+        "CHANELSpringSummer",
+        "CHANEL",
+        "PFW"
+      ],
+      "sourceUrl": "https://x.com/tabbiebie/status/2106758086337966483",
+      "linkZh": "图片来源：tabbiebie 的帖子",
+      "linkEn": "Image source: post by tabbiebie",
+      "src": "./assets/media/events/2026-10-05_chanel/chanel-beige-turtleneck-lowered-gaze-closeup.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/iconsiam-loy-krathong-2026-11-24.js */
+/* 官方行程物料：ICONSIAM THAICONIC LOY KRATHONG 2026（2026-11-24）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["iconsiam-loy-krathong-2026-11-24"] = {
+  "eventId": "iconsiam-loy-krathong-2026-11-24",
+  "materials": [
+    {
+      "id": "kauw-brotchen-iconsiam-silver-gown-lowered-gaze-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-silver-gown-lowered-gaze.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-blue-butterfly-headpiece-side-profile-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-blue-butterfly-headpiece-side-profile.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-blue-butterfly-headpiece-side-smile-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-blue-butterfly-headpiece-side-smile.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-smiling-waving-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-smiling-waving.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-smile-through-crowd-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-smile-through-crowd.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-portrait-warm-bokeh-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-portrait-warm-bokeh.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-purple-backdrop-smile-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-purple-backdrop-smile.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-pink-backdrop-side-glance-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-pink-backdrop-side-glance.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-silver-blue-gown-side-smile-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-silver-blue-gown-side-smile.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-blue-butterfly-headdress-side-portrait-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-blue-butterfly-headdress-side-portrait.jpg"
+    },
+    {
+      "id": "kauw-brotchen-iconsiam-looking-back-smile-2026-11-24",
+      "titleZh": "LNM NOPPAMAS ICONSIAM",
+      "titleEn": "LNM NOPPAMAS ICONSIAM",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/kauw_brotchen/status/2125227052597227562",
+      "linkZh": "图片来源：Kauw_Brotchen 的帖子",
+      "linkEn": "Image source: post by Kauw_Brotchen",
+      "src": "./assets/media/events/2026-11-24_iconsiam/iconsiam-looking-back-smile.jpg"
+    },
+    {
+      "id": "mstar-news-blue-thai-costume-full-body-2026-11-24",
+      "titleZh": "ICONSIAM THAICONIC LOY KRATHONG 2026",
+      "titleEn": "ICONSIAM THAICONIC LOY KRATHONG 2026",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/mstarnewsth/status/2125176668319080534",
+      "linkZh": "图片来源：Mstar News 的帖子",
+      "linkEn": "Image source: post by Mstar News",
+      "src": "./assets/media/events/2026-11-24_iconsiam/mstar-news-blue-thai-costume-full-body.jpg"
+    },
+    {
+      "id": "mstar-news-blue-thai-costume-side-profile-2026-11-24",
+      "titleZh": "ICONSIAM THAICONIC LOY KRATHONG 2026",
+      "titleEn": "ICONSIAM THAICONIC LOY KRATHONG 2026",
+      "date": "2026-11-24",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "iconsiam-loy-krathong-2026-11-24",
+      "tags": [
+        "LoyKrathongICONSIAMxLenaMiu",
+        "LenaMiu",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/mstarnewsth/status/2125176668319080534",
+      "linkZh": "图片来源：Mstar News 的帖子",
+      "linkEn": "Image source: post by Mstar News",
+      "src": "./assets/media/events/2026-11-24_iconsiam/mstar-news-blue-thai-costume-side-profile.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/keb-dao-caltex-2026-10-19.js */
+/* 官方行程物料：KEB DAO by CALTEX 盛大开幕（2026-10-19）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["keb-dao-caltex-2026-10-19"] = {
+  "eventId": "keb-dao-caltex-2026-10-19",
+  "materials": [
+    {
+      "id": "lenamiu-ch3-red-halter-gown-backless-over-shoulder-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2112212176299823289",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-backless-over-shoulder.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-red-halter-gown-portrait-diptych-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2112212176299823289",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-portrait-diptych.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-red-halter-gown-side-glance-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2112212176299823289",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-side-glance.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-red-halter-gown-front-portrait-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2112212176299823289",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-front-portrait.jpg"
+    },
+    {
+      "id": "eastern0122-red-halter-gown-clasped-hands-front-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/eastern0122/status/2112145462262390808",
+      "linkZh": "图片来源：eastern0122 的帖子",
+      "linkEn": "Image source: post by eastern0122",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-clasped-hands-front.jpg"
+    },
+    {
+      "id": "eastern0122-red-halter-gown-lowered-gaze-smile-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/eastern0122/status/2112145462262390808",
+      "linkZh": "图片来源：eastern0122 的帖子",
+      "linkEn": "Image source: post by eastern0122",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-lowered-gaze-smile.jpg"
+    },
+    {
+      "id": "eastern0122-red-halter-gown-waving-smile-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/eastern0122/status/2112145462262390808",
+      "linkZh": "图片来源：eastern0122 的帖子",
+      "linkEn": "Image source: post by eastern0122",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-waving-smile.jpg"
+    },
+    {
+      "id": "eastern0122-red-halter-gown-front-with-microphone-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/eastern0122/status/2112145462262390808",
+      "linkZh": "图片来源：eastern0122 的帖子",
+      "linkEn": "Image source: post by eastern0122",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-front-with-microphone.jpg"
+    },
+    {
+      "id": "eastern0122-red-halter-gown-walking-back-glance-mascot-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/eastern0122/status/2112151420569030779",
+      "linkZh": "图片来源：eastern0122 的帖子",
+      "linkEn": "Image source: post by eastern0122",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-walking-back-glance-mascot.jpg"
+    },
+    {
+      "id": "eastern0122-red-halter-gown-walking-side-smile-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/eastern0122/status/2112151420569030779",
+      "linkZh": "图片来源：eastern0122 的帖子",
+      "linkEn": "Image source: post by eastern0122",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-walking-side-smile.jpg"
+    },
+    {
+      "id": "eastern0122-red-halter-gown-front-standing-smile-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/eastern0122/status/2112151420569030779",
+      "linkZh": "图片来源：eastern0122 的帖子",
+      "linkEn": "Image source: post by eastern0122",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-front-standing-smile.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-red-halter-gown-front-portrait-official-watermark-2026-10-19",
+      "titleZh": "MIU NATSHA X CALTEX",
+      "titleEn": "MIU NATSHA X CALTEX",
+      "date": "2026-10-19",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "keb-dao-caltex-2026-10-19",
+      "tags": [
+        "CALTEXKEBDAOxMIU",
+        "MiuNatsha",
+        "หมิวณัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2112164672178917480",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-front-portrait-official-watermark.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/lena-miu-taipei-fanmeeting-2026-10-23.js */
+/* 官方行程物料：LenaMiu 台北粉丝见面会（2026-10-23）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["lena-miu-taipei-fanmeeting-2026-10-23"] = {
+  "eventId": "lena-miu-taipei-fanmeeting-2026-10-23",
+  "materials": [
+    {
+      "id": "beefclenamiu-black-print-top-side-glance-stage-2026-10-23",
+      "titleZh": "LENAMIU LOVE MEETS IN TAIPEI",
+      "titleEn": "LENAMIU LOVE MEETS IN TAIPEI",
+      "date": "2026-10-23",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "lena-miu-taipei-fanmeeting-2026-10-23",
+      "tags": [
+        "LenaMiu2ndFMinTaipei"
+      ],
+      "sourceUrl": "https://x.com/beefclenamiu/status/2113556577747923383",
+      "linkZh": "图片来源：beefclenamiu 的帖子",
+      "linkEn": "Image source: post by beefclenamiu",
+      "src": "./assets/media/events/2026-10-23_taipei2ndfm/beefclenamiu-black-print-top-side-glance-stage.jpg"
+    },
+    {
+      "id": "beefclenamiu-black-print-top-holding-mic-lowered-gaze-2026-10-23",
+      "titleZh": "LENAMIU LOVE MEETS IN TAIPEI",
+      "titleEn": "LENAMIU LOVE MEETS IN TAIPEI",
+      "date": "2026-10-23",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "lena-miu-taipei-fanmeeting-2026-10-23",
+      "tags": [
+        "LenaMiu2ndFMinTaipei"
+      ],
+      "sourceUrl": "https://x.com/beefclenamiu/status/2113556577747923383",
+      "linkZh": "图片来源：beefclenamiu 的帖子",
+      "linkEn": "Image source: post by beefclenamiu",
+      "src": "./assets/media/events/2026-10-23_taipei2ndfm/beefclenamiu-black-print-top-holding-mic-lowered-gaze.jpg"
+    },
+    {
+      "id": "beefclenamiu-black-print-top-smiling-with-mic-2026-10-23",
+      "titleZh": "LENAMIU LOVE MEETS IN TAIPEI",
+      "titleEn": "LENAMIU LOVE MEETS IN TAIPEI",
+      "date": "2026-10-23",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "lena-miu-taipei-fanmeeting-2026-10-23",
+      "tags": [
+        "LenaMiu2ndFMinTaipei"
+      ],
+      "sourceUrl": "https://x.com/beefclenamiu/status/2113556577747923383",
+      "linkZh": "图片来源：beefclenamiu 的帖子",
+      "linkEn": "Image source: post by beefclenamiu",
+      "src": "./assets/media/events/2026-10-23_taipei2ndfm/beefclenamiu-black-print-top-smiling-with-mic.jpg"
+    },
+    {
+      "id": "beefclenamiu-black-print-top-shy-smile-2026-10-23",
+      "titleZh": "LENAMIU LOVE MEETS IN TAIPEI",
+      "titleEn": "LENAMIU LOVE MEETS IN TAIPEI",
+      "date": "2026-10-23",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "lena-miu-taipei-fanmeeting-2026-10-23",
+      "tags": [
+        "LenaMiu2ndFMinTaipei"
+      ],
+      "sourceUrl": "https://x.com/beefclenamiu/status/2113556577747923383",
+      "linkZh": "图片来源：beefclenamiu 的帖子",
+      "linkEn": "Image source: post by beefclenamiu",
+      "src": "./assets/media/events/2026-10-23_taipei2ndfm/beefclenamiu-black-print-top-shy-smile.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/longchamp-green-popup-2026-11-18.js */
+/* 官方行程物料：LONGCHAMP GREEN POP-UP 活动（2026-11-18）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["longchamp-green-popup-2026-11-18"] = {
+  "eventId": "longchamp-green-popup-2026-11-18",
+  "materials": [
+    {
+      "id": "goldenhour-dark-backless-top-closeup-2026-11-18",
+      "titleZh": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "titleEn": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "MiuxLongchampSiamParagon",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2122978570213675506",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/goldenhour-dark-backless-top-closeup.jpg"
+    },
+    {
+      "id": "goldenhour-dark-backless-top-side-glance-2026-11-18",
+      "titleZh": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "titleEn": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "MiuxLongchampSiamParagon",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2122978570213675506",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/goldenhour-dark-backless-top-side-glance.jpg"
+    },
+    {
+      "id": "goldenhour-green-wall-front-portrait-2026-11-18",
+      "titleZh": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "titleEn": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "MiuxLongchampSiamParagon",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2122978570213675506",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/goldenhour-green-wall-front-portrait.jpg"
+    },
+    {
+      "id": "goldenhour-green-wall-white-glove-wave-2026-11-18",
+      "titleZh": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "titleEn": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "MiuxLongchampSiamParagon",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2122978570213675506",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/goldenhour-green-wall-white-glove-wave.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-black-sleeveless-side-look-2026-11-18",
+      "titleZh": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "titleEn": "LONGCHAMP GREEN POP-UP SIAM PARAGON",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "MiuxLongchampSiamParagon",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2122950404644462607",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/lenamiu-ch3-black-sleeveless-side-look.jpg"
+    },
+    {
+      "id": "nobounds-black-sleeveless-purple-gloves-seated-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrZma9uF0",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-black-sleeveless-purple-gloves-seated.jpg"
+    },
+    {
+      "id": "nobounds-black-sleeveless-purple-gloves-front-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrZma9uF0",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-black-sleeveless-purple-gloves-front.jpg"
+    },
+    {
+      "id": "nobounds-green-backdrop-purple-gloves-side-glance-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-green-backdrop-purple-gloves-side-glance.jpg"
+    },
+    {
+      "id": "nobounds-green-sofa-seated-purple-gloves-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-green-sofa-seated-purple-gloves.jpg"
+    },
+    {
+      "id": "nobounds-brown-chair-looking-back-smile-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-brown-chair-looking-back-smile.jpg"
+    },
+    {
+      "id": "nobounds-green-shelf-holding-bag-over-face-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-green-shelf-holding-bag-over-face.jpg"
+    },
+    {
+      "id": "nobounds-brown-chair-front-smile-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-brown-chair-front-smile.jpg"
+    },
+    {
+      "id": "nobounds-green-shelf-smiling-among-bags-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "orientation": "landscape",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-green-shelf-smiling-among-bags.jpg"
+    },
+    {
+      "id": "nobounds-green-shelf-looking-at-polka-dot-bag-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-green-shelf-looking-at-polka-dot-bag.jpg"
+    },
+    {
+      "id": "nobounds-green-shelf-standing-side-glance-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-green-shelf-standing-side-glance.jpg"
+    },
+    {
+      "id": "nobounds-green-shelf-front-smile-2026-11-18",
+      "date": "2026-11-18",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "longchamp-green-popup-2026-11-18",
+      "tags": [
+        "miunatsha"
+      ],
+      "sourceUrl": "https://weibo.com/8404280456/RrXrLr1nc",
+      "linkZh": "图片来源：NOBOUNDS丨无边界_MIU 的微博",
+      "linkEn": "Image source: post by NOBOUNDS MiuNatsha on Weibo",
+      "src": "./assets/media/events/2026-11-18_longchamp-02/nobounds-green-shelf-front-smile.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/onitsuka-tiger-popup-2026-10-15.js */
+/* 官方行程物料：Onitsuka Tiger YELLOW CONCEPT 快闪店开幕（2026-10-15）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["onitsuka-tiger-popup-2026-10-15"] = {
+  "eventId": "onitsuka-tiger-popup-2026-10-15",
+  "materials": [
+    {
+      "id": "09jannn-gray-knit-jacket-tilted-smile-yellow-wall-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "Miunatsha"
+      ],
+      "sourceUrl": "https://x.com/_09jannn/status/2110624649893859707",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-tilted-smile-yellow-wall.jpg"
+    },
+    {
+      "id": "09jannn-gray-knit-jacket-tilted-pout-yellow-wall-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "Miunatsha"
+      ],
+      "sourceUrl": "https://x.com/_09jannn/status/2110624649893859707",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-tilted-pout-yellow-wall.jpg"
+    },
+    {
+      "id": "09jannn-gray-knit-jacket-kiss-face-yellow-wall-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "Miunatsha"
+      ],
+      "sourceUrl": "https://x.com/_09jannn/status/2110624649893859707",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-kiss-face-yellow-wall.jpg"
+    },
+    {
+      "id": "gaschill-gray-knit-jacket-side-profile-lowered-eyes-yellow-wall-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/gaschill/status/2110642170445349352",
+      "linkZh": "图片来源：GasChill 的帖子",
+      "linkEn": "Image source: post by GasChill",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/gaschill-gray-knit-jacket-side-profile-lowered-eyes-yellow-wall.jpg"
+    },
+    {
+      "id": "gaschill-gray-knit-jacket-side-profile-looking-ahead-yellow-wall-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "MiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/gaschill/status/2110642170445349352",
+      "linkZh": "图片来源：GasChill 的帖子",
+      "linkEn": "Image source: post by GasChill",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/gaschill-gray-knit-jacket-side-profile-looking-ahead-yellow-wall.jpg"
+    },
+    {
+      "id": "goldenhour-gray-knit-jacket-holding-water-bottle-front-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "LenaMiu",
+        "ลีน่าหมิว",
+        "PurraMineralWater",
+        "PurraxMiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2110620160067530841",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/goldenhour-gray-knit-jacket-holding-water-bottle-front.jpg"
+    },
+    {
+      "id": "goldenhour-gray-knit-jacket-drinking-water-side-profile-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "orientation": "landscape",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "LenaMiu",
+        "ลีน่าหมิว",
+        "PurraMineralWater",
+        "PurraxMiuNatsha"
+      ],
+      "sourceUrl": "https://x.com/goldenhour_m7/status/2110620160067530841",
+      "linkZh": "图片来源：GoldenHour_M7 的帖子",
+      "linkEn": "Image source: post by GoldenHour_M7",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/goldenhour-gray-knit-jacket-drinking-water-side-profile.jpg"
+    },
+    {
+      "id": "09jannn-gray-knit-jacket-front-toothy-smile-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "Miunatsha"
+      ],
+      "sourceUrl": "https://x.com/_09jannn/status/2110651371104112642",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-front-toothy-smile.jpg"
+    },
+    {
+      "id": "09jannn-gray-knit-jacket-black-and-white-side-profile-2026-10-15",
+      "date": "2026-10-15",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "onitsuka-tiger-popup-2026-10-15",
+      "tags": [
+        "LenaMiuXOnitsukaTiger",
+        "Miunatsha"
+      ],
+      "sourceUrl": "https://x.com/_09jannn/status/2110651371104112642",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "src": "./assets/media/events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-black-and-white-side-profile.jpg"
+    }
+  ]
+};
+
+/* source: dist/data/schedule/vaseline-pro-derma-2026-08-07.js */
+/* 官方行程物料：Vaseline Pro Derma Glycoxome Pop-Up Lab（2026-08-07）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["vaseline-pro-derma-2026-08-07"] = {
+  "eventId": "vaseline-pro-derma-2026-08-07",
+  "materials": [
+    {
+      "id": "lenamiu-ch3-white-strapless-gown-black-and-white-side-glance-windblown-skirt-2026-08-07",
+      "date": "2026-08-07",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "vaseline-pro-derma-2026-08-07",
+      "tags": [
+        "VaselineGlycoxomeXMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2085757539967479933",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-08-07_vaseline/lenamiu-ch3-white-strapless-gown-black-and-white-side-glance-windblown-skirt.jpg"
+    },
+    {
+      "id": "lenamiu-ch3-white-strapless-gown-black-and-white-front-raising-hand-2026-08-07",
+      "date": "2026-08-07",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "vaseline-pro-derma-2026-08-07",
+      "tags": [
+        "VaselineGlycoxomeXMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/lenamiu_ch3/status/2085757539967479933",
+      "linkZh": "图片来源：LenaMiu_CH3 的帖子",
+      "linkEn": "Image source: post by LenaMiu_CH3",
+      "src": "./assets/media/events/2026-08-07_vaseline/lenamiu-ch3-white-strapless-gown-black-and-white-front-raising-hand.jpg"
+    },
+    {
+      "id": "saowhyy-white-strapless-gown-front-closeup-vaseline-mic-2026-08-07",
+      "date": "2026-08-07",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "vaseline-pro-derma-2026-08-07",
+      "tags": [
+        "VaselineGlycoxomeXMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2085708181582524744",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-08-07_vaseline/saowhyy-white-strapless-gown-front-closeup-vaseline-mic.jpg"
+    },
+    {
+      "id": "saowhyy-white-strapless-gown-kiss-face-vaseline-mic-2026-08-07",
+      "date": "2026-08-07",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "vaseline-pro-derma-2026-08-07",
+      "tags": [
+        "VaselineGlycoxomeXMiu",
+        "MiuNatsha",
+        "หมิวนัชชา"
+      ],
+      "sourceUrl": "https://x.com/saowhyy_/status/2085708181582524744",
+      "linkZh": "图片来源：SaoWhyy_ 的帖子",
+      "linkEn": "Image source: post by SaoWhyy_",
+      "src": "./assets/media/events/2026-08-07_vaseline/saowhyy-white-strapless-gown-kiss-face-vaseline-mic.jpg"
+    }
+  ]
 };
 
 /* source: dist/data/pages/upcoming.js */
@@ -439,29 +2095,6 @@ window.MIU_ARCHIVE_CONTENT.pages.hashtags = [
   "#MIUARCHIVE",
   "#MiuNatshaUpdates"
 ];
-
-/* source: dist/data/pages/albums.js */
-/* 图片与视频合集页 */
-window.MIU_ARCHIVE_CONTENT.pages.albums = { materials: [
-  {
-    "id": "sample-gallery",
-    "titleZh": "活动高清图集 · 示例",
-    "titleEn": "Event Photo Set · Sample",
-    "date": "2026-09-18",
-    "type": "image",
-    "category": "albums",
-    "eventId": "",
-    "summaryZh": "同一行程下可以放入多条图片、视频、文字和链接物料。",
-    "summaryEn": "An event folder can contain multiple photo, video, text and link entries.",
-    "tags": [
-      "图集",
-      "高清",
-      "原始链接"
-    ],
-    "sourceUrl": "https://instagram.com/mmiunatshaa",
-    "src": ""
-  }
-] };
 
 /* source: dist/data/pages/shows.js */
 /* 节目与直播页 */
@@ -2523,13 +4156,15 @@ window.MIU_ARCHIVE_CONTENT.brands.other = {
 /* source: dist/data/content.js */
 /*
  * 数据兼容入口。
- * 具体内容请编辑 pages/ 或 brands/ 下的对应文件；本文件只负责组装渲染层需要的数据形状。
+ * 具体内容请编辑 pages/、brands/ 或 schedule/ 下的对应文件；本文件只负责组装渲染层需要的数据形状。
  */
 (() => {
   const source = window.MIU_ARCHIVE_CONTENT;
   const brandSections = Object.values(source.brands);
   const brandPartners = brandSections.flatMap(section => section.partners || (section.partner ? [section.partner] : []));
   const brandMaterials = brandSections.flatMap(section => section.materials || []);
+  const eventSections = Object.values(source.events || {});
+  const eventMaterials = eventSections.flatMap(section => section.materials || []);
   const pageMaterials = Object.values(source.pages).flatMap(page => (
     page && !Array.isArray(page) && Array.isArray(page.materials) ? page.materials : []
   ));
@@ -2540,7 +4175,7 @@ window.MIU_ARCHIVE_CONTENT.brands.other = {
     artist: source.pages.artist,
     screenWorks: source.pages.works,
     events: source.pages.schedule?.events || [],
-    materials: [...brandMaterials, ...pageMaterials],
+    materials: [...brandMaterials, ...eventMaterials, ...pageMaterials],
     upcoming: source.pages.upcoming || [],
     hashtags: source.pages.hashtags || []
   };

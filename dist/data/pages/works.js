@@ -41,7 +41,7 @@ window.MIU_ARCHIVE_CONTENT.pages.works = [
     "platform": "Channel 3 · CH3 Plus",
     "summaryZh": "一次海边相遇让企业继承人 Pheem 与为家庭承担生活压力的 Pan 彼此靠近；重逢后，真实身份、误解与偏见成为两人感情的考验。",
     "summaryEn": "A seaside encounter draws business heiress Pheem toward Pan, who carries the weight of supporting her family. When they meet again, identity, misunderstanding and prejudice test their connection.",
-    "poster": "./assets/media/events/2026-10-30_plslovefinalEP.jpeg",
+    "poster": "./assets/media/events/2026-10-30_plslovefinalEP/2026-10-30_plslovefinalEP.jpeg",
     "trailerUrl": "https://www.youtube.com/watch?v=C_Nz2y_sDaE",
     "watchUrl": "https://ch3plus.com/drama/1830",
     "tags": [

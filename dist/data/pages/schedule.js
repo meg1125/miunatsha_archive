@@ -1,7 +1,7 @@
 /*
  * MIU ARCHIVE 内容数据
- * 添加物料时复制 materials 中的一条记录并修改；本文件不依赖数据库或接口。
- * 本地视频/图片请放到 dist/assets/media/，src 写成 ./assets/media/文件名。
+ * 本文件只维护行程列表、活动封面/来源/趋势标签。
+ * 每个活动的物料单独放在 schedule/<eventId>.js，构建时自动汇总。
  */
 
 const MIU_SCHEDULE_SOURCE = "https://lenamiu.com/en/schedule";
@@ -127,42 +127,42 @@ const MIU_EVENT_TRENDS = {
   ]
 };
 
-// 活动照片放到 dist/assets/media/events/，再在这里填写相对路径。
-// 例如："flex-1045-2026-02-10": "./assets/media/events/flex-1045.jpg"
+// 活动照片放到 dist/assets/media/events/日期_活动简称/ 子文件夹，再在这里填写相对路径。
+// 例如："flex-1045-2026-02-10": "./assets/media/events/2026-02-10_flex-1045/2026-02-10_flex-1045.jpg"
 const MIU_EVENT_COVERS = {
-  "lena-miu-wuhan-fansign-2026-11-14": "./assets/media/events/2026-11-14_wuhan-fansign.png",
-  "ch3-calendar-signing-2026-11-17": "./assets/media/events/2026-11-17_calendar.jpg",
-  "xiaomi-haus-2026-11-18": "./assets/media/events/2026-11-18_xiaomi.png",
-  "longchamp-green-popup-2026-11-18": "./assets/media/events/2026-11-18_longchamp-02.png",
-  "lena-miu-birthday-party-2026-11-22": "./assets/media/events/2026-11-22_birthday-party-02.png",
-  "dreamy-loy-krathong-2026-11-23": "./assets/media/events/2026-11-23_dreamy.jpg",
-  "iconsiam-loy-krathong-2026-11-24": "./assets/media/events/2026-11-24_iconsiam.jpg",
-  "pls-love-promotion-2026-10-30": "./assets/media/events/2026-10-30_plslovefinalEP.jpeg",
-  "eveandboy-underground-2026-10-26": "./assets/media/events/2026-10-26_eveandboy.jpeg",
-  "lena-miu-taipei-fanmeeting-2026-10-23": "./assets/media/events/2026-10-23_taipei2ndfm.jpeg",
-  "keb-dao-caltex-2026-10-19": "./assets/media/events/2026-10-19_CALTEXKEBDAO.jpeg",
-  "y-entertain-awards-2026-09-03": "./assets/media/events/2026-09-03_YEntertainAwards.jpeg",
-  "salisa-miu-launch-2026-09-02": "./assets/media/events/2026-09-02_salisa.jpeg",
-  "pls-love-blessing-2026-09-09": "./assets/media/events/2026-09-09_plsloveqifu.jpeg",
-  "pls-love-premiere-2026-09-11": "./assets/media/events/2026-09-11_ep1.jpeg",
-  "fan-scene-tee-yod-2026-10-15": "./assets/media/events/2026-10-15_fanscene.jpeg",
-  "onitsuka-tiger-popup-2026-10-15": "./assets/media/events/2026-10-15_onitsukatiger.jpeg",
-  "pls-love-promotion-2026-10-14": "./assets/media/events/2026-10-14_dianming.JPG",
-  "chanel-paris-fashion-week-2026-10-05": "./assets/media/events/2026-10-05_chanel.jpeg",
-  "flex-1045-2026-10-02": "./assets/media/events/2026-10-02_flex.jpeg",
-  "amr-de-saison-2026-09-30": "./assets/media/events/2026-09-29_AMR.jpeg",
-  "snatch-launch-2026-09-24": "./assets/media/events/2026-09-24_snatch.jpeg",
-  "head-shoulders-plus-2026-09-14": "./assets/media/events/2026-09-14_headandshoulders.jpeg",
-  "central-beauty-awards-2026-08-27": "./assets/media/events/2026-08-27_centralbeauty.jpeg",
-  "aura-no10-2026-08-28": "./assets/media/events/2026-08-28_aurano10.jpeg",
-  "lena-miu-singapore-fanmeeting-2026-08-22": "./assets/media/events/2026-08-22_LenaMiu1stFMinSingapore.jpeg",
-  "legacy-2026-08-13": "./assets/media/events/2026-08-13_legacyfasion.jpeg",
-  "weibo-gala-2026-08-08": "./assets/media/events/2026-08-08_weibogala.jpeg",
-  "vaseline-pro-derma-2026-08-07": "./assets/media/events/2026-08-07_vaseline.jpeg",
-  "girls-cup-2026-08-01": "./assets/media/events/2026-08-01_girlscup.JPG",
-  "aurabangkok-2026-07-18": "./assets/media/events/2026-07-18_AuraBangkokClinic.jpeg",
-  "wear-your-safe-zone-2026-07-15": "./assets/media/events/2026-07-15_littlemiracle.jpeg",
-  "bobbi-brown-2026-07-09": "./assets/media/events/2026-07-09_bobbobrown.jpeg",
+  "lena-miu-wuhan-fansign-2026-11-14": "./assets/media/events/2026-11-14_wuhan-fansign/2026-11-14_wuhan-fansign.png",
+  "ch3-calendar-signing-2026-11-17": "./assets/media/events/2026-11-17_calendar/2026-11-17_calendar.jpg",
+  "xiaomi-haus-2026-11-18": "./assets/media/events/2026-11-18_xiaomi/2026-11-18_xiaomi.png",
+  "longchamp-green-popup-2026-11-18": "./assets/media/events/2026-11-18_longchamp-02/2026-11-18_longchamp-02.png",
+  "lena-miu-birthday-party-2026-11-22": "./assets/media/events/2026-11-22_birthday-party-02/2026-11-22_birthday-party-02.png",
+  "dreamy-loy-krathong-2026-11-23": "./assets/media/events/2026-11-23_dreamy/2026-11-23_dreamy.jpg",
+  "iconsiam-loy-krathong-2026-11-24": "./assets/media/events/2026-11-24_iconsiam/2026-11-24_iconsiam.jpg",
+  "pls-love-promotion-2026-10-30": "./assets/media/events/2026-10-30_plslovefinalEP/2026-10-30_plslovefinalEP.jpeg",
+  "eveandboy-underground-2026-10-26": "./assets/media/events/2026-10-26_eveandboy/2026-10-26_eveandboy.jpeg",
+  "lena-miu-taipei-fanmeeting-2026-10-23": "./assets/media/events/2026-10-23_taipei2ndfm/2026-10-23_taipei2ndfm.jpeg",
+  "keb-dao-caltex-2026-10-19": "./assets/media/events/2026-10-19_CALTEXKEBDAO/2026-10-19_CALTEXKEBDAO.jpeg",
+  "y-entertain-awards-2026-09-03": "./assets/media/events/2026-09-03_YEntertainAwards/2026-09-03_YEntertainAwards.jpeg",
+  "salisa-miu-launch-2026-09-04": "./assets/media/events/2026-09-04_salisa/2026-09-04_salisa.jpeg",
+  "pls-love-blessing-2026-09-09": "./assets/media/events/2026-09-09_plsloveqifu/2026-09-09_plsloveqifu.jpeg",
+  "pls-love-premiere-2026-09-11": "./assets/media/events/2026-09-11_ep1/2026-09-11_ep1.jpeg",
+  "fan-scene-tee-yod-2026-10-15": "./assets/media/events/2026-10-15_fanscene/2026-10-15_fanscene.jpeg",
+  "onitsuka-tiger-popup-2026-10-15": "./assets/media/events/2026-10-15_onitsukatiger/2026-10-15_onitsukatiger.jpeg",
+  "pls-love-promotion-2026-10-14": "./assets/media/events/2026-10-14_dianming/2026-10-14_dianming.JPG",
+  "chanel-paris-fashion-week-2026-10-05": "./assets/media/events/2026-10-05_chanel/2026-10-05_chanel.jpeg",
+  "flex-1045-2026-10-02": "./assets/media/events/2026-10-02_flex/2026-10-02_flex.jpeg",
+  "amr-de-saison-2026-09-30": "./assets/media/events/2026-09-29_AMR/2026-09-29_AMR.jpeg",
+  "snatch-launch-2026-09-24": "./assets/media/events/2026-09-24_snatch/2026-09-24_snatch.jpeg",
+  "head-shoulders-plus-2026-09-14": "./assets/media/events/2026-09-14_headandshoulders/2026-09-14_headandshoulders.jpeg",
+  "central-beauty-awards-2026-08-27": "./assets/media/events/2026-08-27_centralbeauty/2026-08-27_centralbeauty.jpeg",
+  "aura-no10-2026-08-28": "./assets/media/events/2026-08-28_aurano10/2026-08-28_aurano10.jpeg",
+  "lena-miu-singapore-fanmeeting-2026-08-22": "./assets/media/events/2026-08-22_LenaMiu1stFMinSingapore/2026-08-22_LenaMiu1stFMinSingapore.jpeg",
+  "legacy-2026-08-13": "./assets/media/events/2026-08-13_legacyfasion/2026-08-13_legacyfasion.jpeg",
+  "weibo-gala-2026-08-08": "./assets/media/events/2026-08-08_weibogala/2026-08-08_weibogala.jpeg",
+  "vaseline-pro-derma-2026-08-07": "./assets/media/events/2026-08-07_vaseline/2026-08-07_vaseline.jpeg",
+  "girls-cup-2026-08-01": "./assets/media/events/2026-08-01_girlscup/2026-08-01_girlscup.JPG",
+  "aurabangkok-2026-07-18": "./assets/media/events/2026-07-18_AuraBangkokClinic/2026-07-18_AuraBangkokClinic.jpeg",
+  "wear-your-safe-zone-2026-07-15": "./assets/media/events/2026-07-15_littlemiracle/2026-07-15_littlemiracle.jpeg",
+  "bobbi-brown-2026-07-09": "./assets/media/events/2026-07-09_bobbobrown/2026-07-09_bobbobrown.jpeg",
 };
 
 // 封面图片原始发布链接。收到来源后按活动 id 逐条填写。
@@ -177,7 +177,7 @@ const MIU_EVENT_COVER_SOURCES = {
   "lena-miu-singapore-fanmeeting-2026-08-22": "https://x.com/vivivivianx_x/status/2091115583802941644?s=12",
   "central-beauty-awards-2026-08-27": "https://x.com/lenamiu_ch3/status/2092997643647770738?s=12",
   "aura-no10-2026-08-28": "https://x.com/miunatsha_fans/status/2093287820068815201?s=12",
-  "salisa-miu-launch-2026-09-02": "https://www.instagram.com/p/Dc5vNElE58w",
+  "salisa-miu-launch-2026-09-04": "https://www.instagram.com/p/Dc5vNElE58w",
   "y-entertain-awards-2026-09-03": "https://x.com/miunatsha_fans/status/2095467395574100154?s=12",
   "pls-love-blessing-2026-09-09": "https://x.com/weed_ent/status/2097535107288715742?s=12",
   "pls-love-premiere-2026-09-11": "https://x.com/weed_ent/status/2098357085134295062?s=12",
@@ -232,7 +232,7 @@ function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", conditi
   };
 }
 
-/* 行程页。活动物料以后也统一放在本文件的 materials 数组中。 */
+/* 行程页。各活动物料见 schedule/<eventId>.js，本文件不再混合存放物料。 */
 window.MIU_ARCHIVE_CONTENT.pages.schedule = {
   events: [
     miuSchedule("flex-1045-2026-02-10", "Flex 104.5 FM 节目", "Flex 104.5 FM", "2026-02-10", "Bangkok", "Lido Connect, Siam Square", "19:00", "open-no-follow"),
@@ -247,7 +247,7 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("lena-miu-singapore-fanmeeting-2026-08-22", "LenaMiu 新加坡首次粉丝见面会", "LenaMiu 1st Fan Meeting in Singapore", "2026-08-22", "Singapore", "Capitol Theatre", "16:00", "closed"),
     miuSchedule("central-beauty-awards-2026-08-27", "CENTRAL BEAUTY AWARDS 2026", "CENTRAL BEAUTY AWARDS 2026", "2026-08-27", "Thailand", "G Floor, Central Chidlom", "17:30", "open-no-follow"),
     miuSchedule("aura-no10-2026-08-28", "Aura No.10 活动", "Aura No.10 Event", "2026-08-28", "Thailand", "Central Post Office Bang Rak", "", "open-no-follow"),
-    miuSchedule("salisa-miu-launch-2026-09-02", "SALISA × Miu Natsha 系列发布", "SALISA × Miu Natsha Collection Launch", "2026-09-02", "待公布", "待公布", "", "closed"),
+    miuSchedule("salisa-miu-launch-2026-09-04", "SALISA × Miu Natsha 系列发布", "SALISA × Miu Natsha Collection Launch", "2026-09-04", "待公布", "待公布", "", "closed"),
     miuSchedule("y-entertain-awards-2026-09-03", "Y Entertain Awards 2026", "Y Entertain Awards 2026", "2026-09-03", "Thailand", "TRUE ICON HALL, 7F ICONSIAM", "16:00", "open-no-follow"),
     miuSchedule("pls-love-blessing-2026-09-09", "《PLS Love รักได้ไหม》开机祈福仪式", "PLS Love รักได้ไหม Blessing Ceremony", "2026-09-09", "Thailand", "Channel 3 Nong Khaem", "10:39", "open-no-follow"),
     miuSchedule("pls-love-premiere-2026-09-11", "《PLS Love รักได้ไหม》首映之夜", "PLS Love Premiere Night with LenaMiu", "2026-09-11", "Thailand", "Cinema 13, Major Cineplex Ratchayothin", "", "closed"),
@@ -260,7 +260,7 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("onitsuka-tiger-popup-2026-10-15", "Onitsuka Tiger YELLOW CONCEPT 快闪店开幕", "Onitsuka Tiger YELLOW CONCEPT Pop-up Store Opening", "2026-10-15", "Thailand", "G Floor, Central Embassy", "13:00", "open-no-follow"),
     miuSchedule("fan-scene-tee-yod-2026-10-15", "Fan Scene Tee Yod 活动", "Fan Scene Tee Yod Event", "2026-10-15", "Thailand", "Siam Pavalai, Paragon Cineplex", "17:00", "closed"),
     miuSchedule("keb-dao-caltex-2026-10-19", "KEB DAO by CALTEX 盛大开幕", "KEB DAO by CALTEX Grand Opening", "2026-10-19", "Thailand", "Glass Elevator Plaza, CentralWorld", "18:00", "open-no-follow"),
-    miuSchedule("lena-miu-taipei-fanmeeting-2026-10-23", "LenaMiu 台北粉丝见面会", "LenaMiu Love Meets You Fan Meeting in Taipei", "2026-10-23", "Taipei, Taiwan", "待公布", "16:30", "closed"),
+    miuSchedule("lena-miu-taipei-fanmeeting-2026-10-23", "LenaMiu 台北粉丝见面会", "LenaMiu Love Meets You Fan Meeting in Taipei", "2026-10-23", "Taipei", "待公布", "16:30", "closed"),
     miuSchedule("eveandboy-underground-2026-10-26", "EVEANDBOY THE NEW UNDERGROUND 活动", "EVEANDBOY THE NEW UNDERGROUND", "2026-10-26", "Thailand", "BTS Plaza, Siam Square One", "", "open-no-follow"),
     miuSchedule("pls-love-promotion-2026-10-30", "《PLS Love รักได้ไหม》终映会", "PLS Love Promotion", "2026-10-30", "Thailand", "Maleenont Tower", "", "open-no-follow"),
     miuSchedule("lena-miu-wuhan-fansign-2026-11-14", "LenaMiu 武汉签售会", "LenaMiu Fan Signing Event in Wuhan", "2026-11-14", "Wuhan, China", "待公布", "", "closed"),
@@ -276,6 +276,5 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("lena-miu-tokyo-2026-12-26", "A FIRST SPECIAL MOMENT IN TOKYO WITH LENA & MIU", "A FIRST SPECIAL MOMENT IN TOKYO WITH LENA & MIU", "2026-12-26", "Tokyo, Japan", "待公布", "", "closed"),
     miuSchedule("saming-thi-soeng-sang-gala-2026-12-28", "《สมิงที่เสิงสาง》电影首映礼", "สมิงที่เสิงสาง Movie Gala Premiere", "2026-12-28", "Thailand", "Major Avenue Ratchayothin Event Plaza", "17:00", "open-no-follow"),
     miuSchedule("amazing-thailand-countdown-2027", "Amazing Thailand Countdown 2027", "Amazing Thailand Countdown 2027", "2026-12-31", "Thailand", "River Park, ICONSIAM", "18:30", "open-no-follow")
-  ],
-  materials: []
+  ]
 };

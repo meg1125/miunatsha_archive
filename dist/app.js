@@ -16,8 +16,7 @@
     { id: "brands", icon: "▣", zh: "品牌合作", en: "Brands" },
     { id: "shows", icon: "▱", zh: "节目综艺", en: "Shows" },
     { id: "merch", icon: "▢", zh: "官方周边", en: "Merch" },
-    { id: "hashtags", icon: "#", zh: "话题标签", en: "Hashtags" },
-    { id: "albums", icon: "▧", zh: "影像相册", en: "Albums" }
+    { id: "hashtags", icon: "#", zh: "话题标签", en: "Hashtags" }
   ];
 
   const labels = {
@@ -118,7 +117,9 @@
     }
     template.querySelector(".type").textContent = pick(labels[item.type]?.[0], labels[item.type]?.[1]);
     template.querySelector("time").textContent = formatDate(item.date);
-    template.querySelector("h3").textContent = localized(item,"title");
+    const heading = template.querySelector("h3");
+    const cardTitle = localized(item,"title");
+    if (cardTitle) heading.textContent = cardTitle; else heading.remove();
     template.querySelector("p").textContent = localized(item,"summary");
     template.querySelector(".tags").innerHTML = item.tags.map(tag=>`<span>#${esc(tag.replace(/^#/,""))}</span>`).join("");
     const link = template.querySelector("a");
@@ -207,7 +208,7 @@
           const title = pick(first.sourceTitleZh,first.sourceTitleEn) || localized(first,"title");
           const summary = pick(first.sourceSummaryZh,first.sourceSummaryEn) || localized(first,"summary");
           return `<section class="brand-gallery brand-gallery--${Math.min(count,4)}">
-            <div class="brand-gallery-head"><div><span>${count===1 ? pick("单张图片","PHOTO") : `${pick("图片合集","PHOTO SET")} · ${count} ${pick("张","PHOTOS")}`}</span><strong>${esc(title)}</strong>${summary ? `<p>${esc(summary)}</p>` : ""}</div>${group.sourceUrl ? `<a href="${esc(group.sourceUrl)}" target="_blank" rel="noopener noreferrer">${pick("查看图片来源","View image source")}</a>` : ""}</div>
+            <div class="brand-gallery-head"><div><span>${count===1 ? pick("单张图片","PHOTO") : `${pick("图片合集","PHOTO SET")} · ${count} ${pick("张","PHOTOS")}`}</span>${title ? `<strong>${esc(title)}</strong>` : ""}${summary ? `<p>${esc(summary)}</p>` : ""}</div>${group.sourceUrl && !first.hideSource ? `<a href="${esc(group.sourceUrl)}" target="_blank" rel="noopener noreferrer">${pick("查看图片来源","View image source")}</a>` : ""}</div>
             <div class="brand-gallery-grid">${group.items.map(item=>`<a class="brand-gallery-item ${item.orientation==="landscape" ? "is-landscape" : ""}" href="${esc(item.src || item.sourceUrl)}" target="_blank" rel="noopener noreferrer"><img src="${esc(item.src)}" alt="${esc(localized(item,"title"))}" loading="lazy"></a>`).join("")}</div>
           </section>`;
         }).join("");
@@ -238,10 +239,9 @@
     const descriptions = {
       works:["影视作品、角色信息、官方预告与观看入口。","Screen works, roles, official trailers and viewing links."],
       shows:["节目、综艺、直播和公开访谈的观看记录。","Shows, variety programs, livestreams and public interviews."],
-      merch:["仅收录官方周边与官方购买来源，不在本站交易。","Official merchandise and purchase sources only; no sales are processed here."],
-      albums:["按主题或行程组织的图片与视频合集。","Photo and video collections organized by topic or event."]
+      merch:["仅收录官方周边与官方购买来源，不在本站交易。","Official merchandise and purchase sources only; no sales are processed here."]
     };
-    const items = data.materials.filter(item=>item.category===route || (route==="albums" && item.type==="image"));
+    const items = data.materials.filter(item=>item.category===route);
     app.innerHTML = `<div class="page-shell">${header(pick("资料分类","ARCHIVE CATEGORY"),category.zh,category.en,...descriptions[route])}
       <div class="toolbar"><label><span>⌕</span><input id="localSearch" type="search" placeholder="${pick("搜索当前栏目…","Search this category…")}"></label><select id="typeFilter"><option value="">${pick("全部形式","All formats")}</option><option value="image">${pick("图片","Photos")}</option><option value="video">${pick("视频","Videos")}</option><option value="text">${pick("文字","Text")}</option><option value="link">${pick("链接","Links")}</option></select><select id="yearFilter"><option value="">${pick("全部年份","All years")}</option>${[...new Set(items.map(item=>item.date.slice(0,4)))].map(y=>`<option>${y}</option>`).join("")}</select></div>
       <div class="material-grid" id="materialGrid"></div>
@@ -324,7 +324,33 @@
     const draw = type => {
       const filtered = items.filter(item=>!type || item.type===type);
       grid.innerHTML = "";
-      filtered.forEach(item=>grid.append(materialCard(item)));
+      const imageItems = filtered.filter(item=>item.type==="image");
+      const otherItems = filtered.filter(item=>item.type!=="image");
+      if (imageItems.length) {
+        const groups = new Map();
+        imageItems.forEach(item=>{
+          const key = item.sourceUrl || item.id;
+          if (!groups.has(key)) groups.set(key, { sourceUrl:item.sourceUrl, items:[] });
+          groups.get(key).items.push(item);
+        });
+        const galleryList = document.createElement("div");
+        galleryList.className = "brand-gallery-list event-gallery-list";
+        galleryList.innerHTML = [...groups.values()].map(group=>{
+          const first = group.items[0];
+          const count = group.items.length;
+          const title = pick(first.sourceTitleZh,first.sourceTitleEn) || localized(first,"title");
+          const summary = pick(first.sourceSummaryZh,first.sourceSummaryEn) || localized(first,"summary");
+          const creditLabel = first.linkZh || first.linkEn
+            ? pick(first.linkZh || first.linkEn, first.linkEn || first.linkZh)
+            : pick("查看图片来源","View image source");
+          return `<section class="brand-gallery brand-gallery--${Math.min(count,4)}">
+            <div class="brand-gallery-head"><div><span>${count===1 ? pick("单张图片","PHOTO") : `${pick("图片合集","PHOTO SET")} · ${count} ${pick("张","PHOTOS")}`}</span>${title ? `<strong>${esc(title)}</strong>` : ""}${summary ? `<p>${esc(summary)}</p>` : ""}</div>${group.sourceUrl && !first.hideSource ? `<a href="${esc(group.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(creditLabel)}</a>` : ""}</div>
+            <div class="brand-gallery-grid">${group.items.map(item=>`<a class="brand-gallery-item ${item.orientation==="landscape" ? "is-landscape" : ""}" href="${esc(item.src || item.sourceUrl)}" target="_blank" rel="noopener noreferrer"><img src="${esc(item.src)}" alt="${esc(localized(item,"title"))}" loading="lazy"></a>`).join("")}</div>
+          </section>`;
+        }).join("");
+        grid.append(galleryList);
+      }
+      otherItems.forEach(item=>grid.append(materialCard(item)));
       if (!filtered.length) grid.innerHTML = `<div class="empty">${pick("这个行程暂时还没有添加此类物料。","No materials of this type have been added yet.")}</div>`;
     };
     document.querySelectorAll("[data-material-filter]").forEach(button=>button.addEventListener("click",()=>{
@@ -377,7 +403,7 @@
       const partner = (data.brandPartners || []).find(item=>brandSlug(item)===slug);
       partner ? renderBrandDetail(partner) : renderBrands();
     }
-    else if (["works","shows","merch","albums"].includes(route)) collectionPage(route);
+    else if (["works","shows","merch"].includes(route)) collectionPage(route);
     else if (route === "schedule") renderSchedule();
     else if (route === "upcoming") renderUpcoming();
     else if (route === "hashtags") renderHashtags();
