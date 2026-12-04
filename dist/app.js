@@ -208,7 +208,7 @@
           const summary = pick(first.sourceSummaryZh,first.sourceSummaryEn) || localized(first,"summary");
           return `<section class="brand-gallery brand-gallery--${Math.min(count,4)}">
             <div class="brand-gallery-head"><div><span>${count===1 ? pick("单张图片","PHOTO") : `${pick("图片合集","PHOTO SET")} · ${count} ${pick("张","PHOTOS")}`}</span><strong>${esc(title)}</strong>${summary ? `<p>${esc(summary)}</p>` : ""}</div>${group.sourceUrl ? `<a href="${esc(group.sourceUrl)}" target="_blank" rel="noopener noreferrer">${pick("查看图片来源","View image source")}</a>` : ""}</div>
-            <div class="brand-gallery-grid">${group.items.map(item=>`<a class="brand-gallery-item" href="${esc(item.src || item.sourceUrl)}" target="_blank" rel="noopener noreferrer"><img src="${esc(item.src)}" alt="${esc(localized(item,"title"))}" loading="lazy"></a>`).join("")}</div>
+            <div class="brand-gallery-grid">${group.items.map(item=>`<a class="brand-gallery-item ${item.orientation==="landscape" ? "is-landscape" : ""}" href="${esc(item.src || item.sourceUrl)}" target="_blank" rel="noopener noreferrer"><img src="${esc(item.src)}" alt="${esc(localized(item,"title"))}" loading="lazy"></a>`).join("")}</div>
           </section>`;
         }).join("");
         content.append(galleryList);

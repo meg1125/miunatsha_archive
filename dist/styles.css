@@ -177,6 +177,10 @@ main { min-height: calc(100vh - 220px); }
 .brand-gallery--4 .brand-gallery-grid { grid-template-columns:repeat(4,minmax(0,1fr)); }
 .brand-gallery-item { display:block;overflow:hidden;background:#ead8c1; }
 .brand-gallery-item img { display:block;width:100%;height:auto;transition:transform .3s ease; }
+.brand-gallery-item.is-landscape { grid-column:span 2;align-self:center; }
+.brand-gallery--4 .brand-gallery-item.is-landscape { grid-column:span 2; }
+.brand-gallery--2 .brand-gallery-item.is-landscape { grid-column:span 2; }
+.brand-gallery--1 .brand-gallery-item.is-landscape { grid-column:span 1; }
 .brand-gallery-item:hover img { transform:scale(1.015); }
 .brand-record-list { border-top:1px solid rgba(72,42,29,.22); }
 .brand-record { display:grid;grid-template-columns:130px minmax(0,1fr) auto;gap:28px;align-items:start;padding:26px 4px;border-bottom:1px solid rgba(72,42,29,.22); }

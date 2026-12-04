@@ -1036,7 +1036,7 @@ window.MIU_ARCHIVE_CONTENT.brands.purra = {
 };
 
 /* source: dist/data/brands/salisa.js */
-/* SALISA 品牌页 */
+/* SALISA 品牌页：品牌资料与该品牌全部物料放在一起。 */
 window.MIU_ARCHIVE_CONTENT.brands.salisa = {
   partner: {
   "id": "salisa",
@@ -1046,6 +1046,7 @@ window.MIU_ARCHIVE_CONTENT.brands.salisa = {
   "coverPosition": "center",
   "roleZh": "联名系列创意合作",
   "roleEn": "Collection Creative Partner",
+  "since": "2026-09-02",
   "slogan": "SALISA × Miu Natsha",
   "positioningZh": "从概念构思、服装设计到细节选择，Miu 全程参与联名系列的创作。",
   "positioningEn": "Miu took part throughout the collaboration, from concept development and garment design to the selection of individual details.",
@@ -1055,24 +1056,1428 @@ window.MIU_ARCHIVE_CONTENT.brands.salisa = {
   "officialUrl": "https://www.instagram.com/salisa_official/"
 },
   materials: [
-    {
-      id: "salisa-hidden-gems-fw26-2026-09-05",
-      titleZh: "SALISA × Miu Natsha · HIDDEN GEMS FW26",
-      titleEn: "SALISA × Miu Natsha · HIDDEN GEMS FW26",
-      date: "2026-09-05",
-      type: "link",
-      category: "brands",
-      brandZh: "SALISA",
-      brandEn: "SALISA",
-      eventId: "",
-      summaryZh: "SALISA 以可颂与椒盐卷饼为灵感发布联名系列，包括长袖上衣、尼龙短款飞行夹克、可翻折裤脚牛仔裤及两款图案 T 恤。品牌公布 9 月 7 日起在 CentralWorld 二楼门店及面向国际配送的发售安排，9 月 9 日起登陆各平台。",
-      summaryEn: "SALISA reveals its croissant- and pretzel-inspired collaboration: a long-sleeve top, nylon cropped bomber, foldable-hem boyfriend jeans and two graphic tees. The post announces a September 7 launch at CentralWorld's second-floor store with international shipping, followed by availability across platforms on September 9.",
-      tags: ["SALISAxMiuNatsha", "HIDDENGEMS", "SALISAFW26"],
-      sourceUrl: "https://www.instagram.com/p/Dc5vNElE58w/",
-      linkZh: "查看 SALISA 官方帖子",
-      linkEn: "View SALISA's official post"
-    }
-  ]
+  {
+    "id": "salisa-hidden-gems-fw26-1-2026-09-05",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26",
+    "date": "2026-09-05",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "SALISA 以可颂与椒盐卷饼为灵感发布联名系列，包括长袖上衣、尼龙短款飞行夹克、可翻折裤脚牛仔裤及两款图案 T 恤。品牌公布 9 月 7 日起在 CentralWorld 二楼门店及面向国际配送的发售安排，9 月 9 日起登陆各平台。",
+    "summaryEn": "SALISA reveals its croissant- and pretzel-inspired collaboration: a long-sleeve top, nylon cropped bomber, foldable-hem boyfriend jeans and two graphic tees. The post announces a September 7 launch at CentralWorld's second-floor store with international shipping, followed by availability across platforms on September 9.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc5vNElE58w/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-launch-collage.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-2-2026-09-05",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26",
+    "date": "2026-09-05",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "SALISA 以可颂与椒盐卷饼为灵感发布联名系列，包括长袖上衣、尼龙短款飞行夹克、可翻折裤脚牛仔裤及两款图案 T 恤。品牌公布 9 月 7 日起在 CentralWorld 二楼门店及面向国际配送的发售安排，9 月 9 日起登陆各平台。",
+    "summaryEn": "SALISA reveals its croissant- and pretzel-inspired collaboration: a long-sleeve top, nylon cropped bomber, foldable-hem boyfriend jeans and two graphic tees. The post announces a September 7 launch at CentralWorld's second-floor store with international shipping, followed by availability across platforms on September 9.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc5vNElE58w/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-launch-croissant-tee.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-3-2026-09-05",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26",
+    "date": "2026-09-05",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "SALISA 以可颂与椒盐卷饼为灵感发布联名系列，包括长袖上衣、尼龙短款飞行夹克、可翻折裤脚牛仔裤及两款图案 T 恤。品牌公布 9 月 7 日起在 CentralWorld 二楼门店及面向国际配送的发售安排，9 月 9 日起登陆各平台。",
+    "summaryEn": "SALISA reveals its croissant- and pretzel-inspired collaboration: a long-sleeve top, nylon cropped bomber, foldable-hem boyfriend jeans and two graphic tees. The post announces a September 7 launch at CentralWorld's second-floor store with international shipping, followed by availability across platforms on September 9.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc5vNElE58w/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-launch-portrait.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look1-1-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 DART 衬衫、牛仔领、条纹气球裤与 Espresso 色短款风衣造型。",
+    "summaryEn": "Miu Natsha wears the white DART shirt, denim collar, striped balloon pants and cropped Espresso trench look.",
+    "sourceTitleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · 两套造型",
+    "sourceTitleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Two Looks",
+    "sourceSummaryZh": "SALISA 发布 HIDDEN GEMS 联名系列的两套 FW26 造型：Look 1 以白色 DART 衬衫、牛仔领、条纹气球裤、Espresso 色短款风衣与棕色 Nolita 包呈现；Look 2 搭配白色 BUTTON Pointelle 背心、浅蓝宽松牛仔裤、Baby Pink 卫衣、HIDDEN LACE CUFF 与 Espresso 色 MIU 包。系列 9 月 7 日登陆 Shopee 和国际官网，CentralWorld 二楼门店现已发售，9 月 9 日登陆各平台。",
+    "sourceSummaryEn": "SALISA introduces two FW26 looks from the SALISA × Miu Natsha HIDDEN GEMS collection: Look 1 pairs the white DART shirt, denim collar and striped sculpted balloon pants with a cropped Espresso trench and mini brown Nolita bag; Look 2 layers the white BUTTON Pointelle tank over baggy light-blue jeans with a Baby Pink sweatshirt, HIDDEN LACE CUFF and Espresso MIU bag. The collection launches on Shopee and the international SALISA store on September 7, is available now at the CentralWorld second-floor store, and arrives across platforms on September 9.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look1-doorway.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look1-collage-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 DART 衬衫、牛仔领、条纹气球裤与 Espresso 色短款风衣造型。",
+    "summaryEn": "Miu Natsha wears the white DART shirt, denim collar, striped balloon pants and cropped Espresso trench look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look1-diptych.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look2-1-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 BUTTON Pointelle 背心、浅蓝宽松牛仔裤与 Baby Pink 卫衣造型。",
+    "summaryEn": "Miu Natsha wears the white BUTTON Pointelle tank, light-blue baggy jeans and Baby Pink sweatshirt look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look2-pointelle-tank.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look1-2-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 DART 衬衫、牛仔领、条纹气球裤与 Espresso 色短款风衣造型。",
+    "summaryEn": "Miu Natsha wears the white DART shirt, denim collar, striped balloon pants and cropped Espresso trench look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look1-brown-jacket.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look2-2-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 BUTTON Pointelle 背心、浅蓝宽松牛仔裤与 Baby Pink 卫衣造型。",
+    "summaryEn": "Miu Natsha wears the white BUTTON Pointelle tank, light-blue baggy jeans and Baby Pink sweatshirt look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look2-tank-lamp.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look2-3-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 BUTTON Pointelle 背心、浅蓝宽松牛仔裤与 Baby Pink 卫衣造型。",
+    "summaryEn": "Miu Natsha wears the white BUTTON Pointelle tank, light-blue baggy jeans and Baby Pink sweatshirt look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look2-pink-sweatshirt-close.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look2-4-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 BUTTON Pointelle 背心、浅蓝宽松牛仔裤与 Baby Pink 卫衣造型。",
+    "summaryEn": "Miu Natsha wears the white BUTTON Pointelle tank, light-blue baggy jeans and Baby Pink sweatshirt look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look2-pink-sweatshirt-side.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look2-5-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 2",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 BUTTON Pointelle 背心、浅蓝宽松牛仔裤与 Baby Pink 卫衣造型。",
+    "summaryEn": "Miu Natsha wears the white BUTTON Pointelle tank, light-blue baggy jeans and Baby Pink sweatshirt look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look2-pink-sweatshirt-full.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look1-3-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 DART 衬衫、牛仔领、条纹气球裤与 Espresso 色短款风衣造型。",
+    "summaryEn": "Miu Natsha wears the white DART shirt, denim collar, striped balloon pants and cropped Espresso trench look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look1-wide-leg.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look1-4-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 1",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 演绎白色 DART 衬衫、牛仔领、条纹气球裤与 Espresso 色短款风衣造型。",
+    "summaryEn": "Miu Natsha wears the white DART shirt, denim collar, striped balloon pants and cropped Espresso trench look.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcyS2ayATsa/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look1-door-frame.jpg"
+  },
+  {
+    "id": "salisa-fw26-teaser-2026-08-24",
+    "titleZh": "SALISA FW26 · 新品预告",
+    "titleEn": "SALISA FW26 · Collection Teaser",
+    "date": "2026-08-24",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "SALISA 以黑白风衣特写预告 FW26 系列，配文写着“Coming soon”，宣布 9 月 7 日上线。",
+    "summaryEn": "SALISA teases its FW26 collection with a monochrome trench-coat close-up, captioned \"Coming soon\" and announcing a September 7 launch.",
+    "tags": [
+      "SALISA",
+      "SALISAFW26",
+      "Teaser"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dcc2UXsxtgb/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-teaser-trench-front.jpg"
+  },
+  {
+    "id": "salisa-fw26-teaser-storefront-1-2026-08-25",
+    "titleZh": "SALISA FW26 · 橱窗预告",
+    "titleEn": "SALISA FW26 · Storefront Teaser",
+    "date": "2026-08-25",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深棕风衣与深色阔腿裤的橱窗背影，带有 SALISA 与 HIDDEN GEMS 标识。",
+    "summaryEn": "A storefront silhouette in a dark brown trench and wide-leg trousers, marked with SALISA and HIDDEN GEMS.",
+    "sourceTitleZh": "SALISA FW26 · 橱窗剪影预告",
+    "sourceTitleEn": "SALISA FW26 · Storefront Silhouette Teaser",
+    "sourceSummaryZh": "以橱窗前的深棕风衣背影预告 HIDDEN GEMS FW26，9 月 7 日发售。",
+    "sourceSummaryEn": "A dark brown trench silhouette teases HIDDEN GEMS FW26, launching September 7.",
+    "tags": [
+      "SALISA",
+      "SALISAFW26",
+      "Teaser"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcdeuiLkXsS/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-teaser-storefront-1.jpg"
+  },
+  {
+    "id": "salisa-fw26-teaser-storefront-2-2026-08-25",
+    "titleZh": "SALISA FW26 · 橱窗预告",
+    "titleEn": "SALISA FW26 · Storefront Teaser",
+    "date": "2026-08-25",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "同一造型侧身回望，突出风衣腰带与垂坠裤型。",
+    "summaryEn": "The same look from a side angle, highlighting the belted trench and draped trousers.",
+    "tags": [
+      "SALISA",
+      "SALISAFW26",
+      "Teaser"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcdeuiLkXsS/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-teaser-storefront-2.jpg"
+  },
+  {
+    "id": "salisa-fw26-teaser-shirt-2026-08-26",
+    "titleZh": "SALISA FW26 · 衬衫预告",
+    "titleEn": "SALISA FW26 · Shirt Teaser",
+    "date": "2026-08-26",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "白衬衫、黑色牛仔领与条纹气球裤的背影，手拎棕色包袋。",
+    "summaryEn": "Back view of a white shirt with a denim collar and striped balloon pants, holding a brown bag.",
+    "sourceTitleZh": "SALISA FW26 · 条纹造型预告",
+    "sourceTitleEn": "SALISA FW26 · Striped Look Teaser",
+    "sourceSummaryZh": "以白衬衫、牛仔领与条纹气球裤的背影预告 9 月 7 日上新。",
+    "sourceSummaryEn": "A back-view detail of the white shirt, denim collar and striped balloon pants previews the September 7 launch.",
+    "tags": [
+      "SALISA",
+      "SALISAFW26",
+      "Teaser"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcfUbHKRp22/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-teaser-shirt.jpg"
+  },
+  {
+    "id": "salisa-fw26-teaser-trench-2026-08-29",
+    "titleZh": "SALISA FW26 · 风衣预告",
+    "titleEn": "SALISA FW26 · Trench Teaser",
+    "date": "2026-08-29",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "黑白近景呈现灰色格纹风衣的背部褶裥与系带。",
+    "summaryEn": "A monochrome close-up of a grey tweed trench with back pleats and a belt.",
+    "sourceTitleZh": "SALISA FW26 · 风衣面料预告",
+    "sourceTitleEn": "SALISA FW26 · Trench Fabric Teaser",
+    "sourceSummaryZh": "黑白近景聚焦格纹风衣的系带与背部剪裁，为 9 月 7 日上新预热。",
+    "sourceSummaryEn": "A monochrome close-up of the belted tweed trench builds anticipation for the September 7 drop.",
+    "tags": [
+      "SALISA",
+      "SALISAFW26",
+      "Teaser"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcnPkXPROiY/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-teaser-trench-back.jpg"
+  },
+  {
+    "id": "salisa-fw26-teaser-details-1-2026-09-01",
+    "titleZh": "SALISA FW26 · 细节预告",
+    "titleEn": "SALISA FW26 · Detail Teaser",
+    "date": "2026-09-01",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "白色 Pointelle 背心与棕色卫衣的肩背细节，带联名织标。",
+    "summaryEn": "Shoulder detail of a white pointelle top layered over a brown sweatshirt, with a collaboration label.",
+    "sourceTitleZh": "SALISA FW26 · 面料细节预告",
+    "sourceTitleEn": "SALISA FW26 · Fabric Detail Teaser",
+    "sourceSummaryZh": "Pointelle 背心叠穿与驼色风衣袖口特写，预告 9 月 7 日发售。",
+    "sourceSummaryEn": "Close-ups of the layered pointelle top and a camel trench cuff preview the September 7 launch.",
+    "tags": [
+      "SALISA",
+      "SALISAFW26",
+      "Teaser"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dcvga_Tk6xX/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-teaser-details-1.jpg"
+  },
+  {
+    "id": "salisa-fw26-teaser-details-2-2026-09-01",
+    "titleZh": "SALISA FW26 · 细节预告",
+    "titleEn": "SALISA FW26 · Detail Teaser",
+    "date": "2026-09-01",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "驼色风衣袖口与深色托特包的近景特写。",
+    "summaryEn": "Close-up of a camel trench cuff beside a dark tote bag.",
+    "tags": [
+      "SALISA",
+      "SALISAFW26",
+      "Teaser"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dcvga_Tk6xX/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-teaser-details-2.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look3-1-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "橱窗前浅粉衬衫外搭浅棕羊毛长外套，配白色喇叭裤与棕色托特包。",
+    "summaryEn": "Storefront look with a light pink shirt under a taupe wool coat, white flare jeans and an espresso tote.",
+    "sourceTitleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3 / Look 4",
+    "sourceTitleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3 / Look 4",
+    "sourceSummaryZh": "Miu Natsha 演绎浅粉衬衫配白色喇叭裤与浅棕羊毛长外套，以及米色短夹克搭配白色宽松牛仔裤；9 月 7 日发售。",
+    "sourceSummaryEn": "Miu Natsha wears a light pink shirt with white flare jeans and a taupe wool coat, plus a beige cropped jacket with white baggy jeans. Launching September 7.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-1.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look3-2-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "浅粉衬衫与浅棕长外套的双幅造型，突出白色喇叭裤和棕色托特包。",
+    "summaryEn": "Two-panel view of the pink shirt and taupe long coat, focusing on white flare jeans and the espresso tote.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-2.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look3-3-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "橱窗前的全身造型，浅棕长外套敞开露出浅粉衬衫与白色喇叭裤。",
+    "summaryEn": "Full-body storefront shot with the taupe coat open over a pink shirt and white flare jeans.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-3.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look3-4-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "坐姿呈现浅棕羊毛外套与白色喇叭裤，手拎棕色托特包。",
+    "summaryEn": "Seated pose in the taupe wool coat and white flare jeans, holding an espresso tote.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-4.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look3-5-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "浅棕外套与棕色托特包的坐姿近景。",
+    "summaryEn": "Closer seated view of the taupe coat and espresso tote.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-5.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look3-6-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 3",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "浅棕羊毛外套的纽扣、翻领与腰带细节。",
+    "summaryEn": "Button, lapel and belt detail of the taupe wool coat.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-6.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look4-1-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 4",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 4",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "米色短夹克搭配白色宽松牛仔裤，手拎黑色 MIU 托特包。",
+    "summaryEn": "Beige cropped jacket with white baggy jeans and a black MIU tote.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look4-beige-jacket-1.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look4-2-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 4",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 4",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "同一造型的半身视角，突出米色短夹克与黑色托特包。",
+    "summaryEn": "Half-body angle of the same look, highlighting the beige cropped jacket and black tote.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look4-beige-jacket-2.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look4-3-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 4",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 4",
+    "date": "2026-09-02",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "橱窗前的全身造型，米色短夹克与白色宽松牛仔裤。",
+    "summaryEn": "Full-body storefront look in the beige cropped jacket and white baggy jeans.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcynlFbn_fl/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look4-beige-jacket-3.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-1-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "灰色条纹抹胸连体裤近景，配腰带与深蓝色包袋。",
+    "summaryEn": "Close-up of the pinstripe strapless jumpsuit with belt and a dark denim bag.",
+    "sourceTitleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "sourceTitleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "sourceSummaryZh": "灰色条纹抹胸连体裤搭配深蓝牛仔短夹克与同色系 MIU 包，9 月 7 日发售。",
+    "sourceSummaryEn": "A pinstripe strapless jumpsuit pairs with a dark denim cropped jacket and matching MIU bag. Launching September 7.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-1.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-2-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "条纹连体裤外搭深蓝牛仔短夹克，手拎同色系 MIU 包。",
+    "summaryEn": "Pinstripe jumpsuit layered with a dark denim cropped jacket and matching MIU bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-2.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-3-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "条纹连体裤与雕塑布景合影，手臂交叉站立。",
+    "summaryEn": "Pinstripe jumpsuit posed beside a sculptural prop with arms crossed.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-3.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-4-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深蓝牛仔夹克与 MIU 包袋的肩背细节。",
+    "summaryEn": "Shoulder detail of the dark denim jacket and MIU bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-4.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-5-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "蹲姿展示条纹连体裤与深蓝牛仔夹克。",
+    "summaryEn": "Crouched pose in the pinstripe jumpsuit and dark denim jacket.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-5.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-6-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "条纹连体裤的正面全身造型。",
+    "summaryEn": "Full-length front view of the pinstripe jumpsuit.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-6.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-7-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深蓝牛仔短夹克与 MIU 包袋的近景。",
+    "summaryEn": "Close-up of the dark denim cropped jacket and MIU bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-7.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-8-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "牛仔夹克背面与 MIU 标志包袋细节。",
+    "summaryEn": "Back detail of the denim jacket with MIU-logo bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-8.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-9-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深蓝牛仔夹克的领口与车线细节。",
+    "summaryEn": "Collar and stitching detail of the dark denim jacket.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-9.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look5-10-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 5",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "条纹连体裤的正面近景。",
+    "summaryEn": "Front close-up of the pinstripe jumpsuit.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0AsjADfQU/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-10.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-1-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "象牙白网眼背心搭配拿铁色阔腿裤，外搭浅棕短风衣。",
+    "summaryEn": "Ivory mesh tank with latte wide-leg pants and a light taupe cropped trench.",
+    "sourceTitleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "sourceTitleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "sourceSummaryZh": "象牙白网眼背心与拿铁色阔腿裤，外搭浅棕短风衣，配黑色 MIU 包。",
+    "sourceSummaryEn": "An ivory mesh tank and latte wide-leg pants are layered under a light taupe cropped trench with a black MIU bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-1.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-2-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "浅棕短风衣与拿铁色阔腿裤的全身造型。",
+    "summaryEn": "Full look in the light taupe cropped trench and latte wide-leg pants.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-2.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-3-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "白色上衣与棕色针织叠穿的肩背细节。",
+    "summaryEn": "Layered detail of the white top and brown knit.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-3.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-4-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "象牙白背心与拿铁色阔腿裤的侧身造型。",
+    "summaryEn": "Side view in the ivory tank and latte wide-leg pants.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-4.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-5-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "象牙白背心与拿铁色长裤的近景。",
+    "summaryEn": "Closer view of the ivory tank and latte trousers.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-5.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-6-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "背心与阔腿裤的正面全身造型。",
+    "summaryEn": "Full front look in the tank and wide-leg pants.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-6.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-7-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "倚靠姿态的象牙白背心与拿铁色长裤。",
+    "summaryEn": "Leaning pose in the ivory tank and latte trousers.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-7.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-8-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "门边的全身造型，浅棕短风衣搭配同色系长裤。",
+    "summaryEn": "Doorway full look with the light taupe cropped trench and matching trousers.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-8.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-look6-9-2026-09-03",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Look 6",
+    "date": "2026-09-03",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "镜前的侧身造型，突出背心与阔腿裤剪裁。",
+    "summaryEn": "Side view by the mirror, emphasizing the tank and wide-leg trouser cut.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc0jBA3AbsJ/",
+    "orientation": "landscape",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-9.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-shirt-coat-1-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "白色泡泡袖衬衫搭配深蓝牛仔短裤的侧身造型。",
+    "summaryEn": "Side view in the white puff-sleeve shirt and dark denim shorts.",
+    "sourceTitleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "sourceTitleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "sourceSummaryZh": "白色宽松衬衫、深蓝牛仔短裤与人字纹灰大衣，搭配深蓝 MIU 包；同帖还展示浅粉 DART 衬衫。",
+    "sourceSummaryEn": "A white oversized shirt and dark denim shorts pair with a herringbone grey coat and a navy MIU bag; a light pink DART shirt is also shown.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc74CQCEUyy/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-shirt-coat-oversized.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-shirt-coat-2-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "衣架前展开浅粉 DART 衬衫，展示拼色牛仔领细节。",
+    "summaryEn": "Holding out the light pink DART shirt by the rail, showing its contrast denim collar.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc74CQCEUyy/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-shirt-coat-dart.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-shirt-coat-3-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "人字纹灰大衣敞开内搭白衬衫与深蓝牛仔短裤，手拎深蓝 MIU 包。",
+    "summaryEn": "Herringbone grey coat open over a white shirt and dark denim shorts, holding a navy MIU bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc74CQCEUyy/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-shirt-coat-herringbone-1.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-shirt-coat-4-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "坐姿人字纹灰大衣造型，深蓝 MIU 包置于膝上。",
+    "summaryEn": "Seated look in the herringbone grey coat with the navy MIU bag on the lap.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc74CQCEUyy/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-shirt-coat-herringbone-2.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-shirt-coat-5-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · Oversized Shirt / Herringbone Coat",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "人字纹灰大衣背面全身，腰间系带，深蓝包放在长凳上。",
+    "summaryEn": "Full back view of the belt-tied herringbone coat, with the navy bag on the bench.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc74CQCEUyy/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-shirt-coat-herringbone-3.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-maxi-dress-1-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深棕 MAXI DRESS 正面造型，抱臂站立展示曲腰剪裁与垂坠裙摆。",
+    "summaryEn": "Front look in the dark brown maxi dress, arms crossed to show the curved waist and flowing skirt.",
+    "sourceTitleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "sourceTitleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "sourceSummaryZh": "SALISA × Miu Natsha 发布 MAXI DRESS MN FW26 CURVED WAIST 深棕长裙，9 月 7 日开启预售，9 月 9 日全平台预售。",
+    "sourceSummaryEn": "SALISA × Miu Natsha presents the MAXI DRESS MN FW26 CURVED WAIST in dark brown, available for pre-order from September 7 on Shopee and from September 9 on all platforms.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc8N9zBjIox/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-maxi-dress-front.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-maxi-dress-2-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深棕 MAXI DRESS 背面造型，露出露背设计与长裙摆。",
+    "summaryEn": "Back view of the dark brown maxi dress, showing the open back and long skirt.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc8N9zBjIox/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-maxi-dress-back.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-maxi-dress-3-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深棕 MAXI DRESS 正面全身站立造型。",
+    "summaryEn": "Full-length front look in the dark brown maxi dress.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc8N9zBjIox/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-maxi-dress-standing.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-fw26-maxi-dress-4-2026-09-06",
+    "titleZh": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "titleEn": "SALISA × Miu Natsha · HIDDEN GEMS FW26 · MAXI DRESS MN FW26 CURVED WAIST",
+    "date": "2026-09-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深棕 MAXI DRESS 侧面全身造型，展示裙摆层次。",
+    "summaryEn": "Side view of the dark brown maxi dress, showing the skirt layers.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc8N9zBjIox/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-fw26-maxi-dress-side.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-1-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "棕色针织衫披搭在浅灰点纹上衣外，背面展示 SALISA 织标。",
+    "summaryEn": "Back view of a brown knit draped over a pale pointelle top, showing the SALISA label.",
+    "sourceTitleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "sourceTitleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "sourceSummaryZh": "SALISA × Miu Natsha 发布多款 Hidden Gems 单品：9 月 7 日起在 Shopee 与 salisaofficial.com 发售，订单满 250 美元全球免运费，CentralWorld 二楼门店限量发售；9 月 9 日登陆全平台。",
+    "sourceSummaryEn": "SALISA × Miu Natsha reveals many hidden gems: available from September 7 on Shopee and salisaofficial.com with worldwide shipping on orders over $250, and in limited quantities at CentralWorld 2FL; on all platforms September 9.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-knit-drape-back-1.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-2-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "棕色针织衫披肩的背面近景，配浅灰点纹上衣。",
+    "summaryEn": "Closer back view of the brown knit drape over the pale pointelle top.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-knit-drape-back-2.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-3-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深蓝牛仔短夹克搭配灰色细条纹长裤，半身造型。",
+    "summaryEn": "Dark denim cropped jacket with grey pinstripe trousers, half-body view.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-denim-jacket-stripe-1.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-4-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深蓝牛仔短夹克背面与灰色条纹裤，肩背深蓝包袋。",
+    "summaryEn": "Back view of the dark denim cropped jacket and pinstripe trousers with a navy shoulder bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-denim-jacket-stripe-2.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-5-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深棕短夹克搭配深蓝阔腿裤的全身行走造型，手拎棕色小包。",
+    "summaryEn": "Full-length walking look in a dark brown cropped jacket and navy wide-leg trousers with a small brown bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-dark-jacket-wide-leg.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-6-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "深蓝拉链夹克内搭白色可颂图案 T 恤与牛仔裤，坐姿。",
+    "summaryEn": "Seated in a navy zip jacket over a white croissant graphic tee and denim jeans.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-bomber-croissant-tee.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-7-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "驼色皮夹克搭配浅灰上衣，手拎黑色大号托特包。",
+    "summaryEn": "Camel leather jacket over a pale top, holding a large black tote.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-camel-leather-tote.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-8-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "驼色长风衣内搭浅粉衬衫与白色长裤，手拎棕色包。",
+    "summaryEn": "Camel long trench over a light pink shirt and white trousers, carrying a brown bag.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-camel-trench-pink-shirt.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-many-9-2026-09-07",
+    "titleZh": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "titleEn": "SALISA × Miu Natsha · Many Hidden Gems to discover",
+    "date": "2026-09-07",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "驼色短款风衣搭配同色系裤装的半身造型。",
+    "summaryEn": "Half-body look in a camel cropped trench and matching trousers.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dc-v5Vckdp1/",
+    "src": "./assets/media/brands/salisa/salisa-hidden-gems-camel-cropped-trench.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-video-2026-08-31",
+    "titleZh": "SALISA FW26 · 隐藏宝石预告视频",
+    "titleEn": "SALISA FW26 · Some Gems Stay Hidden Video",
+    "date": "2026-08-31",
+    "type": "video",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "SALISA 以「Some gems stay hidden」发布 FW26 预告视频，宣布 9 月 7 日上线。",
+    "summaryEn": "SALISA teases FW26 in a video captioned \"Some gems stay hidden\", announcing a September 7 launch.",
+    "tags": [
+      "SALISAFW26",
+      "SALISA",
+      "HiddenGems"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dcs7nqrzaIH/",
+    "linkZh": "在 Instagram 观看视频",
+    "linkEn": "Watch on Instagram",
+    "src": "",
+    "poster": "./assets/media/brands/salisa/salisa-hidden-gems-video-cover.jpg"
+  },
+  {
+    "id": "salisa-hidden-gems-video-our-hidden-gem-2026-09-02",
+    "titleZh": "SALISA × Miu Natsha · Our Hidden Gem",
+    "titleEn": "SALISA × Miu Natsha · Our Hidden Gem",
+    "date": "2026-09-02",
+    "type": "video",
+    "category": "brands",
+    "brandZh": "SALISA",
+    "brandEn": "SALISA",
+    "eventId": "",
+    "summaryZh": "SALISA × Miu Natsha 发布 HIDDEN GEMS 系列视频，以纽约隐秘角落为灵感，展示藏在细节中的美；9 月 7 日起在 Shopee 与 salisaofficial.com 发售，9 月 9 日登陆全平台。",
+    "summaryEn": "SALISA × Miu Natsha presents a HIDDEN GEMS film inspired by New York's tucked-away spots and the beauty of hidden details; launching September 7 on Shopee and salisaofficial.com, and on all platforms September 9.",
+    "tags": [
+      "SALISAxMiuNatsha",
+      "HIDDENGEMS",
+      "SALISAFW26"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DcxbW2tzDTG/",
+    "linkZh": "在 Instagram 观看视频",
+    "linkEn": "Watch on Instagram",
+    "src": "",
+    "poster": "./assets/media/brands/salisa/salisa-hidden-gems-video-our-hidden-gem-cover.jpg"
+  }
+]
 };
 
 /* source: dist/data/brands/other.js */
