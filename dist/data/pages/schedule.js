@@ -88,7 +88,6 @@ const MIU_EVENT_TRENDS = {
   "chanel-paris-fashion-week-2026-10-05": [
     { tag: "#CHANELSS27xLenaMiu", url: "https://x.com/hashtag/CHANELSS27xLenaMiu" }
   ],
-  "pls-love-promotion-2026-10-14": [MIU_PLS_LOVE_TREND],
   "onitsuka-tiger-popup-2026-10-15": [
     { tag: "#LenaMiuXOnitsukaTiger", url: "https://x.com/hashtag/LenaMiuXOnitsukaTiger" }
   ],
@@ -147,7 +146,6 @@ const MIU_EVENT_COVERS = {
   "pls-love-premiere-2026-09-11": "./assets/media/events/2026-09-11_ep1/2026-09-11_ep1.jpeg",
   "fan-scene-tee-yod-2026-10-15": "./assets/media/events/2026-10-15_fanscene/2026-10-15_fanscene.jpeg",
   "onitsuka-tiger-popup-2026-10-15": "./assets/media/events/2026-10-15_onitsukatiger/2026-10-15_onitsukatiger.jpeg",
-  "pls-love-promotion-2026-10-14": "./assets/media/events/2026-10-14_dianming/2026-10-14_dianming.JPG",
   "chanel-paris-fashion-week-2026-10-05": "./assets/media/events/2026-10-05_chanel/2026-10-05_chanel.jpeg",
   "flex-1045-2026-10-02": "./assets/media/events/2026-10-02_flex/2026-10-02_flex.jpeg",
   "amr-de-saison-2026-09-30": "./assets/media/events/2026-09-29_AMR/2026-09-29_AMR.jpeg",
@@ -184,7 +182,6 @@ const MIU_EVENT_COVER_SOURCES = {
   "head-shoulders-plus-2026-09-14": "https://x.com/miunatsha_fans/status/2099429293545898178?s=12",
   "snatch-launch-2026-09-24": "https://x.com/lenamiu_ch3/status/2103081375763226786?s=12",
   "flex-1045-2026-10-02": "https://x.com/miunatsha_fans/status/2106004500016451668?s=12",
-  "pls-love-promotion-2026-10-14": "https://x.com/miuhouse_th/status/2110536220715647163?s=12",
   "fan-scene-tee-yod-2026-10-15": "https://x.com/_09jannn/status/2110758388594536876?s=12",
   "onitsuka-tiger-popup-2026-10-15": "https://x.com/miunatsha_fans/status/2110665204124270855?s=12",
   "keb-dao-caltex-2026-10-19": "https://x.com/lenamiu_ch3/status/2112212176299823289?s=12",
@@ -256,7 +253,6 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("amr-de-saison-2026-09-30", "ÁMR DE SAÍSON 快闪活动", "ÁMR DE SAÍSON Pop-up at Lane Crawford", "2026-09-30", "Hong Kong", "Lane Crawford, Canton Road", "15:00", "open-no-follow"),
     miuSchedule("flex-1045-2026-10-02", "Flex 104.5 FM 节目", "Flex 104.5 FM", "2026-10-02", "Thailand", "Lido Connect, Siam Square", "19:00", "open-no-follow"),
     miuSchedule("chanel-paris-fashion-week-2026-10-05", "CHANEL 巴黎时装周活动", "CHANEL Paris Fashion Week", "2026-10-05", "Paris, France", "待公布", "19:00", "open-no-follow"),
-    miuSchedule("pls-love-promotion-2026-10-14", "《PLS Love รักได้ไหม》宣传活动", "PLS Love Promotion", "2026-10-14", "Thailand", "Maleenont Tower", "", "open-no-follow"),
     miuSchedule("onitsuka-tiger-popup-2026-10-15", "Onitsuka Tiger YELLOW CONCEPT 快闪店开幕", "Onitsuka Tiger YELLOW CONCEPT Pop-up Store Opening", "2026-10-15", "Thailand", "G Floor, Central Embassy", "13:00", "open-no-follow"),
     miuSchedule("fan-scene-tee-yod-2026-10-15", "Fan Scene Tee Yod 活动", "Fan Scene Tee Yod Event", "2026-10-15", "Thailand", "Siam Pavalai, Paragon Cineplex", "17:00", "closed"),
     miuSchedule("keb-dao-caltex-2026-10-19", "KEB DAO by CALTEX 盛大开幕", "KEB DAO by CALTEX Grand Opening", "2026-10-19", "Thailand", "Glass Elevator Plaza, CentralWorld", "18:00", "open-no-follow"),

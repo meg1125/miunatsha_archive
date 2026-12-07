@@ -10,6 +10,12 @@ window.MIU_ARCHIVE_CONTENT.brands.other = {
     "zh": "HandandShoulders",
     "en": "HandandShoulders",
     "coverImage": ""
+  },
+  {
+    "id": "xiaomi",
+    "zh": "Xiaomi",
+    "en": "Xiaomi",
+    "coverImage": "./assets/media/brands/xiaomi/xiaomi-18-pro-series-red-phone-white-halter-mirror-reflection.jpg"
   }
 ],
   materials: [
