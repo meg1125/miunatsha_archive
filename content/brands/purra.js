@@ -221,6 +221,29 @@ window.MIU_ARCHIVE_CONTENT.brands.purra = {
     "linkEn": "Watch the official film on X",
     "src": "",
     "posterMediaKey": "brands/purra/purra-stylish-wellness-video-cover"
+  },
+  {
+    "id": "purra-natural-beauty-2026-12-06",
+    "titleZh": "A Natural Kind of Beauty · 品牌视觉",
+    "titleEn": "A Natural Kind of Beauty · Brand Visual",
+    "date": "2026-12-06",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-finest-within-2026",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 身着浅蓝礼服置身明亮衣帽间，以自然、从容的姿态演绎 PURRA 所表达的内在美。",
+    "summaryEn": "Miu Natsha wears a pale blue gown in a bright dressing-room setting, expressing PURRA's vision of natural, effortless beauty.",
+    "tags": [
+      "PurraMineralWater",
+      "PurraxMiuNatsha",
+      "NaturalBeauty"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dgl1gSlJXJq/",
+    "linkZh": "在 Instagram 查看原帖",
+    "linkEn": "View the original post on Instagram",
+    "mediaKey": "brands/purra/purra-natural-beauty-2026-12-06"
   }
 ]
 };
