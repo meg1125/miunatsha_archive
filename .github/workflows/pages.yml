@@ -46,7 +46,7 @@ jobs:
           path: dist
           name: ${{ env.PAGES_ARTIFACT }}
 
-      # Large artifacts (~800 MB) can take a moment to appear in the artifacts
+      # Pages may need a moment to expose newly uploaded artifact metadata.
       # API. deploy-pages queries that API immediately, so wait until it is
       # visible instead of failing with "No artifacts named ... were found".
       - name: Wait for artifact metadata

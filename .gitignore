@@ -4,4 +4,7 @@
 *.log
 .DS_Store
 .workbuddy/
+/dist/
+/media-src/
+/media-output/
 

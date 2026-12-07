@@ -4,9 +4,11 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "python3 -m http.server 3210 --directory dist",
+    "build": "node scripts/build-site.mjs",
+    "dev": "npm run build && python3 -m http.server 3210 --directory dist",
     "start": "python3 -m http.server 3210 --directory dist",
+    "media:build": "node scripts/build-media.mjs",
     "build:data": "node scripts/build-data.mjs",
-    "check": "node scripts/build-data.mjs --check && find dist/data -name '*.js' -print0 | xargs -0 -n1 node --check && node --check dist/app.js && node scripts/check-home.mjs"
+    "check": "npm run build && node --check dist/app.js && node scripts/check-home.mjs"
   }
 }

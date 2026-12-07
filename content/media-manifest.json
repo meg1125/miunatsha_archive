@@ -1,0 +1,1770 @@
+{
+  "brands/cezanne/cezanne-announcement": {
+    "width": 1184,
+    "height": 1682
+  },
+  "brands/cezanne/cezanne-birthday": {
+    "width": 1600,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-cover": {
+    "width": 960,
+    "height": 1200
+  },
+  "brands/cezanne/cezanne-everyday-horizontal": {
+    "width": 1619,
+    "height": 941
+  },
+  "brands/cezanne/cezanne-free-day": {
+    "width": 1600,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-popup-booth": {
+    "width": 2000,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-popup-portrait": {
+    "width": 2000,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-popup-standees": {
+    "width": 2000,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-popup-wide": {
+    "width": 2000,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-presenter-teaser": {
+    "width": 1600,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-product-teaser": {
+    "width": 1599,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-sweet-day": {
+    "width": 1600,
+    "height": 2000
+  },
+  "brands/cezanne/cezanne-working-day": {
+    "width": 1600,
+    "height": 2000
+  },
+  "brands/purra/purra-bottle-teaser": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/purra/purra-cover": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/purra/purra-finest-collage": {
+    "width": 1639,
+    "height": 2048
+  },
+  "brands/purra/purra-finest-video-cover": {
+    "width": 3024,
+    "height": 1692
+  },
+  "brands/purra/purra-stylish-wellness-video-cover": {
+    "width": 3014,
+    "height": 1672
+  },
+  "brands/purra/purra-tennis-visual": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-cover": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-bomber-croissant-tee": {
+    "width": 3129,
+    "height": 3873
+  },
+  "brands/salisa/salisa-hidden-gems-camel-cropped-trench": {
+    "width": 3135,
+    "height": 3880
+  },
+  "brands/salisa/salisa-hidden-gems-camel-leather-tote": {
+    "width": 3309,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-camel-trench-pink-shirt": {
+    "width": 3309,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-dark-jacket-wide-leg": {
+    "width": 3134,
+    "height": 3879
+  },
+  "brands/salisa/salisa-hidden-gems-denim-jacket-stripe-1": {
+    "width": 3309,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-denim-jacket-stripe-2": {
+    "width": 3309,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-backless-dress": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-denim-collar": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-jacket-zip": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-knit-logo-1": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-knit-logo-2": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-lace-cuff": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-pink-tote": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-shirt-cuff": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-detail-tweed-cuff": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-launch-collage": {
+    "width": 3274,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-launch-croissant-tee": {
+    "width": 3277,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-launch-portrait": {
+    "width": 3274,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look1-brown-jacket": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look1-diptych": {
+    "width": 1080,
+    "height": 1349
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look1-door-frame": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look1-doorway": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look1-wide-leg": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look2-pink-sweatshirt-close": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look2-pink-sweatshirt-full": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look2-pink-sweatshirt-side": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look2-pointelle-tank": {
+    "width": 1364,
+    "height": 1706
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look2-tank-lamp": {
+    "width": 1364,
+    "height": 1706
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-1": {
+    "width": 2025,
+    "height": 1349
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-2": {
+    "width": 2047,
+    "height": 1365
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-3": {
+    "width": 2047,
+    "height": 1365
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-4": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-5": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look3-pink-shirt-coat-6": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look4-beige-jacket-1": {
+    "width": 2047,
+    "height": 1365
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look4-beige-jacket-2": {
+    "width": 2047,
+    "height": 1365
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look4-beige-jacket-3": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-1": {
+    "width": 1550,
+    "height": 1938
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-10": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-2": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-3": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-4": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-5": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-6": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-7": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-8": {
+    "width": 2047,
+    "height": 1365
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look5-jumpsuit-9": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-1": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-2": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-3": {
+    "width": 2047,
+    "height": 1365
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-4": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-5": {
+    "width": 2047,
+    "height": 1365
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-6": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-7": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-8": {
+    "width": 1638,
+    "height": 2048
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-look6-tank-latte-9": {
+    "width": 2047,
+    "height": 1365
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-maxi-dress-back": {
+    "width": 1398,
+    "height": 1748
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-maxi-dress-front": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-maxi-dress-side": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-maxi-dress-standing": {
+    "width": 1638,
+    "height": 2047
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-shirt-coat-dart": {
+    "width": 2100,
+    "height": 2625
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-shirt-coat-herringbone-1": {
+    "width": 3277,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-shirt-coat-herringbone-2": {
+    "width": 3277,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-shirt-coat-herringbone-3": {
+    "width": 3277,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-shirt-coat-oversized": {
+    "width": 3277,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-teaser-details-1": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-teaser-details-2": {
+    "width": 1080,
+    "height": 1350
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-teaser-shirt": {
+    "width": 1350,
+    "height": 1688
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-teaser-storefront-1": {
+    "width": 1080,
+    "height": 720
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-teaser-storefront-2": {
+    "width": 1080,
+    "height": 720
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-teaser-trench-back": {
+    "width": 1350,
+    "height": 1688
+  },
+  "brands/salisa/salisa-hidden-gems-fw26-teaser-trench-front": {
+    "width": 1350,
+    "height": 1688
+  },
+  "brands/salisa/salisa-hidden-gems-knit-drape-back-1": {
+    "width": 3277,
+    "height": 4096
+  },
+  "brands/salisa/salisa-hidden-gems-knit-drape-back-2": {
+    "width": 3129,
+    "height": 3911
+  },
+  "brands/salisa/salisa-hidden-gems-video-cover": {
+    "width": 1819,
+    "height": 1268
+  },
+  "brands/salisa/salisa-hidden-gems-video-our-hidden-gem-cover": {
+    "width": 1822,
+    "height": 1162
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-red-phone-white-halter-mirror-reflection": {
+    "width": 900,
+    "height": 1200
+  },
+  "events/2026-07-09_bobbobrown/2026-07-09_bobbobrown": {
+    "width": 2731,
+    "height": 4096
+  },
+  "events/2026-07-15_littlemiracle/2026-07-15_littlemiracle": {
+    "width": 732,
+    "height": 1024
+  },
+  "events/2026-07-18_AuraBangkokClinic/09jannn-white-strapless-dress-hand-near-ear-side-glance": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-07-18_AuraBangkokClinic/09jannn-white-strapless-dress-peeking-behind-blue-panel-laughing": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-07-18_AuraBangkokClinic/09jannn-white-strapless-dress-seated-hands-clasped-looking-up-smile": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-07-18_AuraBangkokClinic/09jannn-white-strapless-dress-seated-side-profile-looking-down-smile": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-07-18_AuraBangkokClinic/09jannn-white-strapless-dress-standing-front-gentle-smile": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-07-18_AuraBangkokClinic/2026-07-18_AuraBangkokClinic": {
+    "width": 2731,
+    "height": 4096
+  },
+  "events/2026-07-18_AuraBangkokClinic/nikkojump-white-strapless-dress-front-closeup-gentle-smile": {
+    "width": 1746,
+    "height": 2619
+  },
+  "events/2026-07-18_AuraBangkokClinic/nikkojump-white-strapless-dress-head-tilt-closeup-bright-smile": {
+    "width": 1831,
+    "height": 2747
+  },
+  "events/2026-07-18_AuraBangkokClinic/nikkojump-white-strapless-dress-pouting-holding-brown-duck-plush": {
+    "width": 2108,
+    "height": 3162
+  },
+  "events/2026-07-18_AuraBangkokClinic/nikkojump-white-strapless-dress-seated-laughing-holding-duck-plush": {
+    "width": 2410,
+    "height": 3615
+  },
+  "events/2026-07-18_AuraBangkokClinic/nikkojump-white-strapless-dress-side-glance-pouting-holding-duck-plush": {
+    "width": 1739,
+    "height": 2609
+  },
+  "events/2026-08-01_girlscup/09jannn-pink-number-7-jersey-lying-on-court-head-in-hand-bamboo-chair-pink-balloons": {
+    "width": 2048,
+    "height": 1365
+  },
+  "events/2026-08-01_girlscup/09jannn-pink-striped-jersey-knotted-top-looking-back-over-shoulder": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-08-01_girlscup/09jannn-pink-striped-jersey-standing-hand-on-hip-side-glance-black-and-white": {
+    "width": 1364,
+    "height": 2049
+  },
+  "events/2026-08-01_girlscup/1125percent-pink-striped-jersey-standing-side-glance-holding-jacket-pink-heart-hair-clip": {
+    "width": 1999,
+    "height": 2999
+  },
+  "events/2026-08-01_girlscup/1125percent-pink-striped-jersey-unfolding-jacket-lowered-gaze": {
+    "width": 1999,
+    "height": 2999
+  },
+  "events/2026-08-01_girlscup/2026-08-01_girlscup": {
+    "width": 1365,
+    "height": 1819
+  },
+  "events/2026-08-01_girlscup/eastern0122-pink-striped-jersey-lying-on-court-head-in-hand-pink-balloons": {
+    "width": 3820,
+    "height": 2865
+  },
+  "events/2026-08-01_girlscup/eastern0122-pink-striped-jersey-seated-bamboo-chair-facing-camera-soft-smile": {
+    "width": 2544,
+    "height": 3392
+  },
+  "events/2026-08-01_girlscup/eastern0122-pink-striped-jersey-seated-bamboo-chair-looking-aside-open-smile": {
+    "width": 2261,
+    "height": 3392
+  },
+  "events/2026-08-01_girlscup/eastern0122-pink-striped-jersey-seated-white-chair-sticking-tongue-out-pink-balloons": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-01_girlscup/gaschill-pink-striped-jersey-both-hands-raised-waving-behind-pink-pig-inflatable": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-01_girlscup/gaschill-pink-striped-jersey-riding-pink-pig-inflatable-blue-pants": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-01_girlscup/gaschill-pink-striped-jersey-seated-bamboo-chair-facing-camera-neutral-expression": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-01_girlscup/gaschill-pink-striped-jersey-seated-bamboo-chair-laughing-head-tilt-pink-balloons": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-01_girlscup/gaschill-pink-striped-jersey-seated-front-facing-inflatable-toys-foreground": {
+    "width": 2137,
+    "height": 3206
+  },
+  "events/2026-08-01_girlscup/gaschill-pink-striped-jersey-seated-striped-deck-chair-smiling-hands-on-knees": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-07_vaseline/2026-08-07_vaseline": {
+    "width": 1366,
+    "height": 2048
+  },
+  "events/2026-08-07_vaseline/eastern0122-white-strapless-gown-both-hands-holding-vaseline-mic-front-facing": {
+    "width": 2567,
+    "height": 4096
+  },
+  "events/2026-08-07_vaseline/eastern0122-white-strapless-gown-holding-vaseline-mic-hand-to-cheek-lowered-gaze": {
+    "width": 2469,
+    "height": 4098
+  },
+  "events/2026-08-07_vaseline/eastern0122-white-strapless-gown-holding-vaseline-mic-product-backdrop": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-07_vaseline/eastern0122-white-strapless-gown-looking-back-over-shoulder-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-07_vaseline/lenamiu-ch3-white-strapless-gown-black-and-white-front-raising-hand": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-07_vaseline/lenamiu-ch3-white-strapless-gown-black-and-white-side-glance-windblown-skirt": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-07_vaseline/saowhyy-white-strapless-gown-both-hands-holding-vaseline-mic-laughing": {
+    "width": 2732,
+    "height": 4098
+  },
+  "events/2026-08-07_vaseline/saowhyy-white-strapless-gown-front-closeup-vaseline-mic": {
+    "width": 2733,
+    "height": 4094
+  },
+  "events/2026-08-07_vaseline/saowhyy-white-strapless-gown-kiss-face-vaseline-mic": {
+    "width": 2733,
+    "height": 4094
+  },
+  "events/2026-08-07_vaseline/saowhyy-white-strapless-gown-side-glance-holding-vaseline-mic": {
+    "width": 2732,
+    "height": 4098
+  },
+  "events/2026-08-08_weibogala/2026-08-08_weibogala": {
+    "width": 3073,
+    "height": 4096
+  },
+  "events/2026-08-08_weibogala/gaschill-black-strapless-white-bow-dress-front-smile-stage-medium-shot": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-08_weibogala/gaschill-black-strapless-white-bow-dress-full-length-stage-two-actors-behind": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-08_weibogala/gaschill-black-strapless-white-bow-dress-signing-wall-back-view": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-08_weibogala/gaschill-black-strapless-white-bow-dress-soft-smile-side-glance": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-08_weibogala/lenamiu-ch3-black-strapless-bow-gown-black-and-white-arms-spread-looking-down": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-08_weibogala/lenamiu-ch3-black-strapless-bow-gown-black-and-white-facing-camera-soft-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-08_weibogala/lenamiu-ch3-black-strapless-white-bow-dress-seated-white-sofa-front-smile": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-08_weibogala/september2xxx-black-strapless-white-bow-dress-side-profile-close-up-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-13_legacyfasion/09jannn-coral-pink-floral-embroidered-top-side-profile-pearl-earring-black-and-white": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-08-13_legacyfasion/09jannn-coral-pink-floral-embroidered-top-side-profile-pearl-earring": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-08-13_legacyfasion/2026-08-13_legacyfasion": {
+    "width": 1464,
+    "height": 2048
+  },
+  "events/2026-08-13_legacyfasion/gaschill-coral-pink-floral-embroidered-jacket-peace-sign-laughing": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-13_legacyfasion/gaschill-coral-pink-floral-embroidered-jacket-raised-hand-laughing": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-13_legacyfasion/maltmacchiato-coral-pink-floral-embroidered-jacket-arms-crossed-pouting": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-08-13_legacyfasion/maltmacchiato-coral-pink-floral-embroidered-jacket-hand-over-mouth-laughing": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-08-13_legacyfasion/maltmacchiato-coral-pink-floral-embroidered-jacket-looking-down-smile": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-08-13_legacyfasion/maltmacchiato-coral-pink-floral-embroidered-jacket-side-glance-pouting-smile": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-08-13_legacyfasion/september2xxx-coral-pink-floral-embroidered-jacket-updo-side-profile": {
+    "width": 2592,
+    "height": 3888
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/2026-08-22_LenaMiu1stFMinSingapore": {
+    "width": 2730,
+    "height": 4096
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/miunatshafans-gold-sequin-strapless-dress-holding-mic-looking-aside": {
+    "width": 1638,
+    "height": 2047
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/miunatshafans-white-blouse-holding-mic-bright-smile": {
+    "width": 1462,
+    "height": 2047
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/miunatshafans-white-blouse-mic-to-lips-soft-smile": {
+    "width": 1464,
+    "height": 2048
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/rgntj-dark-green-blazer-bright-smile-close": {
+    "width": 1538,
+    "height": 2048
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/rgntj-dark-green-blazer-pleated-skirt-seated-hands-on-lap": {
+    "width": 1538,
+    "height": 2048
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/rgntj-dark-green-blazer-side-gaze-close": {
+    "width": 1538,
+    "height": 2048
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/vivivivianx-gold-sequin-strapless-dress-both-hands-up-bright-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/vivivivianx-gold-sequin-strapless-dress-laughing-mic-raised": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/vivivivianx-gold-sequin-strapless-dress-mic-hand-on-chest-looking-up": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/vivivivianx-gold-sequin-strapless-dress-pouting-mic": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-22_LenaMiu1stFMinSingapore/zitmumu-gold-sequin-strapless-dress-looking-back-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-08-27_centralbeauty/2026-08-27_centralbeauty": {
+    "width": 1244,
+    "height": 1659
+  },
+  "events/2026-08-27_centralbeauty/gaschill-peach-strapless-gown-pink-backdrop-head-tilt-smile": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-08-27_centralbeauty/lenamiu-ch3-peach-pleated-gown-front-closeup-soft-smile": {
+    "width": 1263,
+    "height": 2048
+  },
+  "events/2026-08-27_centralbeauty/lenamiu-ch3-peach-pleated-gown-hand-on-window-blind": {
+    "width": 1536,
+    "height": 2048
+  },
+  "events/2026-08-27_centralbeauty/lenamiu-ch3-peach-strapless-gown-holding-central-sign-red-backdrop": {
+    "width": 1536,
+    "height": 2048
+  },
+  "events/2026-08-27_centralbeauty/lenamiu-ch3-peach-strapless-pleated-gown-studio-portrait": {
+    "width": 1536,
+    "height": 2048
+  },
+  "events/2026-08-28_aurano10/2026-08-28_aurano10": {
+    "width": 960,
+    "height": 1440
+  },
+  "events/2026-08-28_aurano10/gaschill-white-backless-top-gold-body-chain-side-glance-close": {
+    "width": 1279,
+    "height": 1921
+  },
+  "events/2026-08-28_aurano10/gaschill-white-backless-top-gold-body-chain-side-profile": {
+    "width": 1467,
+    "height": 2200
+  },
+  "events/2026-08-28_aurano10/gaschill-white-top-gold-body-chain-lying-upward-gaze": {
+    "width": 1077,
+    "height": 1915
+  },
+  "events/2026-08-28_aurano10/pless9988-light-blue-backless-dress-gold-body-chain-looking-back-smile": {
+    "width": 1903,
+    "height": 2855
+  },
+  "events/2026-08-28_aurano10/pless9988-light-blue-backless-dress-gold-body-chain-looking-back": {
+    "width": 1869,
+    "height": 2804
+  },
+  "events/2026-09-03_YEntertainAwards/09jannn-bw-navy-square-neck-bow-dress-side-smile": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-03_YEntertainAwards/09jannn-navy-square-neck-bow-dress-waving-smile": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-03_YEntertainAwards/2026-09-03_YEntertainAwards": {
+    "width": 599,
+    "height": 900
+  },
+  "events/2026-09-03_YEntertainAwards/gaschill-bw-navy-square-neck-bow-dress-front-gaze-close": {
+    "width": 1543,
+    "height": 2315
+  },
+  "events/2026-09-03_YEntertainAwards/gaschill-bw-navy-square-neck-bow-dress-side-glance-close": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-09-03_YEntertainAwards/gaschill-navy-square-neck-bow-dress-butterfly-hair-front-smile": {
+    "width": 1517,
+    "height": 2276
+  },
+  "events/2026-09-03_YEntertainAwards/gaschill-navy-square-neck-bow-dress-butterfly-hair-side-glance": {
+    "width": 1209,
+    "height": 1814
+  },
+  "events/2026-09-04_salisa/2026-09-04_salisa": {
+    "width": 544,
+    "height": 680
+  },
+  "events/2026-09-09_plsloveqifu/09jannn-bw-white-tee-sunglasses-holding-garland-pray": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-09_plsloveqifu/09jannn-bw-white-tee-sunglasses-looking-down": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-09_plsloveqifu/2026-09-09_plsloveqifu": {
+    "width": 2730,
+    "height": 4096
+  },
+  "events/2026-09-09_plsloveqifu/gaschill-white-tee-sunglasses-garland-incense-pray-close": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-09-09_plsloveqifu/gaschill-white-tee-sunglasses-marigold-garland-incense-pray": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-09-09_plsloveqifu/miunatshafans-white-pls-love-tee-sunglasses-holding-banknote-roll": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-09_plsloveqifu/weedent-white-tee-marigold-garland-incense-prayer-front-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-09-09_plsloveqifu/weedent-white-tee-marigold-garland-incense-prayer-side-gaze": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-09-11_ep1/09jannn-red-deep-v-gown-pouting-peace-sign": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-11_ep1/09jannn-red-deep-v-gown-pouting-seated": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-11_ep1/2026-09-11_ep1": {
+    "width": 1365,
+    "height": 2048
+  },
+  "events/2026-09-11_ep1/theinsideent-red-deep-v-gown-side-gaze": {
+    "width": 2520,
+    "height": 4098
+  },
+  "events/2026-09-14_headandshoulders/09jannn-bw-teal-cami-top-holding-bottle-mic-smiling": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-14_headandshoulders/09jannn-teal-cami-top-mic-front-gaze": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-14_headandshoulders/09jannn-teal-cami-top-mic-speaking-hand-on-head": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-14_headandshoulders/1125percent-blue-dress-holding-bottle-mic-front-smile": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-09-14_headandshoulders/1125percent-blue-dress-holding-bottle-mic-side-smile": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-09-14_headandshoulders/1125percent-teal-ruched-cami-holding-shampoo-bottle-and-mic": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-09-14_headandshoulders/1125percent-teal-ruched-cami-smiling-holding-mic-and-card": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-09-14_headandshoulders/2026-09-14_headandshoulders": {
+    "width": 506,
+    "height": 900
+  },
+  "events/2026-09-14_headandshoulders/maltmacchiato-teal-cami-top-long-hair-front-gaze": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-24_snatch/09jannn-black-deep-v-dress-bw-side-profile-chin-rest": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-24_snatch/09jannn-black-deep-v-dress-smiling-side-glance": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-09-24_snatch/2026-09-24_snatch": {
+    "width": 537,
+    "height": 900
+  },
+  "events/2026-09-24_snatch/miunatshafans-black-deep-v-dress-rose-gold-watch-hand-in-hair-soft-smile": {
+    "width": 576,
+    "height": 1024
+  },
+  "events/2026-09-24_snatch/webmixmaya-black-ruched-dress-pink-backdrop-smiling-tilt": {
+    "width": 2048,
+    "height": 3072
+  },
+  "events/2026-09-24_snatch/webmixmaya-black-ruched-dress-red-backdrop-front-gaze": {
+    "width": 2436,
+    "height": 3654
+  },
+  "events/2026-09-24_snatch/webmixmaya-black-ruched-dress-red-backdrop-hair-over-shoulder": {
+    "width": 2170,
+    "height": 3255
+  },
+  "events/2026-09-24_snatch/webmixmaya-black-ruched-dress-red-backdrop-soft-smile": {
+    "width": 2677,
+    "height": 4016
+  },
+  "events/2026-09-24_snatch/weedent-five-person-group-miu-center-pink-backdrop": {
+    "width": 4096,
+    "height": 2731
+  },
+  "events/2026-09-24_snatch/weedent-three-person-group-closeup-miu-center-pink-backdrop": {
+    "width": 4096,
+    "height": 2731
+  },
+  "events/2026-09-29_AMR/2026-09-29_AMR": {
+    "width": 1638,
+    "height": 2047
+  },
+  "events/2026-09-29_AMR/goldenhour-denim-shirt-back-view-open-palms": {
+    "width": 2048,
+    "height": 1365
+  },
+  "events/2026-09-29_AMR/goldenhour-denim-shirt-front-smile-open-palms": {
+    "width": 2048,
+    "height": 1365
+  },
+  "events/2026-09-29_AMR/goldenhour-denim-shirt-lowered-gaze-smile-closeup": {
+    "width": 2048,
+    "height": 1365
+  },
+  "events/2026-09-29_AMR/goldenhour-denim-shirt-overhead-heart-smile": {
+    "width": 2048,
+    "height": 1365
+  },
+  "events/2026-09-29_AMR/vivivivian-denim-set-arms-crossed-soft-smile": {
+    "width": 2160,
+    "height": 3240
+  },
+  "events/2026-09-29_AMR/vivivivian-denim-set-arms-crossed-toothy-smile": {
+    "width": 2160,
+    "height": 3240
+  },
+  "events/2026-09-29_AMR/vivivivian-denim-set-hands-together-lowered-gaze": {
+    "width": 2160,
+    "height": 3240
+  },
+  "events/2026-09-29_AMR/vivivivian-denim-set-head-tilt-laugh-hands-behind": {
+    "width": 2160,
+    "height": 3240
+  },
+  "events/2026-10-02_flex/09jannn-bw-khaki-shirt-belt-both-hands-raised-smiling": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-02_flex/09jannn-bw-khaki-shirt-belt-looking-back-hand-behind-head": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-02_flex/2026-10-02_flex": {
+    "width": 857,
+    "height": 1199
+  },
+  "events/2026-10-02_flex/gummibrowni-khaki-blouse-chin-rest-blowing-kiss": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-02_flex/gummibrowni-khaki-blouse-chin-rest-pouting": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-05_chanel/2026-10-05_chanel": {
+    "width": 600,
+    "height": 900
+  },
+  "events/2026-10-05_chanel/chanel-beige-turtleneck-blowing-kiss": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-10-05_chanel/chanel-beige-turtleneck-lowered-gaze-closeup": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-10-05_chanel/chanel-beige-turtleneck-over-shoulder-smile": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-10-05_chanel/chanel-black-gown-white-sash-full-length": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-05_chanel/chanel-black-v-neck-gown-closeup-front": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-05_chanel/chanel-black-v-neck-gown-closeup-head-tilt": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_fanscene/09jannn-bw-striped-shirt-tie-front-gaze": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_fanscene/09jannn-bw-striped-shirt-tie-mic-holding-card-side": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_fanscene/09jannn-bw-striped-shirt-tie-side-profile-mic": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_fanscene/2026-10-15_fanscene": {
+    "width": 454,
+    "height": 680
+  },
+  "events/2026-10-15_fanscene/jk03ln-navy-pinstripe-shirt-side-profile-lowered-gaze-fist-near-chin": {
+    "width": 947,
+    "height": 1661
+  },
+  "events/2026-10-15_fanscene/kauwbrotchen-striped-shirt-tie-looking-down-hands-holding-item": {
+    "width": 2597,
+    "height": 3896
+  },
+  "events/2026-10-15_fanscene/lamoon-dark-pinstripe-shirt-red-skirt-arms-crossed-side-gaze": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-10-15_fanscene/lamoon-dark-pinstripe-shirt-red-skirt-lowered-gaze-hand-raised": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-black-and-white-side-profile": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-front-toothy-smile": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-kiss-face-yellow-wall": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-tilted-pout-yellow-wall": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_onitsukatiger/09jannn-gray-knit-jacket-tilted-smile-yellow-wall": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-15_onitsukatiger/2026-10-15_onitsukatiger": {
+    "width": 898,
+    "height": 1596
+  },
+  "events/2026-10-15_onitsukatiger/gaschill-gray-knit-jacket-side-profile-looking-ahead-yellow-wall": {
+    "width": 1715,
+    "height": 2573
+  },
+  "events/2026-10-15_onitsukatiger/gaschill-gray-knit-jacket-side-profile-lowered-eyes-yellow-wall": {
+    "width": 1598,
+    "height": 2397
+  },
+  "events/2026-10-15_onitsukatiger/goldenhour-gray-knit-jacket-drinking-water-side-profile": {
+    "width": 4096,
+    "height": 2731
+  },
+  "events/2026-10-15_onitsukatiger/goldenhour-gray-knit-jacket-holding-water-bottle-front": {
+    "width": 2732,
+    "height": 4098
+  },
+  "events/2026-10-19_CALTEXKEBDAO/2026-10-19_CALTEXKEBDAO": {
+    "width": 1638,
+    "height": 2048
+  },
+  "events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-clasped-hands-front": {
+    "width": 2672,
+    "height": 4095
+  },
+  "events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-front-standing-smile": {
+    "width": 2518,
+    "height": 4094
+  },
+  "events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-front-with-microphone": {
+    "width": 2809,
+    "height": 4096
+  },
+  "events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-lowered-gaze-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-walking-back-glance-mascot": {
+    "width": 2507,
+    "height": 4095
+  },
+  "events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-walking-side-smile": {
+    "width": 2523,
+    "height": 4097
+  },
+  "events/2026-10-19_CALTEXKEBDAO/eastern0122-red-halter-gown-waving-smile": {
+    "width": 2726,
+    "height": 4094
+  },
+  "events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-backless-over-shoulder": {
+    "width": 1638,
+    "height": 2047
+  },
+  "events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-front-portrait-official-watermark": {
+    "width": 1080,
+    "height": 1616
+  },
+  "events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-front-portrait": {
+    "width": 1638,
+    "height": 2047
+  },
+  "events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-portrait-diptych": {
+    "width": 1638,
+    "height": 2047
+  },
+  "events/2026-10-19_CALTEXKEBDAO/lenamiu-ch3-red-halter-gown-side-glance": {
+    "width": 1638,
+    "height": 2047
+  },
+  "events/2026-10-23_taipei2ndfm/2026-10-23_taipei2ndfm": {
+    "width": 922,
+    "height": 2048
+  },
+  "events/2026-10-23_taipei2ndfm/beefclenamiu-black-print-top-holding-mic-lowered-gaze": {
+    "width": 922,
+    "height": 2047
+  },
+  "events/2026-10-23_taipei2ndfm/beefclenamiu-black-print-top-shy-smile": {
+    "width": 922,
+    "height": 2049
+  },
+  "events/2026-10-23_taipei2ndfm/beefclenamiu-black-print-top-side-glance-stage": {
+    "width": 922,
+    "height": 2049
+  },
+  "events/2026-10-23_taipei2ndfm/beefclenamiu-black-print-top-smiling-with-mic": {
+    "width": 922,
+    "height": 2049
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-fingertips-at-ear-looking-up": {
+    "width": 1491,
+    "height": 2236
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-holding-blue-mic-both-hands-watch": {
+    "width": 2212,
+    "height": 3318
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-holding-blue-mic-smile": {
+    "width": 1983,
+    "height": 2974
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-palm-to-head-lowered-gaze": {
+    "width": 1927,
+    "height": 2891
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-reaching-hand-to-camera-smile": {
+    "width": 2003,
+    "height": 3005
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-side-gaze-blue-light": {
+    "width": 2069,
+    "height": 3104
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-side-gaze-pink-light-smile": {
+    "width": 1840,
+    "height": 2760
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-side-gaze-soft-smile": {
+    "width": 2049,
+    "height": 3073
+  },
+  "events/2026-10-23_taipei2ndfm/renaissancef-beige-draped-dress-waving-open-hand-smile": {
+    "width": 2069,
+    "height": 3104
+  },
+  "events/2026-10-23_taipei2ndfm/vivivivianx-white-one-shoulder-dress-mic-hand-on-chest": {
+    "width": 2160,
+    "height": 3240
+  },
+  "events/2026-10-23_taipei2ndfm/vivivivianx-white-one-shoulder-dress-mic-open-hand": {
+    "width": 2160,
+    "height": 3240
+  },
+  "events/2026-10-23_taipei2ndfm/vivivivianx-white-one-shoulder-dress-mic-rock-sign": {
+    "width": 2160,
+    "height": 3240
+  },
+  "events/2026-10-23_taipei2ndfm/vivivivianx-white-one-shoulder-dress-mic-side-smile": {
+    "width": 2160,
+    "height": 3240
+  },
+  "events/2026-10-26_eveandboy/09jannn-monochrome-white-suit-holding-eveandboy-mic": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-26_eveandboy/09jannn-monochrome-white-suit-laughing-holding-eveandboy-mic": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-26_eveandboy/09jannn-pink-blazer-front-soft-smile-closeup": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-26_eveandboy/09jannn-pink-blazer-holding-eveandboy-mic-side-gaze": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-26_eveandboy/09jannn-pink-blazer-speaking-index-finger-gesture-eveandboy-mic": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-26_eveandboy/2026-10-26_eveandboy": {
+    "width": 1366,
+    "height": 2048
+  },
+  "events/2026-10-26_eveandboy/gaschill-bw-white-blazer-looking-at-camera-hand-in-pocket": {
+    "width": 2006,
+    "height": 3009
+  },
+  "events/2026-10-26_eveandboy/gaschill-bw-white-blazer-looking-down-hand-in-pocket": {
+    "width": 1923,
+    "height": 2885
+  },
+  "events/2026-10-26_eveandboy/superscene-light-pink-blazer-closed-lips-side-gaze": {
+    "width": 1355,
+    "height": 2033
+  },
+  "events/2026-10-26_eveandboy/superscene-light-pink-blazer-parted-lips-side-gaze": {
+    "width": 1298,
+    "height": 1947
+  },
+  "events/2026-10-30_plslovefinalEP/09jannn-black-halter-lace-top-soft-smile-side-gaze-balloon": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-30_plslovefinalEP/09jannn-bw-black-halter-lace-top-holding-mic-full-body": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-30_plslovefinalEP/09jannn-bw-black-halter-lace-top-smiling-looking-down": {
+    "width": 1366,
+    "height": 2049
+  },
+  "events/2026-10-30_plslovefinalEP/1125percent-black-halter-lace-top-holding-pink-mic-soft-smile": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-10-30_plslovefinalEP/1125percent-black-halter-lace-top-pink-mic-speaking": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-10-30_plslovefinalEP/1125percent-black-halter-lace-top-side-gaze-hands-clasped": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-10-30_plslovefinalEP/1125percent-black-red-ribbon-top-drinking-water-bottle": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-10-30_plslovefinalEP/2026-10-30_plslovefinalEP": {
+    "width": 2731,
+    "height": 4096
+  },
+  "events/2026-10-30_plslovefinalEP/lamoon-black-red-cape-side-profile-looking-down": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-10-30_plslovefinalEP/lamoon-black-red-cape-toothy-smile-holding-ribbon": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-10-30_plslovefinalEP/renaissancef-black-cape-red-bow-bucket-behind-shoulder-looking-down": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-10-30_plslovefinalEP/renaissancef-black-cape-red-bow-bucket-falling-off-left-looking-down": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-10-30_plslovefinalEP/renaissancef-black-cape-red-bow-bucket-on-head-hands-clasped": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-10-30_plslovefinalEP/renaissancef-black-cape-red-bow-tilted-bucket-side-glance": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-11-14_wuhan-fansign/2026-11-14_wuhan-fansign": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-11-14_wuhan-fansign/bears1ans-black-blazer-lace-top-holding-mic-speaking-bw": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-11-14_wuhan-fansign/bears1ans-black-shirt-black-white-chin-rest-holding-pen": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-11-14_wuhan-fansign/bears1ans-black-shirt-black-white-side-profile-hands-on-white-plush": {
+    "width": 1152,
+    "height": 2048
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-both-hands-gesturing-smile": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-clapping-laughing-pen": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-close-smile-thumbs-up-gold-pen": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-double-v-under-chin-soft-smile": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-eyes-closed-laughing-pen-raised": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-head-tilt-soft-smile": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-head-tilt-toothy-smile-gold-pen": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-holding-gold-pen-chest-smile": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-holding-up-signed-photo-smile": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-leaning-cheek-pose-smile": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-looking-down-pink-gift-box": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-open-laugh-hand-on-cheek": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-peace-sign-eye-toothy-smile": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-pink-lace-crown-gentle-smile": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-side-profile-looking-down-water-bottle": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-14_wuhan-fansign/bouchidoushabao-black-shirt-smiling-pen-at-chin-finger-gesture": {
+    "width": 1320,
+    "height": 2338
+  },
+  "events/2026-11-17_calendar/2026-11-17_calendar": {
+    "width": 2732,
+    "height": 4096
+  },
+  "events/2026-11-17_calendar/saowhyy-white-top-front-smile-holding-pen": {
+    "width": 2732,
+    "height": 4095
+  },
+  "events/2026-11-17_calendar/saowhyy-white-top-hand-on-forehead": {
+    "width": 2733,
+    "height": 4094
+  },
+  "events/2026-11-17_calendar/saowhyy-white-top-holding-pen-touching-hair": {
+    "width": 2659,
+    "height": 3984
+  },
+  "events/2026-11-17_calendar/saowhyy-white-top-looking-away-holding-pen": {
+    "width": 2732,
+    "height": 4095
+  },
+  "events/2026-11-17_calendar/saowhyy-white-top-raised-hand-smile": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-11-17_calendar/saowhyy-white-top-side-profile-clasped-hands": {
+    "width": 2732,
+    "height": 4095
+  },
+  "events/2026-11-17_calendar/saowhyy-white-top-smile-touching-hair": {
+    "width": 2732,
+    "height": 4095
+  },
+  "events/2026-11-17_calendar/xiaobu-gray-blazer-hand-on-ear-looking-up": {
+    "width": 1702,
+    "height": 2553
+  },
+  "events/2026-11-17_calendar/xiaobu-gray-blazer-hands-at-temples": {
+    "width": 1733,
+    "height": 2600
+  },
+  "events/2026-11-17_calendar/xiaobu-gray-blazer-jeans-holding-microphone": {
+    "width": 2039,
+    "height": 3059
+  },
+  "events/2026-11-17_calendar/xiaobu-gray-blazer-signing-looking-down": {
+    "width": 1747,
+    "height": 2621
+  },
+  "events/2026-11-17_calendar/xiaobu-white-top-fluffing-hair-side-glance": {
+    "width": 1508,
+    "height": 2260
+  },
+  "events/2026-11-17_calendar/xiaobu-white-top-holding-pen-speaking": {
+    "width": 1589,
+    "height": 2384
+  },
+  "events/2026-11-17_calendar/xiaobu-white-top-leaning-on-table-head-tilt": {
+    "width": 2261,
+    "height": 3392
+  },
+  "events/2026-11-17_calendar/xiaobu-white-top-looking-down-holding-pen": {
+    "width": 1493,
+    "height": 2239
+  },
+  "events/2026-11-17_calendar/xiaobu-white-top-signing-lowered-gaze": {
+    "width": 1571,
+    "height": 2357
+  },
+  "events/2026-11-18_longchamp-02/2026-11-18_longchamp-02": {
+    "width": 690,
+    "height": 1035
+  },
+  "events/2026-11-18_longchamp-02/2026-11-18_longchamp": {
+    "width": 1536,
+    "height": 1919
+  },
+  "events/2026-11-18_longchamp-02/goldenhour-dark-backless-top-closeup": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-18_longchamp-02/goldenhour-dark-backless-top-side-glance": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-18_longchamp-02/goldenhour-green-wall-front-portrait": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-18_longchamp-02/goldenhour-green-wall-white-glove-wave": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-18_longchamp-02/lenamiu-ch3-black-sleeveless-side-look": {
+    "width": 1638,
+    "height": 2048
+  },
+  "events/2026-11-18_longchamp-02/nobounds-black-sleeveless-purple-gloves-front": {
+    "width": 3412,
+    "height": 5120
+  },
+  "events/2026-11-18_longchamp-02/nobounds-black-sleeveless-purple-gloves-seated": {
+    "width": 3416,
+    "height": 5120
+  },
+  "events/2026-11-18_longchamp-02/nobounds-brown-chair-front-smile": {
+    "width": 2048,
+    "height": 3072
+  },
+  "events/2026-11-18_longchamp-02/nobounds-brown-chair-looking-back-smile": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-18_longchamp-02/nobounds-green-backdrop-purple-gloves-side-glance": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-18_longchamp-02/nobounds-green-shelf-front-smile": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-18_longchamp-02/nobounds-green-shelf-holding-bag-over-face": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-18_longchamp-02/nobounds-green-shelf-looking-at-polka-dot-bag": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-18_longchamp-02/nobounds-green-shelf-smiling-among-bags": {
+    "width": 3762,
+    "height": 2508
+  },
+  "events/2026-11-18_longchamp-02/nobounds-green-shelf-standing-side-glance": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-18_longchamp-02/nobounds-green-sofa-seated-purple-gloves": {
+    "width": 2048,
+    "height": 3072
+  },
+  "events/2026-11-18_xiaomi/1125percent-white-halter-dress-red-phone-front-glance-left": {
+    "width": 1999,
+    "height": 2999
+  },
+  "events/2026-11-18_xiaomi/1125percent-white-halter-dress-red-phone-side-glance-right": {
+    "width": 1999,
+    "height": 2999
+  },
+  "events/2026-11-18_xiaomi/2026-11-18_xiaomi": {
+    "width": 690,
+    "height": 1035
+  },
+  "events/2026-11-18_xiaomi/gaschill-black-white-side-profile-closed-lip-smile": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-11-18_xiaomi/gaschill-black-white-side-profile-slight-open-smile": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-front-smile": {
+    "width": 2048,
+    "height": 3072
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-looking-down-at-phones": {
+    "width": 1486,
+    "height": 2226
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-mic-close-smile": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-mic-red-phone-side-smile": {
+    "width": 2048,
+    "height": 3072
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-mic-side-gaze": {
+    "width": 2048,
+    "height": 3072
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-mic-side-profile": {
+    "width": 2048,
+    "height": 3072
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-pouting-over-shoulder": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-side-gaze-phones": {
+    "width": 1673,
+    "height": 2507
+  },
+  "events/2026-11-18_xiaomi/nobounds-white-halter-dress-side-glance-back": {
+    "width": 2508,
+    "height": 3762
+  },
+  "events/2026-11-22_birthday-party-02/2026-11-22_birthday-party-02": {
+    "width": 2731,
+    "height": 4096
+  },
+  "events/2026-11-22_birthday-party-02/ganylee-black-leather-suit-sunglasses-tongue-out-motorcycle": {
+    "width": 1365,
+    "height": 2047
+  },
+  "events/2026-11-22_birthday-party-02/ganylee-black-leather-suit-white-collar-sunglasses-pink-mic-red-stage": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-22_birthday-party-02/ganylee-navy-girls-night-out-tee-pouting-holding-gold-mic": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-22_birthday-party-02/ganylee-navy-girls-night-out-tee-wiping-face-tissue-gold-mic": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-22_birthday-party-02/gaschill-black-and-white-leather-suit-front-holding-mic-motorcycle": {
+    "width": 2642,
+    "height": 3963
+  },
+  "events/2026-11-22_birthday-party-02/gaschill-black-and-white-leather-suit-seated-on-motorcycle-holding-mic": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-11-22_birthday-party-02/gaschill-black-and-white-leather-suit-standing-on-motorcycle-adjusting-glasses": {
+    "width": 2731,
+    "height": 4097
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-leather-hands-on-hips-laughing-smoke": {
+    "width": 2157,
+    "height": 3236
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-leather-motorcycle-dancers-red-gloves-landscape": {
+    "width": 3888,
+    "height": 2592
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-leather-motorcycle-eyes-closed-singing": {
+    "width": 1335,
+    "height": 2003
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-leather-motorcycle-looking-down-smile": {
+    "width": 2274,
+    "height": 3411
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-leather-motorcycle-raised-hand-microphone": {
+    "width": 1099,
+    "height": 1649
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-leather-motorcycle-red-stage-wide": {
+    "width": 2147,
+    "height": 3221
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-leather-motorcycle-stepping-smile": {
+    "width": 2063,
+    "height": 3095
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-leather-trike-waving-landscape": {
+    "width": 3798,
+    "height": 2532
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-black-white-fluffy-coat-tilted-stage": {
+    "width": 2132,
+    "height": 3198
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-gold-sequin-wings-knee-raise-mascot": {
+    "width": 1673,
+    "height": 2510
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-gold-sequin-wings-side-smile": {
+    "width": 1534,
+    "height": 2301
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-navy-top-hand-on-chest-microphone-crowd": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-navy-top-leather-skirt-raised-hand-smiling": {
+    "width": 1526,
+    "height": 2289
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-navy-top-pink-microphone-smile-crowd": {
+    "width": 2517,
+    "height": 3776
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-pink-dress-dancers-purple-lights-wide-stage": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-pink-dress-pink-boots-smiling-dancers": {
+    "width": 2256,
+    "height": 3384
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-pink-ruffle-dress-knee-raise-birthday-backdrop": {
+    "width": 2099,
+    "height": 3148
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-pink-ruffle-dress-pink-boots-dancers": {
+    "width": 2068,
+    "height": 3102
+  },
+  "events/2026-11-22_birthday-party-02/kauwbrotchen-pink-ruffle-dress-polka-dot-gloves-smiling": {
+    "width": 1167,
+    "height": 1751
+  },
+  "events/2026-11-22_birthday-party-02/miunatshafans-black-leather-motorcycle-red-miu-neon": {
+    "width": 1638,
+    "height": 2047
+  },
+  "events/2026-11-22_birthday-party-02/miunatshafans-black-leather-raised-arm-red-smoke-smile": {
+    "width": 1638,
+    "height": 2047
+  },
+  "events/2026-11-23_dreamy/09jannn-purple-thai-strapless-gown-black-white-soft-smile": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-23_dreamy/09jannn-purple-thai-strapless-gown-holding-tumbler-front-parted-lips": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-23_dreamy/09jannn-purple-thai-strapless-gown-holding-tumbler-pouting-front": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-23_dreamy/09jannn-purple-thai-strapless-gown-laughing-looking-up": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-23_dreamy/09jannn-purple-thai-strapless-gown-pouting-looking-down-tumbler": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-23_dreamy/09jannn-purple-thai-strapless-gown-side-profile-drinking-tumbler": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-23_dreamy/1125percent-blue-thai-strapless-gown-front-soft-smile-phone-foreground": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-11-23_dreamy/1125percent-blue-thai-strapless-gown-raised-palm-wave-crowd-phones": {
+    "width": 1999,
+    "height": 2999
+  },
+  "events/2026-11-23_dreamy/1125percent-blue-thai-strapless-gown-seated-hands-clasped-toothy-smile": {
+    "width": 2000,
+    "height": 3000
+  },
+  "events/2026-11-23_dreamy/1125percent-blue-thai-strapless-gown-seated-side-glance-smile": {
+    "width": 1999,
+    "height": 2999
+  },
+  "events/2026-11-23_dreamy/2026-11-23_dreamy": {
+    "width": 966,
+    "height": 1352
+  },
+  "events/2026-11-23_dreamy/ganylee-blue-thai-strapless-gown-front-soft-smile-lights": {
+    "width": 1367,
+    "height": 2048
+  },
+  "events/2026-11-23_dreamy/ganylee-blue-thai-strapless-gown-over-shoulder-smile-crowd": {
+    "width": 1367,
+    "height": 2048
+  },
+  "events/2026-11-23_dreamy/ganylee-blue-thai-strapless-gown-pouting-closeup": {
+    "width": 1366,
+    "height": 2047
+  },
+  "events/2026-11-23_dreamy/ganylee-blue-thai-strapless-gown-waving-five-fingers-with-mic": {
+    "width": 1367,
+    "height": 2048
+  },
+  "events/2026-11-24_iconsiam/2026-11-24_iconsiam": {
+    "width": 1044,
+    "height": 1569
+  },
+  "events/2026-11-24_iconsiam/iconsiam-blue-butterfly-headdress-side-portrait": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-24_iconsiam/iconsiam-blue-butterfly-headpiece-side-profile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-24_iconsiam/iconsiam-blue-butterfly-headpiece-side-smile": {
+    "width": 2685,
+    "height": 4027
+  },
+  "events/2026-11-24_iconsiam/iconsiam-looking-back-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-24_iconsiam/iconsiam-pink-backdrop-side-glance": {
+    "width": 1485,
+    "height": 2228
+  },
+  "events/2026-11-24_iconsiam/iconsiam-portrait-warm-bokeh": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-24_iconsiam/iconsiam-purple-backdrop-smile": {
+    "width": 2520,
+    "height": 3780
+  },
+  "events/2026-11-24_iconsiam/iconsiam-silver-blue-gown-side-smile": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-24_iconsiam/iconsiam-silver-gown-lowered-gaze": {
+    "width": 2630,
+    "height": 3945
+  },
+  "events/2026-11-24_iconsiam/iconsiam-smile-through-crowd": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-24_iconsiam/iconsiam-smiling-waving": {
+    "width": 2730,
+    "height": 4095
+  },
+  "events/2026-11-24_iconsiam/mstar-news-blue-thai-costume-full-body": {
+    "width": 1368,
+    "height": 2047
+  },
+  "events/2026-11-24_iconsiam/mstar-news-blue-thai-costume-side-profile": {
+    "width": 1366,
+    "height": 2047
+  },
+  "home_page": {
+    "width": 1055,
+    "height": 1717
+  }
+}

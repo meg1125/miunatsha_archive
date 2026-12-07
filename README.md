@@ -2,6 +2,26 @@
 
 MIU ARCHIVE 是一个面向 Miu Natsha 粉丝与关注者的中英双语公开资料整理站，用于集中收录和呈现她的公开行程、活动物料、品牌合作、影视与节目作品、官方周边及相关话题。
 
+## 本地开发
+
+```bash
+npm run dev
+```
+
+源码位于 `src/`，内容位于 `content/`，网页使用的 WebP 图片位于 `public/assets/media/`。`dist/` 是由 `npm run build` 生成的部署目录，不提交到 Git。
+
+新增原始图片时，临时放入不受 Git 跟踪的 `media-src/`，保持与 `public/assets/media/` 相同的子目录结构，然后运行：
+
+```bash
+npm run media:build
+```
+
+该命令会生成 480、960、1600 三档 WebP（quality 84），并更新 `content/media-manifest.json`。内容记录通过无扩展名的 `mediaKey` 引用图片；原始 JPG/PNG 不进入仓库。
+
+图片转换脚本需要本机安装 ImageMagick（`magick`）和 WebP 工具（`cwebp`）。
+
+站点数据在构建时输出为 `dist/data/site.json`、按年份组织的活动索引、每个活动的独立 JSON、每个品牌的独立 JSON及精简搜索索引。浏览器进入活动或品牌详情页时才读取对应数据。
+
 ## 网站目的
 
 本站希望把分散在不同平台上的公开信息整理成清晰、易查的资料档案：
