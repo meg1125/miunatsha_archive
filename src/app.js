@@ -120,7 +120,7 @@
   function materialCard(item) {
     const template = document.querySelector("#materialTemplate").content.cloneNode(true);
     const cover = template.querySelector(".material-cover");
-    template.querySelector(".cover-kicker").textContent = `${labels[item.type] ? pick(...labels[item.type]) : pick("资料","ARCHIVE")} · ${item.date.slice(0,4)}`;
+    template.querySelector(".cover-kicker").textContent = `${labels[item.type] ? pick(...labels[item.type]) : pick("资料","ARCHIVE")}${item.date ? ` · ${item.date.slice(0,4)}` : ""}`;
     template.querySelector(".cover-mark").textContent = item.type === "video" ? "▶" : item.type === "image" ? pick("图","IMG") : item.type === "text" ? pick("文","TXT") : "↗";
     const coverImage = item.type === "image" && item.media
       ? mediaUrl(item.media,480)
@@ -143,7 +143,7 @@
       cover.classList.add("has-video");
     }
     template.querySelector(".type").textContent = pick(labels[item.type]?.[0], labels[item.type]?.[1]);
-    template.querySelector("time").textContent = formatDate(item.date);
+    template.querySelector("time").textContent = item.date ? formatDate(item.date) : "";
     const heading = template.querySelector("h3");
     const cardTitle = localized(item,"title");
     if (cardTitle) heading.textContent = cardTitle; else heading.remove();
@@ -154,6 +154,14 @@
     link.textContent = item.linkZh || item.linkEn
       ? pick(item.linkZh || item.linkEn, item.linkEn || item.linkZh)
       : pick("查看来源 ↗", "Open source ↗");
+    if (item.watchUrl) {
+      const watchLink = link.cloneNode(false);
+      watchLink.href = item.watchUrl;
+      watchLink.textContent = pick("在 YouTube 观看视频 ↗","Watch on YouTube ↗");
+      watchLink.style.display = "block";
+      watchLink.style.marginTop = "12px";
+      link.after(watchLink);
+    }
     return template;
   }
 
@@ -254,6 +262,83 @@
     document.querySelectorAll("[data-brand-type]").forEach(button=>button.addEventListener("click",()=>{
       document.querySelectorAll("[data-brand-type]").forEach(item=>item.classList.toggle("active",item===button));
       draw(button.dataset.brandType);
+    }));
+    draw("");
+  }
+
+  function renderWorks() {
+    const works = data.screenWorks || [];
+    const selectedId = decodeURIComponent(location.hash.replace(/^#works\/?/, ""));
+    const selectedWork = works.find(work=>work.id===selectedId);
+    if (selectedWork) {
+      renderWorkDetail(selectedWork);
+      return;
+    }
+    app.innerHTML = `<div class="page-shell works-page">
+      ${header(pick("影视档案","SCREEN ARCHIVE"),"影视作品","Works","收录 Miu 的角色、剧情介绍与官方观看入口。","Miu's roles, synopses and official viewing links.")}
+      <div class="work-showcase">${works.map(work=>`<article class="work-card">
+        <div class="work-poster">${work.posterMedia ? responsiveImage(work.posterMedia,localized(work,"title")) : work.poster ? `<img src="${esc(work.poster)}" alt="${esc(localized(work,"title"))}" loading="lazy" referrerpolicy="no-referrer">` : ""}<time>${esc(work.premiere || work.year)}</time></div>
+        <div class="work-copy">
+          <div class="work-topline"><span>${esc(pick(work.statusZh,work.statusEn))}</span><small>${esc(pick(work.platformZh || work.platform,work.platformEn || work.platform))}</small></div>
+          <h2>${esc(localized(work,"title"))}</h2>
+          <p class="work-role"><span>${pick("Miu 饰演","Miu as")}</span><strong>${esc(pick(work.roleZh,work.roleEn))}</strong></p>
+          <p class="work-summary">${esc(localized(work,"summary"))}</p>
+          <div class="work-tags">${(work.tags || []).map(tag=>`<span>#${esc(tag)}</span>`).join("")}</div>
+          ${work.materials?.length ? `<div class="work-actions"><a class="primary" href="#works/${esc(work.id)}">${pick("进入物料详情","Open materials")} · ${work.materials.length}</a></div>` : ""}
+        </div>
+      </article>`).join("")}
+      </div></div>`;
+  }
+
+  function renderWorkDetail(work) {
+    const items = work.materials || [];
+    const collections = [["",pick("全部物料","All materials")],["stills",pick("剧照合集","Film stills")],["trailers",pick("预告合集","Trailers")],["promotion",pick("宣传合集","Promotion")]];
+    app.innerHTML = `<div class="page-shell work-detail-page">
+      <a class="brand-back" href="#works">← ${pick("返回影视作品","Back to works")}</a>
+      ${header(pick("电影物料","FILM MATERIALS"),work.titleZh,work.titleEn,work.summaryZh,work.summaryEn)}
+      <div class="work-actions">${work.sourceUrl ? `<a href="${esc(work.sourceUrl)}" target="_blank" rel="noopener noreferrer">${pick("查看官方介绍","Official introduction")}</a>` : ""}${work.trailerUrl ? `<a class="primary" href="${esc(work.trailerUrl)}" target="_blank" rel="noopener noreferrer">${pick(work.trailerLabelZh || "观看官方预告",work.trailerLabelEn || "Official trailer")}</a>` : ""}${work.watchUrl ? `<a href="${esc(work.watchUrl)}" target="_blank" rel="noopener noreferrer">${pick(work.watchLabelZh || "前往 CH3 Plus",work.watchLabelEn || "Watch on CH3 Plus")}</a>` : ""}</div>
+      <div class="brand-material-tabs" role="group" aria-label="${pick("物料合集","Material collections")}">${collections.map(([collection,label])=>`<button type="button" data-work-collection="${collection}" aria-pressed="${!collection}" class="${collection ? "" : "active"}">${label}<span>${items.filter(item=>!collection || item.collection===collection).length}</span></button>`).join("")}</div>
+      <div id="workMaterials"></div></div>`;
+    const container = document.querySelector("#workMaterials");
+    const draw = collection => {
+      container.innerHTML = "";
+      const filtered = items.filter(item=>!collection || item.collection===collection);
+      const images = filtered.filter(item=>item.type==="image" && item.media);
+      if (images.length) {
+        const gallery = document.createElement("div");
+        gallery.className = "work-photo-grid";
+        const batches = new Map();
+        images.forEach(item=>{
+          const key = `${item.collection || ""}:${item.sourceUrl || item.id}`;
+          if (!batches.has(key)) batches.set(key,[]);
+          batches.get(key).push(item);
+        });
+        gallery.innerHTML = [...batches.values()].map(batch=>{
+          const first = batch[0];
+          const sourceName = pick(first.sourceNameZh,first.sourceNameEn) || "13Studio (X @13StudioTH)";
+          return `<article class="work-batch-card">
+            <div class="work-batch-head"><span>${first.collection==="stills" ? pick("剧照合集","FILM STILLS") : pick("宣传合集","PROMOTION")}</span><small>${batch.length} ${pick("张图片","photos")}</small></div>
+            <div class="work-batch-images">${batch.map(item=>`<a href="${esc(mediaUrl(item.media,1600))}" target="_blank" rel="noopener noreferrer">${responsiveImage(item.media,localized(item,"title"),"(max-width:640px) 100vw, 320px")}</a>`).join("")}</div>
+            <div class="work-batch-copy"><h3>${esc(localized(first,"title"))}</h3>${localized(first,"summary") ? `<p>${esc(localized(first,"summary"))}</p>` : ""}<a href="${esc(first.sourceUrl)}" target="_blank" rel="noopener noreferrer">${pick("图片来源：","Image source: ")}${esc(sourceName)} ↗</a></div>
+          </article>`;
+        }).join("");
+        container.append(gallery);
+      }
+      const videos = filtered.filter(item=>item.type!=="image" || !item.media);
+      if (videos.length) {
+        const grid = document.createElement("div");
+        grid.className = "material-grid";
+        videos.forEach(item=>grid.append(materialCard(item)));
+        container.append(grid);
+      }
+      if (!filtered.length) container.innerHTML = `<p class="empty">${pick("这个合集暂时没有物料。","No materials in this collection yet.")}</p>`;
+    };
+    document.querySelectorAll("[data-work-collection]").forEach(button=>button.addEventListener("click",()=>{
+      document.querySelectorAll("[data-work-collection]").forEach(item=>{
+        item.classList.toggle("active",item===button);
+        item.setAttribute("aria-pressed",String(item===button));
+      });
+      draw(button.dataset.workCollection);
     }));
     draw("");
   }
@@ -458,7 +543,8 @@
         renderBrandDetail(detail.partner,detail.materials);
       } else renderBrands();
     }
-    else if (["works","shows","merch"].includes(route)) collectionPage(route);
+    else if (route === "works") renderWorks();
+    else if (["shows","merch"].includes(route)) collectionPage(route);
     else if (route === "schedule") await renderSchedule();
     else if (route === "upcoming") await renderUpcoming();
     else if (route === "hashtags") renderHashtags();

@@ -20,6 +20,7 @@ const sources = [
   path.join(contentRoot, "pages/shows.js"), path.join(contentRoot, "pages/merch.js"),
   path.join(contentRoot, "pages/news.js"), path.join(contentRoot, "brands/cezanne.js"),
   path.join(contentRoot, "brands/purra.js"), path.join(contentRoot, "brands/salisa.js"),
+  path.join(contentRoot, "brands/vaseline.js"),
   path.join(contentRoot, "brands/other.js")
 ];
 
@@ -83,7 +84,7 @@ const partnerSummaries = partners.map(partner => ({
   materialCount: allBrandMaterials.filter(item => (
     [partner.zh, partner.en].filter(Boolean).some(name => item.brandZh === name || item.brandEn === name)
   )).length
-}));
+})).sort((a, b) => (b.since || "").localeCompare(a.since || ""));
 
 const eventsByYear = new Map();
 for (const event of events) {

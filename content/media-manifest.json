@@ -1,4 +1,8 @@
 {
+  "brands/vaseline/vaseline-cover": {
+    "width": 1080,
+    "height": 1350
+  },
   "brands/cezanne/cezanne-announcement": {
     "width": 1184,
     "height": 1682
@@ -1814,5 +1818,193 @@
   "events/2026-07-09_bobbobrown/gaschill-champagne-pleated-halter-dress-side-profile-bobbi-brown-logo-foreground": {
     "width": 2731,
     "height": 4097
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-white-phone-gray-knit-cardigan-smiling-hand-by-cheek": {
+    "width": 2883,
+    "height": 3844
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-white-dress-blazer-whispering-red-phone-candlelit-table": {
+    "width": 2914,
+    "height": 3885
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-gray-cardigan-back-display-video-call-cafe-table": {
+    "width": 3827,
+    "height": 2870
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-two-women-gray-cardigan-heads-together-red-and-white-phone-pet-wallpaper": {
+    "width": 2883,
+    "height": 3844
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-gray-knit-red-accents-glancing-at-each-other-shot-from-above": {
+    "width": 2883,
+    "height": 3844
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-gray-knit-red-accents-outdoor-selfie-burgundy-phone-overhead": {
+    "width": 2883,
+    "height": 3844
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-gray-knit-red-accents-two-pointing-at-back-display-flip-phone-on-table": {
+    "width": 2883,
+    "height": 3844
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-gray-knit-red-accents-forehead-to-forehead-back-display-selfie": {
+    "width": 2883,
+    "height": 3844
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-friends-of-xiaomi-announcement-key-visual-black-blazer-white-halter": {
+    "width": 4000,
+    "height": 3200
+  },
+  "brands/xiaomi/xiaomi-18-pro-series-teaser-poster-butterfly-and-teddy-bear-white-background": {
+    "width": 1200,
+    "height": 1500
+  },
+  "events/2026-10-29_purra-first-serve/purra-the-first-serve-reel-cover-white-dress-tennis-court": {
+    "width": 360,
+    "height": 640
+  },
+  "events/2026-10-29_purra-first-serve/purra-first-serve-silver-halter-gown-logo-wall-night-lawn": {
+    "width": 3071,
+    "height": 3834
+  },
+  "events/2026-10-29_purra-first-serve/purra-first-serve-silver-halter-gown-logo-wall-portrait": {
+    "width": 3153,
+    "height": 3936
+  },
+  "events/2026-10-29_purra-first-serve/purra-first-serve-silver-halter-gown-side-glance-blue-light": {
+    "width": 2114,
+    "height": 2639
+  },
+  "events/2026-10-29_purra-first-serve/lenamiu-ch3-silver-halter-gown-bare-back-looking-over-shoulder": {
+    "width": 3072,
+    "height": 4096
+  },
+  "events/2026-10-29_purra-first-serve/lenamiu-ch3-silver-halter-gown-looking-over-shoulder-close-up": {
+    "width": 3072,
+    "height": 4096
+  },
+  "events/2026-10-29_purra-first-serve/lenamiu-ch3-purra-backdrop-silver-halter-gown-facing-camera-on-set": {
+    "width": 3276,
+    "height": 4096
+  },
+  "events/2026-10-29_purra-first-serve/lenamiu-ch3-purra-backdrop-silver-halter-gown-smiling-with-camera-rig": {
+    "width": 3276,
+    "height": 4096
+  },
+  "events/2026-10-29_purra-first-serve/purra-first-serve-backdrop-drinking-from-bottle": {
+    "width": 2988,
+    "height": 3730
+  },
+  "events/2026-10-29_purra-first-serve/purra-first-serve-sign-laughing-leaning-forward-with-racket": {
+    "width": 2485,
+    "height": 3102
+  },
+  "events/2026-10-29_purra-first-serve/purra-first-serve-sign-racket-ready-side-stance": {
+    "width": 2529,
+    "height": 3157
+  },
+  "events/2026-10-29_purra-first-serve/purra-first-serve-sign-walking-away-back-view": {
+    "width": 3103,
+    "height": 3874
+  },
+  "events/2026-10-29_purra-first-serve/purra-serve-sign-smiling-holding-water-bottle": {
+    "width": 3196,
+    "height": 3990
+  },
+  "events/2026-10-29_purra-first-serve/purra-tennis-court-light-blue-jacket-white-pleated-skirt-ready-to-hit": {
+    "width": 2386,
+    "height": 2979
+  },
+  "events/2026-10-29_purra-first-serve/purra-tennis-court-racket-ready-side-stance-with-flag": {
+    "width": 3070,
+    "height": 3833
+  },
+  "events/2026-10-29_purra-first-serve/purra-tennis-court-with-partner-holding-racket": {
+    "width": 1667,
+    "height": 2081
+  },
+  "events/2026-10-29_purra-first-serve/purra-tennis-net-holding-water-bottle-portrait": {
+    "width": 3153,
+    "height": 3936
+  },
+  "events/2026-10-29_purra-first-serve/purra-tennis-net-side-stance-holding-water-bottle": {
+    "width": 3020,
+    "height": 3770
+  },
+  "events/2026-10-29_purra-first-serve/lenamiu-ch3-purra-first-serve-sign-holding-water-bottle": {
+    "width": 1108,
+    "height": 1477
+  },
+  "events/2026-10-29_purra-first-serve/lenamiu-ch3-tennis-court-racket-down-at-side": {
+    "width": 1108,
+    "height": 1477
+  },
+  "events/2026-10-29_purra-first-serve/lenamiu-ch3-tennis-court-racket-in-front-smiling": {
+    "width": 1108,
+    "height": 1477
+  },
+  "events/2026-10-29_purra-first-serve/lenamiu-ch3-tennis-court-racket-ready-wooden-hut": {
+    "width": 1108,
+    "height": 1477
+  },
+  "brands/purra/purra-tennis-racket-water-bottle-close-up": {
+    "width": 1350,
+    "height": 1688
+  },
+  "brands/purra/purra-tennis-blue-court-portrait-2026-10-26": {
+    "width": 3008,
+    "height": 4000
+  },
+  "brands/purra/purra-pink-racket-water-bottle-2026-09-10": {
+    "width": 1350,
+    "height": 1687
+  },
+  "works/dawn-of-soengsang/miu-chomchay-character-poster": {
+    "width": 3000,
+    "height": 3751
+  },
+  "works/dawn-of-soengsang/official-still-2129093410032066861": {
+    "width": 3000,
+    "height": 3751
+  },
+  "works/dawn-of-soengsang/official-still-2127726905684316676": {
+    "width": 3000,
+    "height": 3751
+  },
+  "works/dawn-of-soengsang/official-still-2125937629225234675": {
+    "width": 3000,
+    "height": 3751
+  },
+  "works/dawn-of-soengsang/miu-birthday-2125460536322367919": {
+    "width": 2160,
+    "height": 2700
+  },
+  "works/dawn-of-soengsang/behind-the-scenes-ep2-2123385815304949880": {
+    "width": 3840,
+    "height": 2160
+  },
+  "works/dawn-of-soengsang/teaser-reaction-2119716876716576891": {
+    "width": 3840,
+    "height": 2160
+  },
+  "works/dawn-of-soengsang/official-still-2117595147823378626": {
+    "width": 2048,
+    "height": 1366
+  },
+  "works/dawn-of-soengsang/main-poster-2112876557802885561": {
+    "width": 2400,
+    "height": 3000
+  },
+  "works/dawn-of-soengsang/official-still-2110351899375608233": {
+    "width": 2048,
+    "height": 1366
+  },
+  "works/dawn-of-soengsang/ensemble-poster-2110339848863166815": {
+    "width": 3000,
+    "height": 3751
+  },
+  "works/dawn-of-soengsang/official-still-2099846398422425811": {
+    "width": 2048,
+    "height": 1152
   }
 }

@@ -127,7 +127,6 @@ const MIU_EVENT_TRENDS = {
 };
 
 // 活动封面先通过 npm run media:build 生成 WebP，再在这里填写无扩展名的媒体 key。
-// 例如："flex-1045-2026-02-10": "events/2026-02-10_flex-1045/2026-02-10_flex-1045"
 const MIU_EVENT_COVER_KEYS = {
   "lena-miu-wuhan-fansign-2026-11-14": "events/2026-11-14_wuhan-fansign/2026-11-14_wuhan-fansign",
   "ch3-calendar-signing-2026-11-17": "events/2026-11-17_calendar/2026-11-17_calendar",
@@ -137,6 +136,7 @@ const MIU_EVENT_COVER_KEYS = {
   "dreamy-loy-krathong-2026-11-23": "events/2026-11-23_dreamy/2026-11-23_dreamy",
   "iconsiam-loy-krathong-2026-11-24": "events/2026-11-24_iconsiam/2026-11-24_iconsiam",
   "pls-love-promotion-2026-10-30": "events/2026-10-30_plslovefinalEP/2026-10-30_plslovefinalEP",
+  "purra-first-serve-2026-10-29": "events/2026-10-29_purra-first-serve/purra-first-serve-silver-halter-gown-logo-wall-portrait",
   "eveandboy-underground-2026-10-26": "events/2026-10-26_eveandboy/2026-10-26_eveandboy",
   "lena-miu-taipei-fanmeeting-2026-10-23": "events/2026-10-23_taipei2ndfm/2026-10-23_taipei2ndfm",
   "keb-dao-caltex-2026-10-19": "events/2026-10-19_CALTEXKEBDAO/2026-10-19_CALTEXKEBDAO",
@@ -188,6 +188,7 @@ const MIU_EVENT_COVER_SOURCES = {
   "lena-miu-taipei-fanmeeting-2026-10-23": "https://x.com/beefclenamiu/status/2113556577747923383?s=12",
   "eveandboy-underground-2026-10-26": "https://x.com/healjaient/status/2114658549465039271?s=12",
   "pls-love-promotion-2026-10-30": "https://x.com/gaschill/status/2116200692851589582?s=12",
+  "purra-first-serve-2026-10-29": "https://www.instagram.com/p/DfjhxOSgUGI",
   "lena-miu-wuhan-fansign-2026-11-14": "https://x.com/bears1ans/status/2121692621009768502?s=12",
   "ch3-calendar-signing-2026-11-17": "https://x.com/saowhyy_/status/2122952437573300593?s=12",
   "longchamp-green-popup-2026-11-18": "https://weibo.com/8404280456/RrXrLr1nc",
@@ -232,8 +233,6 @@ function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", conditi
 /* 行程页。各活动物料见 schedule/<eventId>.js，本文件不再混合存放物料。 */
 window.MIU_ARCHIVE_CONTENT.pages.schedule = {
   events: [
-    miuSchedule("flex-1045-2026-02-10", "Flex 104.5 FM 节目", "Flex 104.5 FM", "2026-02-10", "Bangkok", "Lido Connect, Siam Square", "19:00", "open-no-follow"),
-    miuSchedule("midsummer-dream-fansign-2026-06-20", "LenaMiu Midsummer Dream 广东签售会", "LenaMiu Midsummer Dream FanSign in Guangdong", "2026-06-20", "Guangdong, China", "待确认", "18:00", "closed"),
     miuSchedule("bobbi-brown-2026-07-09", "Bobbi Brown Vitamin Enriched Face Base 活动", "Bobbi Brown Vitamin Enriched Face Base", "2026-07-09", "Thailand", "Hall of Fame, M Floor, Siam Paragon", "18:30", "open"),
     miuSchedule("wear-your-safe-zone-2026-07-15", "WEAR YOUR SAFE ZONE 活动", "WEAR YOUR SAFE ZONE", "2026-07-15", "待公布", "待公布", "16:00", "closed"),
     miuSchedule("aurabangkok-2026-07-18", "AuraBangkok 见面会", "Lena-Miu Meet & Greet", "2026-07-18", "Bangkok", "One Bangkok, Parade Square, G Floor", "", "open-no-follow"),
@@ -258,6 +257,7 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("keb-dao-caltex-2026-10-19", "KEB DAO by CALTEX 盛大开幕", "KEB DAO by CALTEX Grand Opening", "2026-10-19", "Thailand", "Glass Elevator Plaza, CentralWorld", "18:00", "open-no-follow"),
     miuSchedule("lena-miu-taipei-fanmeeting-2026-10-23", "LenaMiu 台北粉丝见面会", "LenaMiu Love Meets You Fan Meeting in Taipei", "2026-10-23", "Taipei", "待公布", "16:30", "closed"),
     miuSchedule("eveandboy-underground-2026-10-26", "EVEANDBOY THE NEW UNDERGROUND 活动", "EVEANDBOY THE NEW UNDERGROUND", "2026-10-26", "Thailand", "BTS Plaza, Siam Square One", "", "open-no-follow"),
+    miuSchedule("purra-first-serve-2026-10-29", "PURRA THE FIRST SERVE 活动", "PURRA THE FIRST SERVE", "2026-10-29", "待公布", "待公布", "", ""),
     miuSchedule("pls-love-promotion-2026-10-30", "《PLS Love รักได้ไหม》终映会", "PLS Love Promotion", "2026-10-30", "Thailand", "Maleenont Tower", "", "open-no-follow"),
     miuSchedule("lena-miu-wuhan-fansign-2026-11-14", "LenaMiu 武汉签售会", "LenaMiu Fan Signing Event in Wuhan", "2026-11-14", "Wuhan, China", "待公布", "", "closed"),
     miuSchedule("ch3-calendar-signing-2026-11-17", "Channel 3 2027 台历签售活动", "Channel 3 Calendar 2027 Signing Event", "2026-11-17", "Thailand", "Maleenont Tower Side Plaza", "16:00", "open-no-follow"),

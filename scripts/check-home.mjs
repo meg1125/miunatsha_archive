@@ -52,5 +52,10 @@ for (const partner of site.brandPartners) {
   const detail = JSON.parse(await readFile(path.join(dist,"data/brands",`${partner.id}.json`),"utf8"));
   if (detail.materials.length !== partner.materialCount) throw new Error(`Brand count mismatch: ${partner.id}`);
 }
+for (let index = 1; index < site.brandPartners.length; index++) {
+  const previous = site.brandPartners[index - 1].since || "";
+  const current = site.brandPartners[index].since || "";
+  if (previous < current) throw new Error("Brands are not sorted by collaboration start date.");
+}
 
 console.log(`Validated ${site.eventRefs.length} events, ${site.brandPartners.length} brands and ${new Set(media.map(item=>item.key)).size} responsive images.`);

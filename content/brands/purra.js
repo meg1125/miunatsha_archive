@@ -244,6 +244,66 @@ window.MIU_ARCHIVE_CONTENT.brands.purra = {
     "linkZh": "在 Instagram 查看原帖",
     "linkEn": "View the original post on Instagram",
     "mediaKey": "brands/purra/purra-natural-beauty-2026-12-06"
+  },
+  {
+    "id": "purra-point-set-match-hydrate-2026-09-18",
+    "titleZh": "Point, Set, Match, Hydrate · 网球品牌视觉",
+    "titleEn": "Point, Set, Match, Hydrate · Tennis Brand Visual",
+    "date": "2026-09-18",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-first-serve-2026",
+    "eventId": "",
+    "summaryZh": "以 PURRA 矿泉水瓶、网球拍与蓝色球场组成的产品特写，连接补水、运动与网球生活方式。",
+    "summaryEn": "A close-up of a PURRA mineral water bottle, tennis racket and blue court connects hydration with an active tennis lifestyle.",
+    "tags": [
+      "PurraMineralWater",
+      "PointSetMatchHydrate",
+      "Tennis"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/Dda9ulIhUIK/",
+    "linkZh": "在 Instagram 查看原帖",
+    "linkEn": "View the original post on Instagram",
+    "mediaKey": "brands/purra/purra-tennis-racket-water-bottle-close-up"
+  },
+  {
+    "id": "purra-tennis-blue-court-portrait-2026-10-26",
+    "titleZh": "PURRA · 蓝色网球场品牌写真",
+    "titleEn": "PURRA · Blue Tennis Court Portrait",
+    "date": "2026-10-26",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "campaignId": "purra-first-serve-2026",
+    "eventId": "",
+    "summaryZh": "Miu Natsha 身着白色网球裙，手持 PURRA 矿泉水坐在蓝色球场的球网旁，呈现清新活力的运动风格。",
+    "summaryEn": "Miu Natsha wears a white tennis dress and holds PURRA mineral water beside the net on a blue court, presenting a fresh, active look.",
+    "tags": ["PurraxMiuNatsha", "PurraMineralWater", "Tennis"],
+    "sourceUrl": "https://www.instagram.com/p/De85cebhNmY/",
+    "linkZh": "在 Instagram 查看原帖",
+    "linkEn": "View the original post on Instagram",
+    "mediaKey": "brands/purra/purra-tennis-blue-court-portrait-2026-10-26"
+  },
+  {
+    "id": "purra-pink-racket-water-bottle-2026-09-10",
+    "titleZh": "PURRA · 粉色球拍与补水时刻",
+    "titleEn": "PURRA · Pink Racket and Hydration",
+    "date": "2026-09-10",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "PURRA",
+    "brandEn": "PURRA",
+    "eventId": "",
+    "summaryZh": "以白色网球装、粉色球拍与手持 PURRA 矿泉水瓶的特写，呈现运动中的清新补水时刻。",
+    "summaryEn": "A close-up of a white tennis outfit, pink racket and PURRA mineral water bottle captures a fresh moment of hydration during sport.",
+    "tags": ["PurraMineralWater", "Tennis", "Hydration"],
+    "sourceUrl": "https://www.instagram.com/p/DdGeDE8BE48/",
+    "linkZh": "在 Instagram 查看原帖",
+    "linkEn": "View the original post on Instagram",
+    "mediaKey": "brands/purra/purra-pink-racket-water-bottle-2026-09-10"
   }
 ]
 };
