@@ -12,8 +12,6 @@ window.MIU_ARCHIVE_CONTENT.events["purra-first-serve-2026-10-29"] = {
       "type": "video",
       "category": "schedule",
       "eventId": "purra-first-serve-2026-10-29",
-      "summaryZh": "球场上有什么要来了，跟着 PURRA 看接下来是什么。10 月 29 日揭晓。",
-      "summaryEn": "Something's coming to court. Follow PURRA to see what's next on 29 October.",
       "tags": [
         "PurraTheFirstServe",
         "PurraRacquetClub"
@@ -30,8 +28,6 @@ window.MIU_ARCHIVE_CONTENT.events["purra-first-serve-2026-10-29"] = {
       "type": "image",
       "category": "schedule",
       "eventId": "purra-first-serve-2026-10-29",
-      "summaryZh": "傍晚有点走神。",
-      "summaryEn": "A little lost in the evening.",
       "tags": [
         "PurraxMiuNatsha",
         "TheFinestfromWithin"
@@ -77,8 +73,6 @@ window.MIU_ARCHIVE_CONTENT.events["purra-first-serve-2026-10-29"] = {
       "type": "image",
       "category": "schedule",
       "eventId": "purra-first-serve-2026-10-29",
-      "summaryZh": "别告诉别人哦。",
-      "summaryEn": "Don't tell anyone.",
       "tags": [
         "Purra"
       ],
@@ -107,8 +101,6 @@ window.MIU_ARCHIVE_CONTENT.events["purra-first-serve-2026-10-29"] = {
       "type": "image",
       "category": "schedule",
       "eventId": "purra-first-serve-2026-10-29",
-      "summaryZh": "Purra 的第一次发球。",
-      "summaryEn": "Purra the first serve.",
       "tags": [],
       "sourceUrl": "https://www.instagram.com/p/DfE94kQD8tI",
       "linkZh": "图片来源：lenamiu_ch3 的帖子",
@@ -133,8 +125,6 @@ window.MIU_ARCHIVE_CONTENT.events["purra-first-serve-2026-10-29"] = {
       "type": "image",
       "category": "schedule",
       "eventId": "purra-first-serve-2026-10-29",
-      "summaryZh": "第一发球来了。",
-      "summaryEn": "That's the first serve!",
       "tags": [
         "PurraTheFirstServe",
         "PurraxMiuNatsha",
@@ -295,8 +285,6 @@ window.MIU_ARCHIVE_CONTENT.events["purra-first-serve-2026-10-29"] = {
       "type": "image",
       "category": "schedule",
       "eventId": "purra-first-serve-2026-10-29",
-      "summaryZh": "Purra 带品牌代言人出门，去做什么呢。",
-      "summaryEn": "Purra took its brand ambassador out. What for?",
       "tags": [
         "PurraxMiuNatsha",
         "MiuNatsha",

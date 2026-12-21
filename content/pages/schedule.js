@@ -123,11 +123,27 @@ const MIU_EVENT_TRENDS = {
   ],
   "iconsiam-loy-krathong-2026-11-24": [
     { tag: "#LoyKrathongICONSIAMxLenaMiu", url: "https://x.com/hashtag/LoyKrathongICONSIAMxLenaMiu?src=hashtag_click" }
+  ],
+  "vananava-splash-of-love-2026-12-12": [
+    { tag: "#LENAMIUxVANANAVA", url: "https://x.com/hashtag/LENAMIUxVANANAVA?src=hashtag_click" }
+  ],
+  "black-magic-coven-2026-12-15": [
+    { tag: "#LenaMiuxTheCovenHasChosen", url: "https://x.com/hashtag/LenaMiuxTheCovenHasChosen?src=hashtag_click" }
+  ],
+  "lena-miu-hong-kong-fanmeeting-day1-2026-12-19": [
+    { tag: "#LenaMiuFanMeetinginHKD1", url: "https://x.com/hashtag/LenaMiuFanMeetinginHKD1?src=hashtag_click" }
+  ],
+  "lena-miu-hong-kong-fanmeeting-day2-2026-12-20": [
+    { tag: "#LenaMiuFanMeetinginHKD2", url: "https://x.com/hashtag/LenaMiuFanMeetinginHKD2?src=hashtag_click" }
   ]
 };
 
 // 活动封面先通过 npm run media:build 生成 WebP，再在这里填写无扩展名的媒体 key。
 const MIU_EVENT_COVER_KEYS = {
+  "black-magic-coven-2026-12-15": "events/2026-12-15_blackmagic-coven/blackmagic-coven-black-square-neck-top-dinner-table-purple-light",
+  "lena-miu-hong-kong-fanmeeting-day2-2026-12-20": "events/2026-12-20_hongkong-fm-day2/hongkong-fanmeeting-day2-red-one-shoulder-ruched-dress-holding-microphone",
+  "lena-miu-hong-kong-fanmeeting-day1-2026-12-19": "events/2026-12-19_hongkong-fm-day1/hongkong-fanmeeting-day1-black-velvet-puff-sleeve-sequin-skirt-arms-crossed",
+  "vananava-splash-of-love-2026-12-12": "events/2026-12-12_vananava/vananava-splash-of-love-white-floral-dress-pearl-necklace-smiling",
   "lena-miu-wuhan-fansign-2026-11-14": "events/2026-11-14_wuhan-fansign/2026-11-14_wuhan-fansign",
   "ch3-calendar-signing-2026-11-17": "events/2026-11-17_calendar/2026-11-17_calendar",
   "xiaomi-haus-2026-11-18": "events/2026-11-18_xiaomi/2026-11-18_xiaomi",
@@ -195,7 +211,11 @@ const MIU_EVENT_COVER_SOURCES = {
   "xiaomi-haus-2026-11-18": "https://weibo.com/8404280456/RrYYFnXHZ",
   "lena-miu-birthday-party-2026-11-22": "https://x.com/gaschill/status/2124467219317018694?s=12",
   "dreamy-loy-krathong-2026-11-23": "https://x.com/miunatsha_fans/status/2124828496212164792?s=12",
-  "iconsiam-loy-krathong-2026-11-24": "https://x.com/iconsiam/status/2125161982668284151?s=12"
+  "iconsiam-loy-krathong-2026-11-24": "https://x.com/iconsiam/status/2125161982668284151?s=12",
+  "vananava-splash-of-love-2026-12-12": "https://x.com/Kauw_Brotchen/status/2131766038245384508?s=12",
+  "lena-miu-hong-kong-fanmeeting-day1-2026-12-19": "https://x.com/Timeless_ver/status/2134302381282341127?s=12",
+  "lena-miu-hong-kong-fanmeeting-day2-2026-12-20": "https://weibo.com/8312724583/5378237313056834",
+  "black-magic-coven-2026-12-15": "https://x.com/ggamm91/status/2133030900799836487?s=12"
 };
 
 function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", condition = "") {
@@ -268,7 +288,9 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("iconsiam-loy-krathong-2026-11-24", "ICONSIAM THAICONIC LOY KRATHONG 2026", "ICONSIAM THAICONIC LOY KRATHONG 2026", "2026-11-24", "Thailand", "River Park, ICONSIAM", "18:00", "open-no-follow"),
     miuSchedule("vananava-splash-of-love-2026-12-12", "Lena-Miu × VANANAVA Splash of Love Mission", "Lena-Miu × VANANAVA Splash of Love Mission", "2026-12-12", "Thailand", "待公布", "", "closed"),
     miuSchedule("black-magic-coven-2026-12-15", "LenaMiu × Black Magic The Coven Has Chosen", "LenaMiu × Black Magic The Coven Has Chosen", "2026-12-15", "Thailand", "待公布", "", "closed"),
-    miuSchedule("lena-miu-hong-kong-fanmeeting-2026-12-19", "LENAMIU 香港首次粉丝见面会（12月19–20日）", "LENAMIU 1st Fan Meeting in Hong Kong (Dec 19–20)", "2026-12-19", "Hong Kong", "待公布", "", "closed"),
+    miuSchedule("lena-miu-hong-kong-fanmeeting-day1-2026-12-19", "LENAMIU 香港首次粉丝见面会 Day 1", "LENAMIU 1st Fan Meeting in Hong Kong Day 1", "2026-12-19", "Hong Kong", "待公布", "", "closed"),
+    miuSchedule("lena-miu-hong-kong-fanmeeting-day2-2026-12-20", "LENAMIU 香港首次粉丝见面会 Day 2", "LENAMIU 1st Fan Meeting in Hong Kong Day 2", "2026-12-20", "Hong Kong", "待公布", "", "closed"),
+    miuSchedule("build-your-healthy-shape-2026-12-23", "BUILD YOUR HEALTHY SHAPE 活动", "BUILD YOUR HEALTHY SHAPE", "2026-12-23", "Thailand", "待公布", "", "closed"),
     miuSchedule("lena-miu-tokyo-2026-12-26", "A FIRST SPECIAL MOMENT IN TOKYO WITH LENA & MIU", "A FIRST SPECIAL MOMENT IN TOKYO WITH LENA & MIU", "2026-12-26", "Tokyo, Japan", "待公布", "", "closed"),
     miuSchedule("saming-thi-soeng-sang-gala-2026-12-28", "《สมิงที่เสิงสาง》电影首映礼", "สมิงที่เสิงสาง Movie Gala Premiere", "2026-12-28", "Thailand", "Major Avenue Ratchayothin Event Plaza", "17:00", "open-no-follow"),
     miuSchedule("amazing-thailand-countdown-2027", "Amazing Thailand Countdown 2027", "Amazing Thailand Countdown 2027", "2026-12-31", "Thailand", "River Park, ICONSIAM", "18:30", "open-no-follow")
