@@ -205,6 +205,9 @@ main { min-height: calc(100vh - 220px); }
 .work-poster-backdrop { position:absolute;inset:-28px;background-position:center;background-size:cover;filter:blur(22px);opacity:.32;transform:scale(1.1); }
 .work-poster::after { content:"";position:absolute;inset:0;background:rgba(45,26,20,.16); }
 .work-poster img { position:relative;z-index:2;display:block;width:100%;height:auto; }
+.work-group + .work-group { margin-top:34px; }
+.work-group-head { display:flex;align-items:baseline;justify-content:space-between;gap:12px;margin-bottom:18px;padding-bottom:10px;border-bottom:1px solid rgba(72,42,29,.2);color:#8a4b33;font-size:13px;font-weight:750;letter-spacing:.06em; }
+.work-group-head small { color:#725b4b;font-weight:600;letter-spacing:0; }
 .work-photo-grid { display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,260px),320px));gap:20px;margin-bottom:28px; }
 .work-photo-grid article { min-width:0;align-self:start;overflow:hidden;border:1px solid rgba(72,42,29,.24);background:#f8eedf;box-shadow:4px 5px 0 rgba(91,53,34,.06); }
 .work-batch-head { display:flex;justify-content:space-between;gap:12px;padding:14px 16px;border-bottom:1px solid rgba(72,42,29,.18);color:#8a4b33;font-size:12px;font-weight:750; }
@@ -535,9 +538,11 @@ body {
   font-size:10px;
 }
 .artist-sidebar .socials {
-  flex:none;
+  flex:1 1 0;
+  min-height:0;
   grid-template-columns:1fr;
-  grid-template-rows:repeat(5,54px);
+  grid-template-rows:none;
+  grid-auto-rows:minmax(0,1fr);
   margin:0;
   border:0;
   border-radius:0;
@@ -573,9 +578,9 @@ body {
   letter-spacing:.16em;
 }
 .artist-sidebar .artist-facts {
-  flex:1;
+  flex:0 0 150px;
   grid-template-columns:repeat(2,minmax(0,1fr));
-  grid-template-rows:repeat(2,1fr);
+  grid-template-rows:repeat(2,minmax(0,1fr));
   margin:0;
   border:0;
   background:#f8eedf;
@@ -585,14 +590,15 @@ body {
   flex-direction:column;
   justify-content:center;
   min-width:0;
-  padding:14px 18px;
+  padding:10px 18px;
   border-right:1px solid rgba(72,42,29,.26);
   border-bottom:1px solid rgba(72,42,29,.26);
 }
 .artist-sidebar .fact:nth-child(2),.artist-sidebar .fact:nth-child(3) { background:transparent; }
 .artist-sidebar .fact:nth-child(2n) { border-right:0; }
 .artist-sidebar .fact:nth-last-child(-n+2) { border-bottom:0; }
-.artist-sidebar .fact strong { font-size:clamp(22px,1.8vw,30px);white-space:nowrap; }
+.artist-sidebar .fact span { margin-bottom:6px; }
+.artist-sidebar .fact strong { font-size:clamp(20px,1.5vw,26px);white-space:nowrap; }
 
 .stat-strip { border-radius:4px;background:#e8d3b6;box-shadow:6px 6px 0 rgba(91,53,34,.11); }
 .stat strong { color:#4a291d; }
@@ -721,7 +727,8 @@ body {
   .artist-overview { grid-template-columns:1fr; }
   .artist-hero { height:auto;min-height:500px; }
   .artist-sidebar { height:auto; }
-  .artist-sidebar .artist-facts { min-height:190px; }
+  .artist-sidebar .socials { flex:none; grid-auto-rows:54px; }
+  .artist-sidebar .artist-facts { flex:0 0 auto; min-height:190px; }
 }
 @media (max-width:640px) {
   .masthead { height:70px; }

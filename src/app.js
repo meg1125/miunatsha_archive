@@ -292,7 +292,7 @@
 
   function renderWorkDetail(work) {
     const items = work.materials || [];
-    const collections = [["",pick("全部物料","All materials")],["stills",pick("剧照合集","Film stills")],["trailers",pick("预告合集","Trailers")],["promotion",pick("宣传合集","Promotion")]];
+    const collections = [["",pick("全部物料","All materials")],["stills",pick("剧照合集","Film stills")],["posters",pick("海报合集","Posters")],["trailers",pick("预告合集","Trailers")],["promotion",pick("宣传合集","Promotion")]];
     app.innerHTML = `<div class="page-shell work-detail-page">
       <a class="brand-back" href="#works">← ${pick("返回影视作品","Back to works")}</a>
       ${header(pick("电影物料","FILM MATERIALS"),work.titleZh,work.titleEn,work.summaryZh,work.summaryEn)}
@@ -300,9 +300,8 @@
       <div class="brand-material-tabs" role="group" aria-label="${pick("物料合集","Material collections")}">${collections.map(([collection,label])=>`<button type="button" data-work-collection="${collection}" aria-pressed="${!collection}" class="${collection ? "" : "active"}">${label}<span>${items.filter(item=>!collection || item.collection===collection).length}</span></button>`).join("")}</div>
       <div id="workMaterials"></div></div>`;
     const container = document.querySelector("#workMaterials");
-    const draw = collection => {
-      container.innerHTML = "";
-      const filtered = items.filter(item=>!collection || item.collection===collection);
+    const appendItems = (target, filtered) => {
+      target.innerHTML = "";
       const images = filtered.filter(item=>item.type==="image" && item.media);
       if (images.length) {
         const gallery = document.createElement("div");
@@ -317,21 +316,39 @@
           const first = batch[0];
           const sourceName = pick(first.sourceNameZh,first.sourceNameEn) || "13Studio (X @13StudioTH)";
           return `<article class="work-batch-card">
-            <div class="work-batch-head"><span>${first.collection==="stills" ? pick("剧照合集","FILM STILLS") : pick("宣传合集","PROMOTION")}</span><small>${batch.length} ${pick("张图片","photos")}</small></div>
+            <div class="work-batch-head"><span>${first.collection==="stills" ? pick("剧照合集","FILM STILLS") : first.collection==="posters" ? pick("海报合集","POSTERS") : pick("宣传合集","PROMOTION")}</span><small>${batch.length} ${pick("张图片","photos")}</small></div>
             <div class="work-batch-images">${batch.map(item=>`<a href="${esc(mediaUrl(item.media,1600))}" target="_blank" rel="noopener noreferrer">${responsiveImage(item.media,localized(item,"title"),"(max-width:640px) 100vw, 320px")}</a>`).join("")}</div>
             <div class="work-batch-copy"><h3>${esc(localized(first,"title"))}</h3>${localized(first,"summary") ? `<p>${esc(localized(first,"summary"))}</p>` : ""}<a href="${esc(first.sourceUrl)}" target="_blank" rel="noopener noreferrer">${pick("图片来源：","Image source: ")}${esc(sourceName)} ↗</a></div>
           </article>`;
         }).join("");
-        container.append(gallery);
+        target.append(gallery);
       }
       const videos = filtered.filter(item=>item.type!=="image" || !item.media);
       if (videos.length) {
         const grid = document.createElement("div");
         grid.className = "material-grid";
         videos.forEach(item=>grid.append(materialCard(item)));
-        container.append(grid);
+        target.append(grid);
       }
-      if (!filtered.length) container.innerHTML = `<p class="empty">${pick("这个合集暂时没有物料。","No materials in this collection yet.")}</p>`;
+      if (!filtered.length) target.innerHTML = `<p class="empty">${pick("这个合集暂时没有物料。","No materials in this collection yet.")}</p>`;
+    };
+    const draw = collection => {
+      container.innerHTML = "";
+      if (collection) {
+        appendItems(container, items.filter(item=>item.collection===collection));
+        return;
+      }
+      collections.slice(1).forEach(([key,label])=>{
+        const groupItems = items.filter(item=>(item.collection || "promotion")===key);
+        if (!groupItems.length) return;
+        const section = document.createElement("section");
+        section.className = "work-group";
+        section.innerHTML = `<div class="work-group-head"><span>${esc(label)}</span><small>${groupItems.length} ${pick("项","items")}</small></div>`;
+        const body = document.createElement("div");
+        appendItems(body, groupItems);
+        section.append(body);
+        container.append(section);
+      });
     };
     document.querySelectorAll("[data-work-collection]").forEach(button=>button.addEventListener("click",()=>{
       document.querySelectorAll("[data-work-collection]").forEach(item=>{

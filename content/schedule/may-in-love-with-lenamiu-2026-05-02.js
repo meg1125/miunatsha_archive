@@ -1,0 +1,148 @@
+/* 官方行程物料：May in Love with LenaMiu（2026-05-02）。
+ * 本文件只放这一场活动的物料；新增物料复制一条记录并修改。
+ * 构建脚本会自动收集 schedule/ 下的文件，无需手动注册。 */
+window.MIU_ARCHIVE_CONTENT.events["may-in-love-with-lenamiu-2026-05-02"] = {
+  "eventId": "may-in-love-with-lenamiu-2026-05-02",
+  "materials": [
+    {
+      "id": "09jannn-may-in-love-blue-striped-shirt-ponytail-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#miunatsha"],
+      "sourceUrl": "https://x.com/_09jannn/status/2050580483445240172",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-ponytail-close-up"
+    },
+    {
+      "id": "09jannn-may-in-love-blue-striped-shirt-hand-on-neck-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#miunatsha"],
+      "sourceUrl": "https://x.com/_09jannn/status/2050580483445240172",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-hand-on-neck-looking-down"
+    },
+    {
+      "id": "miunatsha-fans-may-in-love-blue-striped-shirt-microphone-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#MiuNatsha", "#หมิวณัชชา"],
+      "sourceUrl": "https://x.com/miunatsha_fans/status/2050632070976958536",
+      "linkZh": "图片来源：miunatsha_fans 的帖子",
+      "linkEn": "Image source: post by miunatsha_fans",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-holding-microphone"
+    },
+    {
+      "id": "09jannn-may-in-love-covering-face-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#miunatsha"],
+      "sourceUrl": "https://x.com/_09jannn/status/2050619598647722094",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-covering-face-microphone"
+    },
+    {
+      "id": "09jannn-may-in-love-hand-on-cheek-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#miunatsha"],
+      "sourceUrl": "https://x.com/_09jannn/status/2050619598647722094",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-hand-on-cheek-microphone"
+    },
+    {
+      "id": "09jannn-may-in-love-smiling-tilted-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#miunatsha"],
+      "sourceUrl": "https://x.com/_09jannn/status/2050619598647722094",
+      "linkZh": "图片来源：_09jannn 的帖子",
+      "linkEn": "Image source: post by _09jannn",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-smiling-tilted-microphone"
+    },
+    {
+      "id": "gaschill-may-in-love-reaching-forward-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#MiuNatsha", "#หมิวณัชชา"],
+      "sourceUrl": "https://x.com/gaschill/status/2050618232030261390",
+      "linkZh": "图片来源：GasChill 的帖子",
+      "linkEn": "Image source: post by GasChill",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-reaching-forward-smiling"
+    },
+    {
+      "id": "gaschill-may-in-love-fanning-gesture-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#MiuNatsha", "#หมิวณัชชา"],
+      "sourceUrl": "https://x.com/gaschill/status/2050618232030261390",
+      "linkZh": "图片来源：GasChill 的帖子",
+      "linkEn": "Image source: post by GasChill",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-fanning-gesture-tilted"
+    },
+    {
+      "id": "gaschill-may-in-love-both-hands-raised-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#MiuNatsha", "#หมิวณัชชา"],
+      "sourceUrl": "https://x.com/gaschill/status/2050618232030261390",
+      "linkZh": "图片来源：GasChill 的帖子",
+      "linkEn": "Image source: post by GasChill",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-both-hands-raised-tilted"
+    },
+    {
+      "id": "gaschill-may-in-love-reaching-hand-front-2026-05-02",
+      "titleZh": "MAY IN LOVE WITH LENAMIU",
+      "titleEn": "MAY IN LOVE WITH LENAMIU",
+      "date": "2026-05-02",
+      "type": "image",
+      "category": "schedule",
+      "eventId": "may-in-love-with-lenamiu-2026-05-02",
+      "tags": ["#ChapterxLenaMiu", "#MiuNatsha", "#หมิวณัชชา"],
+      "sourceUrl": "https://x.com/gaschill/status/2050618232030261390",
+      "linkZh": "图片来源：GasChill 的帖子",
+      "linkEn": "Image source: post by GasChill",
+      "mediaKey": "events/2026-05-02_may-in-love/may-in-love-blue-striped-shirt-reaching-hand-front-smiling"
+    }
+  ]
+};

@@ -7,7 +7,7 @@ window.MIU_ARCHIVE_CONTENT.pages.artist = {
   "birthday": "2001-11-25",
   "height": "170 cm",
   "blood": "A",
-  "mbti": "ENFJ",
+  "mbti": "ESFJ",
   "introZh": "欢迎来到咪呜的世界",
   "introEn": "Welcome to Miu's world",
   "socials": [
@@ -35,6 +35,11 @@ window.MIU_ARCHIVE_CONTENT.pages.artist = {
       "label": "YouTube",
       "handle": "@MIUNATSHAA",
       "url": "https://youtube.com/@MIUNATSHAA"
+    },
+    {
+      "label": "小红书",
+      "handle": "@MiuNatsha",
+      "url": "https://www.xiaohongshu.com/user/profile/69532f120000000037029d35"
     }
   ]
 };
