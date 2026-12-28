@@ -300,6 +300,11 @@
       <div class="brand-material-tabs" role="group" aria-label="${pick("物料合集","Material collections")}">${collections.map(([collection,label])=>`<button type="button" data-work-collection="${collection}" aria-pressed="${!collection}" class="${collection ? "" : "active"}">${label}<span>${items.filter(item=>!collection || item.collection===collection).length}</span></button>`).join("")}</div>
       <div id="workMaterials"></div></div>`;
     const container = document.querySelector("#workMaterials");
+    const episodeKeys = [...new Set(items.filter(item=>item.collection==="stills" && item.episode).map(item=>item.episode))].sort();
+    const epKey = item => item.episode || "__none__";
+    const epLabel = key => key === "__none__" ? pick("未标注集数","Other stills") : key;
+    let activeEpisode = null;
+    let currentCollection = "";
     const appendItems = (target, filtered) => {
       target.innerHTML = "";
       const images = filtered.filter(item=>item.type==="image" && item.media);
@@ -315,10 +320,20 @@
         gallery.innerHTML = [...batches.values()].map(batch=>{
           const first = batch[0];
           const sourceName = pick(first.sourceNameZh,first.sourceNameEn) || "13Studio (X @13StudioTH)";
-          return `<article class="work-batch-card">
-            <div class="work-batch-head"><span>${first.collection==="stills" ? pick("剧照合集","FILM STILLS") : first.collection==="posters" ? pick("海报合集","POSTERS") : pick("宣传合集","PROMOTION")}</span><small>${batch.length} ${pick("张图片","photos")}</small></div>
-            <div class="work-batch-images">${batch.map(item=>`<a href="${esc(mediaUrl(item.media,1600))}" target="_blank" rel="noopener noreferrer">${responsiveImage(item.media,localized(item,"title"),"(max-width:640px) 100vw, 320px")}</a>`).join("")}</div>
-            <div class="work-batch-copy"><h3>${esc(localized(first,"title"))}</h3>${localized(first,"summary") ? `<p>${esc(localized(first,"summary"))}</p>` : ""}<a href="${esc(first.sourceUrl)}" target="_blank" rel="noopener noreferrer">${pick("图片来源：","Image source: ")}${esc(sourceName)} ↗</a></div>
+          const wide = batch.some(item=>item.media && item.media.width > item.media.height);
+          const size = batch.length===1 ? " is-single" : batch.length===2 ? " is-pair" : "";
+          const mixedSplit = first.sourceUrl === "https://x.com/LenaMiu_CH3/status/2111404352145633301";
+          const batchLabel = first.collection==="stills" ? pick("剧照合集","FILM STILLS") : first.collection==="posters" ? pick("海报合集","POSTERS") : pick("宣传合集","PROMOTION");
+          const imageLinks = mixedSplit
+            ? [[true],[false]].map(([landscape])=>{
+                const group = batch.filter(item=>(item.media.width > item.media.height)===landscape);
+                return group.length ? `<div class="work-batch-orient">${group.map(item=>`<a href="${esc(mediaUrl(item.media,1600))}" target="_blank" rel="noopener noreferrer">${responsiveImage(item.media,localized(item,"title"),"(max-width:640px) 100vw, 50vw")}</a>`).join("")}</div>` : "";
+              }).join("")
+            : batch.map(item=>`<a href="${esc(mediaUrl(item.media,1600))}" target="_blank" rel="noopener noreferrer">${responsiveImage(item.media,localized(item,"title"),"(max-width:640px) 100vw, 50vw")}</a>`).join("");
+          return `<article class="work-batch-card${size}${wide ? " is-wide" : ""}${mixedSplit ? " is-mixed-split" : ""}">
+            <div class="work-batch-head"><span>${batchLabel}${first.episode ? ` · ${esc(first.episode)}` : ""}</span><small>${batch.length} ${pick("张图片","photos")}</small></div>
+            <div class="work-batch-images">${imageLinks}</div>
+            <div class="work-batch-copy">${localized(first,"title") ? `<h3>${esc(localized(first,"title"))}</h3>` : ""}${localized(first,"summary") ? `<p>${esc(localized(first,"summary"))}</p>` : ""}<a href="${esc(first.sourceUrl)}" target="_blank" rel="noopener noreferrer">${pick("图片来源：","Image source: ")}${esc(sourceName)} ↗</a></div>
           </article>`;
         }).join("");
         target.append(gallery);
@@ -332,8 +347,44 @@
       }
       if (!filtered.length) target.innerHTML = `<p class="empty">${pick("这个合集暂时没有物料。","No materials in this collection yet.")}</p>`;
     };
+    const episodeBar = stillsItems => {
+      const keys = [...episodeKeys, ...(stillsItems.some(item=>!item.episode) ? ["__none__"] : [])];
+      return `<div class="brand-material-tabs work-episode-tabs" role="group" aria-label="${pick("按集数筛选剧照","Filter stills by episode")}">
+        <button type="button" data-work-episode="" aria-pressed="${activeEpisode===null}" class="${activeEpisode===null ? "active" : ""}">${pick("全部集数","All episodes")}<span>${stillsItems.length}</span></button>
+        ${keys.map(key=>`<button type="button" data-work-episode="${esc(key)}" aria-pressed="${activeEpisode===key}" class="${activeEpisode===key ? "active" : ""}">${esc(epLabel(key))}<span>${stillsItems.filter(item=>epKey(item)===key).length}</span></button>`).join("")}
+      </div>`;
+    };
+    const appendStills = (target, stillsItems) => {
+      if (!episodeKeys.length || !stillsItems.some(item=>item.episode)) {
+        appendItems(target, stillsItems);
+        return;
+      }
+      target.insertAdjacentHTML("beforeend", episodeBar(stillsItems));
+      const body = document.createElement("div");
+      if (activeEpisode !== null) {
+        appendItems(body, stillsItems.filter(item=>epKey(item)===activeEpisode));
+        target.append(body);
+        return;
+      }
+      const keys = [...episodeKeys, ...(stillsItems.some(item=>!item.episode) ? ["__none__"] : [])];
+      keys.forEach(key=>{
+        const subset = stillsItems.filter(item=>epKey(item)===key);
+        if (!subset.length) return;
+        const head = document.createElement("div");
+        head.className = "work-episode-head";
+        head.innerHTML = `<span>${esc(epLabel(key))}</span><small>${subset.length} ${pick("项","items")}</small>`;
+        const group = document.createElement("div");
+        appendItems(group, subset);
+        target.append(head, group);
+      });
+    };
     const draw = collection => {
+      currentCollection = collection;
       container.innerHTML = "";
+      if (collection === "stills") {
+        appendStills(container, items.filter(item=>item.collection==="stills"));
+        return;
+      }
       if (collection) {
         appendItems(container, items.filter(item=>item.collection===collection));
         return;
@@ -345,7 +396,8 @@
         section.className = "work-group";
         section.innerHTML = `<div class="work-group-head"><span>${esc(label)}</span><small>${groupItems.length} ${pick("项","items")}</small></div>`;
         const body = document.createElement("div");
-        appendItems(body, groupItems);
+        if (key === "stills") appendStills(body, groupItems);
+        else appendItems(body, groupItems);
         section.append(body);
         container.append(section);
       });
@@ -357,6 +409,12 @@
       });
       draw(button.dataset.workCollection);
     }));
+    container.addEventListener("click", event=>{
+      const button = event.target.closest("[data-work-episode]");
+      if (!button) return;
+      activeEpisode = button.dataset.workEpisode === "" ? null : button.dataset.workEpisode;
+      draw(currentCollection);
+    });
     draw("");
   }
 
