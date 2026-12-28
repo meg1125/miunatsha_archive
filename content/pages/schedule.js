@@ -21,6 +21,7 @@ const MIU_PLS_LOVE_TREND = {
   url: "https://x.com/hashtag/PlsLove%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B9%84%E0%B8%94%E0%B9%89%E0%B9%84%E0%B8%AB%E0%B8%A1"
 };
 const MIU_EVENT_TRENDS = {
+  "gala-teeyod3-x-lenamiu-2025-09-25": [{ tag: "#ธี่หยด3xลีน่าหมิว", url: "https://x.com/hashtag/%E0%B8%98%E0%B8%B5%E0%B9%88%E0%B8%AB%E0%B8%A2%E0%B8%943x%E0%B8%A5%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B4%E0%B8%A7" }],
   "chinese-costume-exhibition-2026-01-14": [{ tag: "ชุดไทยพระราชนิยมXลีน่าหมิว", url: "https://x.com/hashtag/%E0%B8%8A%E0%B8%B8%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B8%9E%E0%B8%A3%E0%B8%B0%E0%B8%A3%E0%B8%B2%E0%B8%8A%E0%B8%99%E0%B8%B4%E0%B8%A2%E0%B8%A1X%E0%B8%A5%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B4%E0%B8%A7?src=hashtag_click" }],
   "lena-miu-born-to-shine-fanmeeting-2026-02-01": [{ tag: "#LENAMIUBorn2Shine", url: "https://x.com/hashtag/LENAMIUBorn2Shine?src=hashtag_click" }],
   "chanel-coco-crush-popup-2026-02-03": [{ tag: "#CHANELxLenaMiu", url: "https://x.com/hashtag/CHANELxLenaMiu?src=hashtag_click" }],
@@ -155,6 +156,39 @@ const MIU_EVENT_TRENDS = {
   ],
   "lena-miu-hong-kong-fanmeeting-day2-2026-12-20": [
     { tag: "#LenaMiuFanMeetinginHKD2", url: "https://x.com/hashtag/LenaMiuFanMeetinginHKD2?src=hashtag_click" }
+  ],
+  "lena-miu-tokyo-2026-12-26": [
+    { tag: "#LenaMiuFBTinTokyo2026", url: "https://x.com/hashtag/LenaMiuFBTinTokyo2026?src=hashtag_click" }
+  ],
+  "saming-thi-soeng-sang-gala-2026-12-28": [
+    { tag: "#สมิงที่เสิงสางGALA", url: "https://x.com/hashtag/%E0%B8%AA%E0%B8%A1%E0%B8%B4%E0%B8%87%E0%B8%97%E0%B8%B5%E0%B9%88%E0%B9%80%E0%B8%AA%E0%B8%B4%E0%B8%87%E0%B8%AA%E0%B8%B2%E0%B8%87GALA?src=hashtag_click" }
+  ],
+  "hbd-lenamiu-our-destiny-2025-11-25": [
+    { tag: "#LenaMiuBDCharity2025", url: "https://x.com/hashtag/LenaMiuBDCharity2025?src=hashtag_click" }
+  ],
+  "siam-paragon-x-praew-2025-11-29": [
+    { tag: "#SiamParagon20thAnniversaryxLenaMiu", url: "https://x.com/hashtag/SiamParagon20thAnniversaryxLenaMiu?src=hashtag_click" }
+  ],
+  "miu-natsha-at-wacay-2025-12-02": [
+    { tag: "#WacayHolidayScenexMiu", url: "https://x.com/hashtag/WacayHolidayScenexMiu?src=hashtag_click" }
+  ],
+  "lena-miu-x-fandom-live-2025-12-18": [
+    { tag: "#LenaMiuxFANDOMLIVE", url: "https://x.com/hashtag/LenaMiuxFANDOMLIVE?src=hashtag_click" }
+  ],
+  "dreamy-santy-with-lenamiu-2025-12-24": [
+    { tag: "#DreamyFruitTeaXLenaMiu", url: "https://x.com/hashtag/DreamyFruitTeaXLenaMiu?src=hashtag_click" }
+  ],
+  "hbd-fan-screening-ep5-2025-11-21": [
+    { tag: "#รักสุดท้ายEP5", url: "https://x.com/hashtag/%E0%B8%A3%E0%B8%B1%E0%B8%81%E0%B8%AA%E0%B8%B8%E0%B8%94%E0%B8%97%E0%B9%89%E0%B8%B2%E0%B8%A2EP5?src=hashtag_click" }
+  ],
+  "lenamiu-with-laka-2025-11-21": [
+    { tag: "#LakaxLenaMiu", url: "https://x.com/hashtag/LakaxLenaMiu?src=hashtag_click" }
+  ],
+  "lenamiu-x-ch3-calendar-2025-11-20": [
+    { tag: "#ลีน่าหมิวปฏิทินช่อง3ปี69", url: "https://x.com/hashtag/%E0%B8%A5%E0%B8%B5%E0%B8%99%E0%B9%88%E0%B8%B2%E0%B8%AB%E0%B8%A1%E0%B8%B4%E0%B8%A7%E0%B8%9B%E0%B8%8F%E0%B8%B4%E0%B8%97%E0%B8%B4%E0%B8%99%E0%B8%8A%E0%B9%88%E0%B8%AD%E0%B8%873%E0%B8%9B%E0%B8%B569?src=hashtag_click" }
+  ],
+  "lenamiu-x-efw2025-2025-11-15": [
+    { tag: "#EFW2025xLenaMiu", url: "https://x.com/hashtag/EFW2025xLenaMiu?src=hashtag_click" }
   ]
 };
 
@@ -182,6 +216,7 @@ const MIU_EVENT_COVER_KEYS = {
   "central-grand-grand-sale-2026-05-28": "events/2026-05-28_central-grand-grand-sale/central-grand-grand-sale-white-england-jersey-lace-skirt-hand-on-hip",
   "confidence-at-first-sight-2026-05-31": "events/2026-05-31_confidence-at-first-sight/confidence-at-first-sight-mint-green-shirt-dress-white-backdrop",
   "black-magic-coven-2026-12-15": "events/2026-12-15_blackmagic-coven/blackmagic-coven-black-square-neck-top-dinner-table-purple-light",
+  "lena-miu-tokyo-2026-12-26": "events/2026-12-26_tokyo-fan-benefit-tour/tokyo-fan-benefit-tour-mint-petal-strapless-gown-ponytail-smiling",
   "lena-miu-hong-kong-fanmeeting-day2-2026-12-20": "events/2026-12-20_hongkong-fm-day2/hongkong-fanmeeting-day2-red-one-shoulder-ruched-dress-holding-microphone",
   "lena-miu-hong-kong-fanmeeting-day1-2026-12-19": "events/2026-12-19_hongkong-fm-day1/hongkong-fanmeeting-day1-black-velvet-puff-sleeve-sequin-skirt-arms-crossed",
   "vananava-splash-of-love-2026-12-12": "events/2026-12-12_vananava/vananava-splash-of-love-white-floral-dress-pearl-necklace-smiling",
@@ -198,7 +233,7 @@ const MIU_EVENT_COVER_KEYS = {
   "lena-miu-taipei-fanmeeting-2026-10-23": "events/2026-10-23_taipei2ndfm/2026-10-23_taipei2ndfm",
   "keb-dao-caltex-2026-10-19": "events/2026-10-19_CALTEXKEBDAO/2026-10-19_CALTEXKEBDAO",
   "y-entertain-awards-2026-09-03": "events/2026-09-03_YEntertainAwards/2026-09-03_YEntertainAwards",
-  "salisa-miu-launch-2026-09-04": "events/2026-09-04_salisa/2026-09-04_salisa",
+  "salisa-miu-launch-2026-09-02": "events/2026-09-02_salisa/salisa-collection-launch-navy-vest-pink-shirt-hand-on-chin",
   "pls-love-blessing-2026-09-09": "events/2026-09-09_plsloveqifu/2026-09-09_plsloveqifu",
   "pls-love-premiere-2026-09-11": "events/2026-09-11_ep1/2026-09-11_ep1",
   "fan-scene-tee-yod-2026-10-15": "events/2026-10-15_fanscene/2026-10-15_fanscene",
@@ -218,6 +253,7 @@ const MIU_EVENT_COVER_KEYS = {
   "aurabangkok-2026-07-18": "events/2026-07-18_AuraBangkokClinic/2026-07-18_AuraBangkokClinic",
   "wear-your-safe-zone-2026-07-15": "events/2026-07-15_littlemiracle/2026-07-15_littlemiracle",
   "bobbi-brown-2026-07-09": "events/2026-07-09_bobbobrown/2026-07-09_bobbobrown",
+  "saming-thi-soeng-sang-gala-2026-12-28": "events/2026-12-28_saming-gala/saming-gala-tiger-stripe-strapless-dress-slicked-bun-blue-backdrop",
 };
 
 // 封面图片原始发布链接。收到来源后按活动 id 逐条填写。
@@ -232,7 +268,7 @@ const MIU_EVENT_COVER_SOURCES = {
   "lena-miu-singapore-fanmeeting-2026-08-22": "https://x.com/vivivivianx_x/status/2091115583802941644?s=12",
   "central-beauty-awards-2026-08-27": "https://x.com/lenamiu_ch3/status/2092997643647770738?s=12",
   "aura-no10-2026-08-28": "https://x.com/miunatsha_fans/status/2093287820068815201?s=12",
-  "salisa-miu-launch-2026-09-04": "https://www.instagram.com/p/Dc5vNElE58w",
+  "salisa-miu-launch-2026-09-02": "https://x.com/LenaMiu_CH3/status/2095100463448481831",
   "y-entertain-awards-2026-09-03": "https://x.com/miunatsha_fans/status/2095467395574100154?s=12",
   "pls-love-blessing-2026-09-09": "https://x.com/weed_ent/status/2097535107288715742?s=12",
   "pls-love-premiere-2026-09-11": "https://x.com/weed_ent/status/2098357085134295062?s=12",
@@ -257,6 +293,7 @@ const MIU_EVENT_COVER_SOURCES = {
   "lena-miu-hong-kong-fanmeeting-day1-2026-12-19": "https://x.com/Timeless_ver/status/2134302381282341127?s=12",
   "lena-miu-hong-kong-fanmeeting-day2-2026-12-20": "https://weibo.com/8312724583/5378237313056834",
   "black-magic-coven-2026-12-15": "https://x.com/ggamm91/status/2133030900799836487?s=12",
+  "lena-miu-tokyo-2026-12-26": "https://x.com/Kauw_Brotchen/status/2136712655612359037?s=12",
   "confidence-at-first-sight-2026-05-31": "https://www.instagram.com/p/DZAGn1bklID/?avpt=cWMzMWQzdjg4MHdv&img_index=5",
   "central-grand-grand-sale-2026-05-28": "https://x.com/LenaMiu_CH3/status/2059990449239273686?s=12",
   "lena-miu-fanmeeting-manila-day2-2026-05-24": "https://x.com/miunatsha_fans/status/2058742598567911586?s=12",
@@ -276,7 +313,8 @@ const MIU_EVENT_COVER_SOURCES = {
   "beautrium-house-of-perfume-2026-02-14": "https://x.com/GasChill/status/2022631082936647688?s=12",
   "chanel-coco-crush-popup-2026-02-03": "https://x.com/GasChill/status/2018668366920347792?s=12",
   "lena-miu-born-to-shine-fanmeeting-2026-02-01": "https://x.com/rushhour39/status/2017912562789257441?s=12",
-  "chinese-costume-exhibition-2026-01-14": "https://x.com/SapphicGardenTH/status/2011422802906321347?s=12"
+  "chinese-costume-exhibition-2026-01-14": "https://x.com/SapphicGardenTH/status/2011422802906321347?s=12",
+  "saming-thi-soeng-sang-gala-2026-12-28": "https://x.com/HealJaiEnt/status/2137519616549421567?s=12"
 };
 
 function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", condition = "") {
@@ -314,6 +352,16 @@ function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", conditi
 /* 行程页。各活动物料见 schedule/<eventId>.js，本文件不再混合存放物料。 */
 window.MIU_ARCHIVE_CONTENT.pages.schedule = {
   events: [
+    miuSchedule("gala-teeyod3-x-lenamiu-2025-09-25", "GALA TEEYOD3 X LENAMIU", "GALA TEEYOD3 X LENAMIU", "2025-09-25", "待公布", "待公布", "", ""),
+    miuSchedule("lenamiu-x-efw2025-2025-11-15", "LENAMIU X EFW2025", "LENAMIU X EFW2025", "2025-11-15", "待公布", "待公布", "", ""),
+    miuSchedule("lenamiu-x-ch3-calendar-2025-11-20", "LENAMIU X CH3 CALENDAR", "LENAMIU X CH3 CALENDAR", "2025-11-20", "待公布", "待公布", "", ""),
+    miuSchedule("hbd-fan-screening-ep5-2025-11-21", "HBD FAN SCREENING EP5", "HBD FAN SCREENING EP5", "2025-11-21", "待公布", "待公布", "", ""),
+    miuSchedule("lenamiu-with-laka-2025-11-21", "LENAMIU WITH LAKA", "LENAMIU WITH LAKA", "2025-11-21", "待公布", "待公布", "", ""),
+    miuSchedule("hbd-lenamiu-our-destiny-2025-11-25", "HBD LENAMIU OUR DESTINY", "HBD LENAMIU OUR DESTINY", "2025-11-25", "待公布", "待公布", "", ""),
+    miuSchedule("siam-paragon-x-praew-2025-11-29", "SIAM PARAGON X PRAEW", "SIAM PARAGON X PRAEW", "2025-11-29", "待公布", "待公布", "", ""),
+    miuSchedule("miu-natsha-at-wacay-2025-12-02", "MIU NATSHA AT WACAY", "MIU NATSHA AT WACAY", "2025-12-02", "待公布", "待公布", "", ""),
+    miuSchedule("lena-miu-x-fandom-live-2025-12-18", "LENA MIU x FANDOM LIVE", "LENA MIU x FANDOM LIVE", "2025-12-18", "待公布", "待公布", "", ""),
+    miuSchedule("dreamy-santy-with-lenamiu-2025-12-24", "DREAMY SANTY WITH LENAMIU", "DREAMY SANTY WITH LENAMIU", "2025-12-24", "待公布", "待公布", "", ""),
     miuSchedule("chinese-costume-exhibition-2026-01-14", "นิทรรศการชุดไทยพระราชนิยมเทิดพระเกียรติ สมเด็จพระนางเจ้าสิริกิติ์พระบรมราชินีนาถ พระบรมราชชนนี้พันปีหลวง", "นิทรรศการชุดไทยพระราชนิยมเทิดพระเกียรติ สมเด็จพระนางเจ้าสิริกิติ์พระบรมราชินีนาถ พระบรมราชชนนี้พันปีหลวง", "2026-01-14", "待公布", "Thara Hall ชั้น M ไอคอนสยาม", "", ""),
     miuSchedule("lena-miu-born-to-shine-fanmeeting-2026-02-01", "LENA & MIU Born to Shine Fan Meeting", "LENA & MIU Born to Shine Fan Meeting", "2026-02-01", "待公布", "Phenix Grand Ballroom ชั้น 5", "", ""),
     miuSchedule("chanel-coco-crush-popup-2026-02-03", "CHANEL Coco Crush Pop-up Event", "CHANEL Coco Crush Pop-up Event", "2026-02-03", "待公布", "Siam Paragon", "", ""),
@@ -345,7 +393,7 @@ window.MIU_ARCHIVE_CONTENT.pages.schedule = {
     miuSchedule("lena-miu-singapore-fanmeeting-2026-08-22", "LenaMiu 新加坡首次粉丝见面会", "LenaMiu 1st Fan Meeting in Singapore", "2026-08-22", "Singapore", "Capitol Theatre", "16:00", "closed"),
     miuSchedule("central-beauty-awards-2026-08-27", "CENTRAL BEAUTY AWARDS 2026", "CENTRAL BEAUTY AWARDS 2026", "2026-08-27", "Thailand", "G Floor, Central Chidlom", "17:30", "open-no-follow"),
     miuSchedule("aura-no10-2026-08-28", "Aura No.10 活动", "Aura No.10 Event", "2026-08-28", "Thailand", "Central Post Office Bang Rak", "", "open-no-follow"),
-    miuSchedule("salisa-miu-launch-2026-09-04", "SALISA × Miu Natsha 系列发布", "SALISA × Miu Natsha Collection Launch", "2026-09-04", "待公布", "待公布", "", "closed"),
+    miuSchedule("salisa-miu-launch-2026-09-02", "SALISA × Miu Natsha 系列发布", "SALISA × Miu Natsha Collection Launch", "2026-09-02", "待公布", "待公布", "", "closed"),
     miuSchedule("y-entertain-awards-2026-09-03", "Y Entertain Awards 2026", "Y Entertain Awards 2026", "2026-09-03", "Thailand", "TRUE ICON HALL, 7F ICONSIAM", "16:00", "open-no-follow"),
     miuSchedule("pls-love-blessing-2026-09-09", "《PLS Love รักได้ไหม》开机祈福仪式", "PLS Love รักได้ไหม Blessing Ceremony", "2026-09-09", "Thailand", "Channel 3 Nong Khaem", "10:39", "open-no-follow"),
     miuSchedule("pls-love-premiere-2026-09-11", "《PLS Love รักได้ไหม》首映之夜", "PLS Love Premiere Night with LenaMiu", "2026-09-11", "Thailand", "Cinema 13, Major Cineplex Ratchayothin", "", "closed"),
