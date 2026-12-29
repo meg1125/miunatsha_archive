@@ -17,7 +17,8 @@ const sources = [
   path.join(contentRoot, "pages/artist.js"), path.join(contentRoot, "pages/works.js"),
   path.join(contentRoot, "pages/schedule.js"), ...scheduleFiles,
   path.join(contentRoot, "pages/upcoming.js"), path.join(contentRoot, "pages/hashtags.js"),
-  path.join(contentRoot, "pages/shows.js"), path.join(contentRoot, "pages/merch.js"),
+  path.join(contentRoot, "pages/shows.js"),
+  path.join(contentRoot, "pages/magazines.js"),
   path.join(contentRoot, "pages/news.js"), path.join(contentRoot, "brands/cezanne.js"),
   path.join(contentRoot, "brands/purra.js"), path.join(contentRoot, "brands/salisa.js"),
   path.join(contentRoot, "brands/vaseline.js"),
@@ -86,6 +87,10 @@ const partnerSummaries = partners.map(partner => ({
   )).length
 })).sort((a, b) => (b.since || "").localeCompare(a.since || ""));
 
+const magazineIssues = (source.pages.magazines?.issues || []).map(issue => enrich({
+  ...issue, materialCount: (issue.materials || []).length
+}));
+
 const eventsByYear = new Map();
 for (const event of events) {
   const year = event.date.slice(0, 4);
@@ -102,6 +107,7 @@ await writeJson("site.json", {
   eventYears,
   eventRefs: events.map(({ id, date, status, materialCount }) => ({ id, date, status, materialCount })),
   materials: enrich(pageMaterials), brandPartners: enrich(partnerSummaries),
+  magazineIssues,
   upcoming: enrich(source.pages.upcoming || []), hashtags: enrich(source.pages.hashtags || [])
 });
 
@@ -132,6 +138,17 @@ const searchEntries = [
     text: [event.city, event.venue, event.noteZh, event.noteEn].filter(Boolean).join(" "),
     route: `#${event.status === "upcoming" ? "upcoming" : "schedule"}/${event.id}`
   })),
+  ...magazineIssues.map(issue => ({
+    id: issue.id, kind: "magazine", type: "text", titleZh: issue.labelZh || "", titleEn: issue.labelEn || "",
+    text: [issue.magazineZh, issue.magazineEn, ...(issue.tags || [])].filter(Boolean).join(" "),
+    route: `#magazines/${issue.id}`
+  })),
+  ...magazineIssues.flatMap(issue => (issue.materials || []).map(item => ({
+    id: item.id, kind: "material", type: item.type,
+    titleZh: item.titleZh || "", titleEn: item.titleEn || "",
+    text: [issue.magazineZh, issue.labelZh, item.summaryZh, item.summaryEn, ...(item.tags || [])].filter(Boolean).join(" "),
+    route: `#magazines/${issue.id}`
+  }))),
   ...allMaterials.filter(item => item.category !== "news").map(item => {
     const partner = partners.find(entry => [entry.zh, entry.en].includes(item.brandZh) || [entry.zh, entry.en].includes(item.brandEn));
     return {

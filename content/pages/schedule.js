@@ -253,7 +253,7 @@ const MIU_EVENT_COVER_KEYS = {
   "aurabangkok-2026-07-18": "events/2026-07-18_AuraBangkokClinic/2026-07-18_AuraBangkokClinic",
   "wear-your-safe-zone-2026-07-15": "events/2026-07-15_littlemiracle/2026-07-15_littlemiracle",
   "bobbi-brown-2026-07-09": "events/2026-07-09_bobbobrown/2026-07-09_bobbobrown",
-  "saming-thi-soeng-sang-gala-2026-12-28": "events/2026-12-28_saming-gala/saming-gala-tiger-stripe-strapless-dress-slicked-bun-blue-backdrop",
+  "saming-thi-soeng-sang-gala-2026-12-28": "events/2026-12-28_saming-gala/saming-gala-tiger-stripe-strapless-dress-slicked-bun-smiling-close-up-blue-backdrop",
 };
 
 // 封面图片原始发布链接。收到来源后按活动 id 逐条填写。
@@ -314,7 +314,7 @@ const MIU_EVENT_COVER_SOURCES = {
   "chanel-coco-crush-popup-2026-02-03": "https://x.com/GasChill/status/2018668366920347792?s=12",
   "lena-miu-born-to-shine-fanmeeting-2026-02-01": "https://x.com/rushhour39/status/2017912562789257441?s=12",
   "chinese-costume-exhibition-2026-01-14": "https://x.com/SapphicGardenTH/status/2011422802906321347?s=12",
-  "saming-thi-soeng-sang-gala-2026-12-28": "https://x.com/HealJaiEnt/status/2137519616549421567?s=12"
+  "saming-thi-soeng-sang-gala-2026-12-28": "https://x.com/mstarnewsth/status/2137719492516139485"
 };
 
 function miuSchedule(id, titleZh, titleEn, date, city, venue, time = "", condition = "") {

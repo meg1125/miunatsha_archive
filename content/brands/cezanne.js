@@ -268,6 +268,52 @@ window.MIU_ARCHIVE_CONTENT.brands.cezanne = {
     "linkEn": "Watch on Instagram",
     "src": "",
     "posterMediaKey": "brands/cezanne/cezanne-everyday-horizontal"
+  },
+  {
+    "id": "cezanne-poreless-fix-powder-miu-pink-poster",
+    "titleZh": "CEZANNE Poreless Fix Powder",
+    "titleEn": "CEZANNE Poreless Fix Powder",
+    "date": "",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "Miu 用的这款 Poreless Fix Powder，轻薄控油、不卡粉，白天补妆也不会糊。每天都能有柔柔的雾面妆感。",
+    "summaryEn": "Miu uses Poreless Fix Powder for a light, oil-control finish that doesn't cake. Even a midday touch-up stays neat, with a soft look every day.",
+    "tags": [
+      "CEZANNEThailand",
+      "เซซานน์",
+      "EVERYDAYCEZANNE",
+      "พร้อมทุกลุคจบทุกงานผิว",
+      "แป้งซอฟต์ผิวFeellikeหมิว",
+      "แป้งหมิว",
+      "หมิวณัชชา"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DhE81FGhGA5/",
+    "mediaKey": "brands/cezanne/cezanne-poreless-fix-powder-pink-poster-miu-holding-compact"
+  },
+  {
+    "id": "cezanne-poreless-fix-powder-work-look",
+    "titleZh": "CEZANNE Poreless Fix Powder · 上班妆",
+    "titleEn": "CEZANNE Poreless Fix Powder · Work Look",
+    "date": "",
+    "type": "image",
+    "category": "brands",
+    "brandZh": "CEZANNE",
+    "brandEn": "CEZANNE",
+    "eventId": "",
+    "summaryZh": "Miu 选的这盒 Poreless Fix Powder，忙一天也不卡纹、不斑驳，控油又轻。上班妆不用费劲就挺利落。",
+    "summaryEn": "Miu's pick, Poreless Fix Powder, stays smooth through a packed day with no creasing or caking. Light oil control, easy work looks.",
+    "tags": [
+      "CEZANNEThailand",
+      "EVERYDAYCEZANNE",
+      "พร้อมทุกลุคจบทุกงานผิว",
+      "แป้งซอฟต์ผิวFeellikeหมิว",
+      "แป้งหมิว"
+    ],
+    "sourceUrl": "https://www.instagram.com/p/DhegR8FuEtk/",
+    "mediaKey": "brands/cezanne/cezanne-poreless-fix-powder-pink-work-look-poster-miu-polka-dot-top"
   }
 ]
 };
