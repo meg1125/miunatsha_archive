@@ -100,12 +100,6 @@ main { min-height: calc(100vh - 220px); }
 .social strong { margin-top:7px; font-size:12px; }
 .social:hover { background: white; color: var(--accent); }
 
-.stat-strip { display: grid; grid-template-columns: repeat(3,1fr); margin: 46px 0; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,.45); overflow: hidden; }
-.stat { padding: 24px; border-right: 1px solid var(--line); }
-.stat:last-child { border:0; }
-.stat strong { display:block; font:700 34px/1 Georgia,serif; }
-.stat span { display:block; margin-top:7px; color:var(--muted); font-size:11px; letter-spacing:.12em; }
-
 .toolbar { display: grid; grid-template-columns: minmax(220px,1fr) auto auto; gap: 10px; margin: 34px 0; }
 .toolbar label { position:relative; }
 .toolbar label span { position:absolute; left:16px; top:12px; color:var(--muted); }
@@ -310,6 +304,9 @@ main { min-height: calc(100vh - 220px); }
 .site-footer strong { color:white;letter-spacing:.15em; }
 .site-footer span { margin-top:5px; }
 .site-footer a { text-decoration:none; }
+.footer-meta p { margin:0; }
+.footer-meta p + p { margin-top:5px; }
+.footer-meta a { text-decoration:underline;text-underline-offset:2px; }
 
 .search-dialog { width:min(720px,calc(100% - 28px));max-height:80vh;border:0;border-radius:24px;padding:0;background:var(--paper);box-shadow:0 30px 100px rgba(0,0,0,.42); }
 .search-dialog::backdrop { background:rgba(7,7,10,.74);backdrop-filter:blur(6px); }
@@ -388,9 +385,6 @@ main { min-height: calc(100vh - 220px); }
   .material-copy h3,.material-copy p { min-height:0; }
   .timeline-row { grid-template-columns:80px 1fr;gap:16px; }
   .timeline-row a { grid-column:2; }
-  .stat-strip { grid-template-columns:1fr; }
-  .stat { border-right:0;border-bottom:1px solid var(--line); }
-  .stat:last-child { border-bottom:0; }
 }
 
 @media (prefers-reduced-motion:reduce) { html{scroll-behavior:auto}.material-card,.category-tab::after,.hashtag{transition:none} }
@@ -617,9 +611,6 @@ body {
 .artist-sidebar .fact:nth-last-child(-n+2) { border-bottom:0; }
 .artist-sidebar .fact span { margin-bottom:6px; }
 .artist-sidebar .fact strong { font-size:clamp(20px,1.5vw,26px);white-space:nowrap; }
-
-.stat-strip { border-radius:4px;background:#e8d3b6;box-shadow:6px 6px 0 rgba(91,53,34,.11); }
-.stat strong { color:#4a291d; }
 
 .toolbar input,.toolbar select { border-radius:3px;background:#f9efdf;border-color:var(--line); }
 .toolbar input:focus,.toolbar select:focus { border-color:#9c553c;box-shadow:0 0 0 3px rgba(156,85,60,.13); }

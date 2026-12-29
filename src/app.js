@@ -109,11 +109,6 @@
           </div>
         </aside>
       </div>
-      <div class="stat-strip">
-        <div class="stat"><strong>${data.materials.length}</strong><span>${pick("当前示例物料","MATERIAL ENTRIES")}</span></div>
-        <div class="stat"><strong>${data.eventRefs.length}</strong><span>${pick("收录行程","OFFICIAL EVENTS")}</span></div>
-        <div class="stat"><strong>${data.updatedAt}</strong><span>${pick("最近更新","LAST UPDATED")}</span></div>
-      </div>
     </div>`;
   }
 
@@ -669,6 +664,10 @@
     document.querySelector("#brandSubtitle").textContent = pick("咪呜资料馆","Miu Natsha Archive");
     document.querySelector("#footerTagline").textContent = pick("用心记录 Miu Natsha","For Miu Natsha, with care.");
     document.querySelector("#footerNotice").textContent = pick("非商业粉丝资料整理站 · 内容版权归原作者及权利人所有","Non-commercial fan archive · Rights belong to their respective owners");
+    document.querySelector("#footerContact").innerHTML = pick(
+      '对本网站有任何问题，请联系 <a href="https://weibo.com/u/9178952785" target="_blank" rel="noopener noreferrer">你也爱吃番茄牛腩吗</a>',
+      'Questions about this site? Contact <a href="https://weibo.com/u/9178952785" target="_blank" rel="noopener noreferrer">你也爱吃番茄牛腩吗</a>'
+    );
     document.querySelector("#searchKicker").textContent = pick("快捷搜索","QUICK SEARCH");
     document.querySelector("#searchTitle").textContent = pick("全站搜索","Site search");
     globalSearch.placeholder = pick("搜索标题、活动、标签、来源…","Search titles, events, tags and sources…");
