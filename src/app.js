@@ -146,18 +146,24 @@
     const description = template.querySelector("p");
     if (cardSummary) description.textContent = cardSummary; else description.remove();
     template.querySelector(".tags").innerHTML = item.tags.map(tag=>`<span>#${esc(tag.replace(/^#/,""))}</span>`).join("");
-    const link = template.querySelector("a");
+    let link = template.querySelector("a");
     link.href = item.sourceUrl;
     link.textContent = item.linkZh || item.linkEn
       ? pick(item.linkZh || item.linkEn, item.linkEn || item.linkZh)
       : pick("查看来源 ↗", "Open source ↗");
-    if (item.watchUrl) {
+    const watchLinks = item.watchLinks || (item.watchUrl ? [{
+      url: item.watchUrl,
+      labelZh: item.watchLabelZh || "在 YouTube 观看视频 ↗",
+      labelEn: item.watchLabelEn || "Watch on YouTube ↗"
+    }] : []);
+    for (const extra of watchLinks) {
       const watchLink = link.cloneNode(false);
-      watchLink.href = item.watchUrl;
-      watchLink.textContent = pick(item.watchLabelZh || "在 YouTube 观看视频 ↗", item.watchLabelEn || "Watch on YouTube ↗");
+      watchLink.href = extra.url;
+      watchLink.textContent = pick(extra.labelZh || "在 YouTube 观看视频 ↗", extra.labelEn || "Watch on YouTube ↗");
       watchLink.style.display = "block";
       watchLink.style.marginTop = "12px";
       link.after(watchLink);
+      link = watchLink;
     }
     return template;
   }

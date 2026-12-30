@@ -3969,6 +3969,30 @@ window.MIU_ARCHIVE_CONTENT.pages.works = [
         "sourceNameEn": "LenaMiu CH3 Official (X @LenaMiu_CH3)",
         "sourceUrl": "https://x.com/LenaMiu_CH3/status/2090727989193650182",
         "mediaKey": "works/pls-love/poster-miu-holding-pls-love-newspaper"
+      },
+      {
+        "id": "pls-love-poster-2053405978360762837-fitting-poster",
+        "collection": "posters",
+        "type": "image",
+        "titleZh": "#PLSLOVE_Fitting",
+        "titleEn": "#PLSLOVE_Fitting",
+        "tags": ["PLSLOVE_Fitting", "ลีน่าหมิว", "LenaMiu"],
+        "sourceNameZh": "LenaMiu CH3 官方账号（X @LenaMiu_CH3OA）",
+        "sourceNameEn": "LenaMiu CH3 Official (X @LenaMiu_CH3OA)",
+        "sourceUrl": "https://x.com/LenaMiu_CH3OA/status/2053405978360762837",
+        "mediaKey": "works/pls-love/poster-two-women-in-cream-dresses-embracing-in-warm-light"
+      },
+      {
+        "id": "pls-love-poster-2053011496498839745-fitting-poster",
+        "collection": "posters",
+        "type": "image",
+        "titleZh": "#PLSLOVE_Fitting · ป่าน - หมิว ณัชชา",
+        "titleEn": "#PLSLOVE_Fitting · ป่าน - หมิว ณัชชา",
+        "tags": ["PLSLOVE_Fitting", "ลีน่าหมิว", "LenaMiu"],
+        "sourceNameZh": "LenaMiu CH3 官方账号（X @LenaMiu_CH3OA）",
+        "sourceNameEn": "LenaMiu CH3 Official (X @LenaMiu_CH3OA)",
+        "sourceUrl": "https://x.com/LenaMiu_CH3OA/status/2053011496498839745",
+        "mediaKey": "works/pls-love/poster-pan-white-lace-top-finger-on-lips-mirror"
       }
     ]
   },
