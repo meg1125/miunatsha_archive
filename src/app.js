@@ -154,7 +154,7 @@
     if (item.watchUrl) {
       const watchLink = link.cloneNode(false);
       watchLink.href = item.watchUrl;
-      watchLink.textContent = pick("在 YouTube 观看视频 ↗","Watch on YouTube ↗");
+      watchLink.textContent = pick(item.watchLabelZh || "在 YouTube 观看视频 ↗", item.watchLabelEn || "Watch on YouTube ↗");
       watchLink.style.display = "block";
       watchLink.style.marginTop = "12px";
       link.after(watchLink);
@@ -483,20 +483,57 @@
       works:["影视作品、角色信息、官方预告与观看入口。","Screen works, roles, official trailers and viewing links."],
       shows:["节目、综艺、直播和公开访谈的观看记录。","Shows, variety programs, livestreams and public interviews."]
     };
-    const items = data.materials.filter(item=>item.category===route);
+    const showGroups = [
+      { key: "vlog", kickerZh: "VLOG", kickerEn: "VLOG", titleZh: "Vlog", titleEn: "Vlogs" },
+      { key: "program", kickerZh: "节目", kickerEn: "PROGRAM", titleZh: "节目", titleEn: "Programs" }
+    ];
+    const publishDate = item => item.sortDate || item.date || "";
+    const byDateDesc = (a,b) => publishDate(b).localeCompare(publishDate(a));
+    const items = data.materials.filter(item=>item.category===route).sort(byDateDesc);
     app.innerHTML = `<div class="page-shell">${header(pick("资料分类","ARCHIVE CATEGORY"),category.zh,category.en,...descriptions[route])}
       <div class="toolbar"><label><span>⌕</span><input id="localSearch" type="search" placeholder="${pick("搜索当前栏目…","Search this category…")}"></label><select id="typeFilter"><option value="">${pick("全部形式","All formats")}</option><option value="image">${pick("图片","Photos")}</option><option value="video">${pick("视频","Videos")}</option><option value="text">${pick("文字","Text")}</option><option value="link">${pick("链接","Links")}</option></select><select id="yearFilter"><option value="">${pick("全部年份","All years")}</option>${[...new Set(items.map(item=>item.date.slice(0,4)))].map(y=>`<option>${y}</option>`).join("")}</select></div>
-      <div class="material-grid" id="materialGrid"></div>
+      <div id="materialGrid"></div>
     </div>`;
     const grid = document.querySelector("#materialGrid");
+    const emptyText = `<div class="empty">${pick("这个栏目还没有符合条件的物料。可在 content/ 对应页面中添加。","No matching entries yet. Add one in the corresponding content/ file.")}</div>`;
+    const cardGrid = () => {
+      const row = document.createElement("div");
+      row.className = "material-grid";
+      return row;
+    };
     const draw = () => {
       const query = document.querySelector("#localSearch").value.trim().toLowerCase();
       const type = document.querySelector("#typeFilter").value;
       const year = document.querySelector("#yearFilter").value;
       const filtered = items.filter(item => (!type || item.type===type) && (!year || item.date.startsWith(year)) && (!query || [localized(item,"title"),localized(item,"summary"),...item.tags].join(" ").toLowerCase().includes(query)));
       grid.innerHTML = "";
-      filtered.forEach(item=>grid.append(materialCard(item)));
-      if (!filtered.length) grid.innerHTML = `<div class="empty">${pick("这个栏目还没有符合条件的物料。可在 content/ 对应页面中添加。","No matching entries yet. Add one in the corresponding content/ file.")}</div>`;
+      if (!filtered.length) { grid.innerHTML = emptyText; return; }
+      const appendGroup = (group, groupItems, first) => {
+        const head = document.createElement("div");
+        head.className = "brand-material-head";
+        if (first) head.style.marginTop = "0";
+        head.innerHTML = `<div><span>${pick(group.kickerZh,group.kickerEn)}</span><h2>${pick(group.titleZh,group.titleEn)}</h2></div>`;
+        grid.append(head);
+        const row = cardGrid();
+        groupItems.forEach(item=>row.append(materialCard(item)));
+        grid.append(row);
+      };
+      if (route === "shows") {
+        let first = true;
+        const known = new Set(showGroups.map(group=>group.key));
+        for (const group of showGroups) {
+          const groupItems = filtered.filter(item=>item.showGroup===group.key);
+          if (!groupItems.length) continue;
+          appendGroup(group, groupItems, first);
+          first = false;
+        }
+        const rest = filtered.filter(item=>!known.has(item.showGroup));
+        if (rest.length) appendGroup({ kickerZh: "其他", kickerEn: "OTHER", titleZh: "其他", titleEn: "Other" }, rest, first);
+      } else {
+        const row = cardGrid();
+        filtered.forEach(item=>row.append(materialCard(item)));
+        grid.append(row);
+      }
     };
     document.querySelector("#localSearch").addEventListener("input",draw);
     document.querySelector("#typeFilter").addEventListener("change",draw);

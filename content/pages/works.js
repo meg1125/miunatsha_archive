@@ -234,6 +234,16 @@ window.MIU_ARCHIVE_CONTENT.pages.works = [
         "linkZh": "在 YouTube 观看预告 ↗",
         "linkEn": "Watch the trailer on YouTube ↗",
         "posterMediaKey": "works/dawn-of-soengsang/official-trailer-tiger-spirit-cover"
+      },
+      {
+        "id": "dawn-of-soengsang-still-2137186503373832581",
+        "collection": "stills",
+        "type": "image",
+        "tags": ["สมิงที่เสิงสาง"],
+        "sourceNameZh": "Miunatsha（X @miunatshaa）",
+        "sourceNameEn": "Miunatsha (X @miunatshaa)",
+        "sourceUrl": "https://x.com/miunatshaa/status/2137186503373832581",
+        "mediaKey": "works/dawn-of-soengsang/chomchay-kneeling-on-roped-wooden-platform-gray-shirt-green-pants"
       }
     ],
     "trailerUrl": "https://www.youtube.com/watch?v=anjaY0A92ks",
@@ -3944,6 +3954,22 @@ window.MIU_ARCHIVE_CONTENT.pages.works = [
         "linkEn": "Watch the music video on YouTube ↗",
         "poster": "https://i.ytimg.com/vi/rwF5R3mkTAE/maxresdefault.jpg"
       },
+      {
+        "id": "pls-love-poster-2090727989193650182-miu-holding-pls-love-newspaper",
+        "collection": "posters",
+        "type": "image",
+        "titleZh": "Spot V1 (Teaser)",
+        "titleEn": "Spot V1 (Teaser)",
+        "tags": [
+          "PlsLoveรักได้ไหม",
+          "LenaMiu",
+          "ลีน่าหมิว"
+        ],
+        "sourceNameZh": "LenaMiu CH3 官方账号（X @LenaMiu_CH3）",
+        "sourceNameEn": "LenaMiu CH3 Official (X @LenaMiu_CH3)",
+        "sourceUrl": "https://x.com/LenaMiu_CH3/status/2090727989193650182",
+        "mediaKey": "works/pls-love/poster-miu-holding-pls-love-newspaper"
+      }
     ]
   },
   {
